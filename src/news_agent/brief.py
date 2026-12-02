@@ -36,6 +36,47 @@ def previous_summary(data_dir: Path, state: dict) -> dict | None:
     return {"window_end": prev["window"]["end"], "headline": prev["headline"], "mood": prev["mood"]["label"]}
 
 
+def run_chain(chain: Chain, picked: list[dict], active: list[dict], previous: dict | None, glossary: dict,
+              store: dict | None = None, verify: bool = True, min_kept: int = 1) -> dict:
+    """[1]~[5] 단계를 순서대로 실행해요. 웹사이트 브리핑과 실험이 같은 흐름을 써요.
+
+    store가 있으면 이슈 기억에서 id를 이어받고, 없으면(실험) 매번 새 id를 붙여요.
+    """
+    by_id = {a["id"]: a for a in picked}
+    kept_ids = [k["id"] for k in chain.filter([compact(a) for a in picked])["kept"]]
+    if len(kept_ids) < min_kept:
+        return {"quiet": True, "kept": kept_ids}
+    kept = [compact(by_id[i]) for i in kept_ids]
+
+    store = store if store is not None else {"next_id": 1, "issues": {}}
+    clustered = issue_store.assign_ids(store, chain.cluster(kept, active)["issues"])
+    kept_by_id = {a["id"]: a for a in kept}
+    for issue in clustered:
+        issue["articles"] = [kept_by_id[i] for i in issue["article_ids"]]
+
+    mood_input = [{"issue_id": i["issue_id"], "title_ko": i["title_ko"], "importance": i["importance"],
+                   "direction": i["direction"], "is_new": i["is_new"],
+                   "article_titles": [a["title"] for a in i["articles"]]} for i in clustered]
+    mood = chain.mood(mood_input, previous)
+
+    brief_issues = [{k: i[k] for k in ("issue_id", "title_ko", "importance", "direction", "is_new", "articles")}
+                    for i in clustered]
+    mood_brief = {k: mood[k] for k in ("label", "score", "evidence_for", "evidence_against", "change_vs_last")}
+    draft = chain.briefing(brief_issues, mood_brief, previous, glossary)
+    verify_rounds = []
+    passed = True
+    if verify:
+        check = chain.verify(draft, kept)
+        verify_rounds.append(check["problems"])
+        if not check["pass"]:
+            draft = chain.briefing(brief_issues, mood_brief, previous, glossary, fix_requests=check["problems"])
+            check = chain.verify(draft, kept)
+            verify_rounds.append(check["problems"])
+        passed = check["pass"]
+    return {"quiet": False, "kept": kept, "clustered": clustered, "mood": mood, "draft": draft,
+            "verify_rounds": verify_rounds, "passed": passed}
+
+
 def append_run(state_dir: Path, record: dict) -> None:
     state_dir.mkdir(parents=True, exist_ok=True)
     with open(state_dir / "runs.jsonl", "a", encoding="utf-8") as f:
@@ -73,50 +114,26 @@ def run(*, now: datetime, settings: dict, state_dir: Path, data_dir: Path, promp
 
     chain = Chain(runner, prompts_dir)
     by_id = {a["id"]: a for a in picked}
+    store = issue_store.load(state_dir / "issues.json")
+    active = issue_store.active(store, now, settings["issues"]["fade_hours"], settings["issues"]["close_hours"])
     try:
-        # [1] 관련성 분류
-        kept_ids = [k["id"] for k in chain.filter([compact(a) for a in picked])["kept"]]
-        if len(kept_ids) < cfg["min_articles"]:
-            record["steps"] = chain.log
-            return finish_quiet(f"경제 기사 {len(kept_ids)}건")
-        kept = [compact(by_id[i]) for i in kept_ids]
-
-        # [2] 이슈 묶기·중요도
-        store = issue_store.load(state_dir / "issues.json")
-        active = issue_store.active(store, now, settings["issues"]["fade_hours"], settings["issues"]["close_hours"])
-        clustered = issue_store.assign_ids(store, chain.cluster(kept, active)["issues"])
-        kept_by_id = {a["id"]: a for a in kept}
-        for issue in clustered:
-            issue["articles"] = [kept_by_id[i] for i in issue["article_ids"]]
-
-        # [3] 분위기 판단
-        previous = previous_summary(data_dir, state)
-        mood_input = [{"issue_id": i["issue_id"], "title_ko": i["title_ko"], "importance": i["importance"],
-                       "direction": i["direction"], "is_new": i["is_new"],
-                       "article_titles": [a["title"] for a in i["articles"]]} for i in clustered]
-        mood = chain.mood(mood_input, previous)
-
-        # [4] 한국어 브리핑 → [5] 자체 검증 (실패하면 지적 사항을 넣어 한 번 다시 작성)
-        brief_issues = [{k: i[k] for k in ("issue_id", "title_ko", "importance", "direction", "is_new", "articles")}
-                        for i in clustered]
-        mood_brief = {k: mood[k] for k in ("label", "score", "evidence_for", "evidence_against", "change_vs_last")}
-        draft = chain.briefing(brief_issues, mood_brief, previous, glossary)
-        check = chain.verify(draft, kept)
-        record["verify_rounds"] = [check["problems"]]  # 팩트체커가 잡은 문제는 실험 기록용으로 남겨요
-        if not check["pass"]:
-            draft = chain.briefing(brief_issues, mood_brief, previous, glossary, fix_requests=check["problems"])
-            check = chain.verify(draft, kept)
-            record["verify_rounds"].append(check["problems"])
+        out = run_chain(chain, picked, active, previous_summary(data_dir, state), glossary,
+                        store=store, min_kept=cfg["min_articles"])
     except (StepError, ClaudeError) as e:
         append_run(state_dir, {**record, "status": "error", "error": str(e), "steps": chain.log})
         return {"status": "error", "id": bid, "error": str(e)}
 
     record["steps"] = chain.log
-    if not check["pass"]:
+    if out["quiet"]:
+        return finish_quiet(f"경제 기사 {len(out['kept'])}건")
+    kept, clustered, mood, draft = out["kept"], out["clustered"], out["mood"], out["draft"]
+    record["verify_rounds"] = out["verify_rounds"]  # 팩트체커가 잡은 문제는 실험 기록용으로 남겨요
+    if not out["passed"]:
         # 검증을 끝내 통과하지 못하면 공개하지 않고, 다음 실행에서 이 기사들을 다시 다뤄요
-        write_json(state_dir / "failed" / f"{bid}.json", {"draft": draft, "problems": check["problems"]})
-        append_run(state_dir, {**record, "status": "verify_failed", "problems": check["problems"]})
-        return {"status": "verify_failed", "id": bid, "problems": check["problems"]}
+        problems = out["verify_rounds"][-1]
+        write_json(state_dir / "failed" / f"{bid}.json", {"draft": draft, "problems": problems})
+        append_run(state_dir, {**record, "status": "verify_failed", "problems": problems})
+        return {"status": "verify_failed", "id": bid, "problems": problems}
 
     briefing = attach_sources({
         **base,

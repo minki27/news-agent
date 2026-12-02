@@ -1,0 +1,28 @@
+# 실험할 프롬프트 버전. 기법을 하나씩 더해 가며 같은 입력 세트로 비교해요.
+# 실험에서는 이슈 기억과 직전 브리핑을 쓰지 않아요 (매번 같은 조건으로 비교하려고).
+v1:
+  type: single
+  prompt: experiments/versions/v1/single.md
+  desc: 단일 프롬프트 한 줄 (기준선)
+v2:
+  type: single
+  prompt: experiments/versions/v2/single.md
+  desc: v1 + 페르소나 + 제약 조건 (출처 표기, 입력 외 사실 금지)
+v3:
+  type: chain
+  prompts_dir: experiments/versions/v3
+  glossary: false
+  verify: false
+  desc: 4단계 체인으로 분리 (예시·루브릭·CoT·용어집 없음)
+v4:
+  type: chain
+  prompts_dir: prompts
+  glossary: true
+  verify: false
+  desc: v3 + Few-shot(경계 사례, 중요도 루브릭, 문체 예시) + CoT(분위기 판단) + 용어집
+v5:
+  type: chain
+  prompts_dir: prompts
+  glossary: true
+  verify: true
+  desc: v4 + 자체 검증 (최종 버전, 웹사이트와 같음)

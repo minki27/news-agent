@@ -1,0 +1,122 @@
+{
+  "name": "C_weekend",
+  "note": "조용한 시간: 추수감사절 연휴 주말 (11월 28~29일)",
+  "frozen_at": "2026-12-02T10:07:55.753562+00:00",
+  "window": {
+    "start": "2026-11-28T00:00:00+00:00",
+    "end": "2026-11-29T18:00:00+00:00",
+    "by": "published_at"
+  },
+  "articles": [
+    {
+      "first_seen_at": "2026-12-02T08:12:12+00:00",
+      "id": "87a74301b4eb",
+      "lead": "NPR's Emily Feng speaks with Joseph Adinolfi of Marketwatch about the recent ups and downs in the stock market and what could be ahead for investors.",
+      "outlet": "NPR",
+      "published_at": "2026-11-29T13:31:17+00:00",
+      "source_id": "npr_economy",
+      "title": "What's behind the recent stock market swings, and what's coming next?",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6054115/whats-behind-the-recent-stock-market-swings-and-whats-coming-next"
+    },
+    {
+      "first_seen_at": "2026-12-02T08:12:12+00:00",
+      "id": "b5d7648fd58d",
+      "lead": "Many shoppers are bucking high prices this holiday season by shopping at thrift stores. NPR's Emily Feng visits Fia Thomas's thrift store in Washington, D.C. with Post reporter Maggie Penman.",
+      "outlet": "NPR",
+      "published_at": "2026-11-29T13:31:15+00:00",
+      "source_id": "npr_business",
+      "title": "Thriftmas: Holiday shoppers are choosing second-hand stores to save money this year",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6054130/thriftmas-holiday-shoppers-are-choosing-second-hand-stores-to-save-money-this-year"
+    },
+    {
+      "first_seen_at": "2026-12-02T08:12:12+00:00",
+      "id": "7752bb1fdd90",
+      "lead": "NPR's Emily Feng talks with Scott Lincicome of the Cato Institute about the US government's growing number of deals to acquire ownership stakes in private companies.",
+      "outlet": "NPR",
+      "published_at": "2026-11-29T13:31:09+00:00",
+      "source_id": "npr_economy",
+      "title": "Why the US government is increasingly acquiring stakes in private companies",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6054064/why-the-us-government-is-increasingly-acquiring-stakes-in-private-companies"
+    },
+    {
+      "first_seen_at": "2026-12-02T08:12:12+00:00",
+      "id": "69ed4b5a8b70",
+      "lead": "Netflix has narrowed its gaming push to four areas as it seeks stronger engagement, retention and a clearer payoff from games.",
+      "outlet": "CNBC",
+      "published_at": "2026-11-29T13:00:01+00:00",
+      "source_id": "cnbc_business",
+      "title": "Netflix's gaming strategy is maturing. Will it pay off?",
+      "url": "https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html"
+    },
+    {
+      "first_seen_at": "2026-12-02T08:12:12+00:00",
+      "id": "74e7a5f727bf",
+      "lead": "The term, coined by a group of British activists, was a finalist for Collins Dictionary’s Word of the Year.",
+      "outlet": "The New York Times",
+      "published_at": "2026-11-29T10:01:47+00:00",
+      "source_id": "nyt_business",
+      "title": "Cars Keep Getting Bigger. The ‘Carspreading’ Campaign Wants to Change That.",
+      "url": "https://www.nytimes.com/2026/11/29/business/carspreading-suvs-trucks.html"
+    },
+    {
+      "first_seen_at": "2026-12-02T08:12:12+00:00",
+      "id": "5ba407c4c138",
+      "lead": "The artificial intelligence boom is on track to help lift Manhattan’s office market to its strongest year since 2000. But as the real estate market tightens, A.I. companies have gotten creative.",
+      "outlet": "The New York Times",
+      "published_at": "2026-11-29T03:06:38+00:00",
+      "source_id": "nyt_business",
+      "title": "A.I. Companies Race for Space in New York, a City That Doesn’t Have Much of It",
+      "url": "https://www.nytimes.com/2026/11/28/business/ai-offices-nyc-perplexity.html"
+    },
+    {
+      "first_seen_at": "2026-12-02T08:12:12+00:00",
+      "id": "f34f73fe00f5",
+      "lead": "United Fidelity Bank is the seventh U.S. bank to fail this year, according to the FDIC.",
+      "outlet": "NPR",
+      "published_at": "2026-11-29T02:03:19+00:00",
+      "source_id": "npr_business",
+      "title": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
+      "url": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens"
+    },
+    {
+      "first_seen_at": "2026-12-02T08:12:12+00:00",
+      "id": "777b15abd9cd",
+      "lead": "Sales rose 5.8 percent this year, with gains both online and in stores. “Consumers are indeed out there shopping,” Mastercard’s chief economist said.",
+      "outlet": "The New York Times",
+      "published_at": "2026-11-28T22:44:00+00:00",
+      "source_id": "nyt_business",
+      "title": "Black Friday Shoppers Spend Big on Tech Despite Tight Budgets",
+      "url": "https://www.nytimes.com/2026/11/28/business/black-friday-shopping.html"
+    },
+    {
+      "first_seen_at": "2026-12-02T08:12:12+00:00",
+      "id": "0197668f1d5f",
+      "lead": "Fewer original series, decision fatigue and a desire for comfort have viewers escaping to the past.",
+      "outlet": "The New York Times",
+      "published_at": "2026-11-28T17:40:16+00:00",
+      "source_id": "nyt_business",
+      "title": "It’s Boom Times for Old TV Shows. New TV, Not So Much.",
+      "url": "https://www.nytimes.com/2026/11/27/business/media/old-tv-shows-mad-men.html"
+    },
+    {
+      "first_seen_at": "2026-12-02T08:12:12+00:00",
+      "id": "89a758bd0c0f",
+      "lead": "The Kingdom is moving from \"spending and delivery at any cost\" to \"spending and delivery at the right cost,\" Economic Minister Faisal Alibrahim told CNBC.",
+      "outlet": "CNBC",
+      "published_at": "2026-11-28T06:00:01+00:00",
+      "source_id": "cnbc_economy",
+      "title": "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
+      "url": "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html"
+    },
+    {
+      "first_seen_at": "2026-12-02T08:12:12+00:00",
+      "id": "d324f2cba3e0",
+      "lead": "The commercial appeared during a “Saturday Night Live” holiday special on Wednesday.",
+      "outlet": "The New York Times",
+      "published_at": "2026-11-28T00:46:42+00:00",
+      "source_id": "nyt_business",
+      "title": "NBC Pulls an Ad That Some Described as Antisemitic",
+      "url": "https://www.nytimes.com/2026/11/27/business/media/nbc-ad-snl.html"
+    }
+  ]
+}
