@@ -22,7 +22,6 @@ from urllib.parse import urlsplit, urlunsplit
 import feedparser
 import yaml
 
-ROOT = Path(__file__).resolve().parents[2]
 USER_AGENT = "news-agent-student-project/0.1 (+https://github.com)"
 LEAD_MAX_CHARS = 500
 SEEN_RETENTION = timedelta(days=7)
@@ -154,8 +153,9 @@ def collect(sources: list[dict], state_dir: Path, now: datetime | None = None, f
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="경제 뉴스 RSS 수집")
-    parser.add_argument("--sources", type=Path, default=ROOT / "config" / "sources.yaml")
-    parser.add_argument("--state-dir", type=Path, default=ROOT / "state")
+    # 경로는 실행한 위치(저장소 루트) 기준이에요. 설치된 패키지 위치와 상관없어요
+    parser.add_argument("--sources", type=Path, default=Path("config/sources.yaml"))
+    parser.add_argument("--state-dir", type=Path, default=Path("state"))
     args = parser.parse_args(argv)
 
     sources = load_sources(args.sources)
