@@ -1,0 +1,65 @@
+# 정해진 시간마다 기사를 새로 모으고, 5단계 프롬프트 체인으로 브리핑을 만들어 웹사이트에 올려요.
+# Claude Code는 Pro 구독 토큰(CLAUDE_CODE_OAUTH_TOKEN)으로 인증해요. API 키는 쓰지 않아요.
+name: brief
+
+on:
+  schedule:
+    - cron: "40 */3 * * *"   # 3시간마다 40분 (UTC). 수집(매시 17분)과 겹치지 않게
+  workflow_dispatch:          # 시연·테스트용 수동 실행
+
+permissions:
+  contents: write
+
+concurrency:
+  group: state-writer         # collect와 같은 그룹이라 state/를 동시에 고치지 않아요
+  cancel-in-progress: false
+
+jobs:
+  brief:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Install
+        run: |
+          pip install .
+          npm install -g @anthropic-ai/claude-code
+          claude --version
+
+      - name: Collect latest articles
+        run: python -m news_agent.collect
+
+      - name: Brief
+        id: brief
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        run: |
+          set +e
+          python -m news_agent.brief
+          echo "code=$?" >> "$GITHUB_OUTPUT"
+
+      # 브리핑이 실패해도 실행 기록(state/runs.jsonl, state/failed/)은 남겨요
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/ docs/data/
+          if git diff --cached --quiet; then
+            echo "바뀐 내용 없음"
+          else
+            git commit -m "brief: $(date -u +%Y-%m-%dT%H:%MZ)"
+            git pull --rebase
+            git push
+          fi
+
+      - name: Fail if briefing failed
+        if: steps.brief.outputs.code != '0'
+        run: |
+          echo "브리핑이 실패했어요. state/runs.jsonl의 마지막 줄을 확인하세요."
+          exit 1
