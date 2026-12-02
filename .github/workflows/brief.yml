@@ -34,6 +34,15 @@ jobs:
       - name: Collect latest articles
         run: python -m news_agent.collect
 
+      # 토큰이 만료되거나 잘못됐으면 여기서 바로 알 수 있어요 (입력 약 2천 토큰)
+      - name: Check Claude login
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        run: |
+          cd "$(mktemp -d)"
+          echo 'Reply with exactly: ok' | claude -p --output-format json --tools "" --strict-mcp-config > out.json
+          python -c "import json,sys; d=json.load(open('out.json')); print(d.get('subtype'), str(d.get('result'))[:200]); sys.exit(1 if d.get('is_error') else 0)"
+
       - name: Brief
         id: brief
         env:
