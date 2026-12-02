@@ -4,34 +4,44 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>한 시간의 미국 경제</title>
-  <meta name="description" content="미국 경제 기사를 일정 시간마다 모아 한국어 브리핑으로 정리해요.">
+  <meta name="description" content="미국 경제 기사를 일정 시간마다 모아 한국어 한 줄 요약으로 정리해요.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="site-header">
     <div class="wrap">
-      <h1 class="site-title">한 시간의 미국 경제</h1>
+      <a class="site-title" href="#">한 시간의 미국 경제</a>
       <p class="site-sub">미국 경제 기사를 일정 시간마다 모아 한국어로 정리해요</p>
-      <p class="updated" id="updated"></p>
     </div>
   </header>
 
-  <main class="wrap">
-    <div id="alert" class="alert" hidden></div>
+  <!-- 두 화면을 옆으로 나란히 두고, 자세히 보기로 넘어가면 옆으로 밀어요 -->
+  <main class="viewport">
+    <div class="track" id="track">
+      <section class="screen" id="list-screen" aria-label="한 줄 요약 목록">
+        <div class="wrap">
+          <div id="hero" class="hero">
+            <p class="loading">브리핑을 불러오는 중이에요…</p>
+          </div>
+          <h2 class="timeline-title">지난 한 줄 요약</h2>
+          <ol id="timeline" class="timeline"></ol>
+        </div>
+      </section>
 
-    <article id="briefing" class="briefing" aria-live="polite">
-      <p class="loading">브리핑을 불러오는 중이에요…</p>
-    </article>
-
-    <section class="history" aria-labelledby="history-title">
-      <h2 id="history-title">지난 브리핑</h2>
-      <ol id="history" class="history-list"></ol>
-    </section>
+      <section class="screen off" id="detail-screen" aria-label="브리핑 자세히 보기" inert>
+        <div class="wrap">
+          <button type="button" class="back" id="back">
+            <span aria-hidden="true">‹</span> 한 줄 요약으로
+          </button>
+          <article id="detail" class="detail" aria-live="polite"></article>
+        </div>
+      </section>
+    </div>
   </main>
 
   <footer class="site-footer">
     <div class="wrap">
-      <p><strong>AI가 만든 요약이며 투자 조언이 아니에요.</strong> 내용은 원문 기사를 바탕으로 하지만 틀릴 수 있으니, 중요한 내용은 각 이슈의 원문 링크에서 확인해 주세요.</p>
+      <p><strong>AI가 만든 요약이며 투자 조언이 아니에요.</strong> 원문 기사를 바탕으로 하지만 틀릴 수 있으니, 중요한 내용은 원문 링크에서 확인해 주세요.</p>
       <p>원문 매체: The New York Times, NPR, CNBC, MarketWatch, Federal Reserve (RSS의 제목·리드문만 사용)</p>
       <p>프롬프트 엔지니어링 기말 프로젝트 · <a href="https://github.com/minki27/news-agent">소스 코드</a></p>
     </div>
