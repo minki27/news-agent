@@ -1,0 +1,44 @@
+# 1단계: 경제 뉴스 RSS를 매시간 수집해서 state/에 쌓아요.
+# Claude를 부르지 않으니 구독 사용량을 쓰지 않아요.
+name: collect
+
+on:
+  schedule:
+    - cron: "17 * * * *"   # 매시 17분 (UTC). 정각은 GitHub가 붐벼서 피해요
+  workflow_dispatch:        # 시연·테스트용 수동 실행
+
+permissions:
+  contents: write
+
+concurrency:
+  group: state-writer       # state/를 고치는 작업은 한 번에 하나만
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install
+        run: pip install .
+
+      - name: Collect
+        run: python -m news_agent.collect
+
+      - name: Commit new articles
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/
+          if git diff --cached --quiet; then
+            echo "새 기사 없음"
+          else
+            git commit -m "collect: $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push
+          fi

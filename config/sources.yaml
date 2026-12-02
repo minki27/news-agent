@@ -1,0 +1,36 @@
+# 경제 뉴스 RSS 피드 목록
+# 2026-12-02에 응답과 최신 기사를 확인한 피드만 넣었어요.
+# 제외: WSJ Markets(2025년 이후 갱신 없음), BLS(403 차단), Yahoo Finance(404)
+sources:
+  - id: nyt_business
+    outlet: The New York Times
+    section: Business
+    url: https://rss.nytimes.com/services/xml/rss/nyt/Business.xml
+  - id: nyt_economy
+    outlet: The New York Times
+    section: Economy
+    url: https://rss.nytimes.com/services/xml/rss/nyt/Economy.xml
+  - id: npr_economy
+    outlet: NPR
+    section: Economy
+    url: https://feeds.npr.org/1017/rss.xml
+  - id: npr_business
+    outlet: NPR
+    section: Business
+    url: https://feeds.npr.org/1006/rss.xml
+  - id: cnbc_economy
+    outlet: CNBC
+    section: Economy
+    url: https://www.cnbc.com/id/20910258/device/rss/rss.html
+  - id: cnbc_business
+    outlet: CNBC
+    section: Business
+    url: https://www.cnbc.com/id/10001147/device/rss/rss.html
+  - id: marketwatch_top
+    outlet: MarketWatch
+    section: Top Stories
+    url: https://feeds.content.dowjones.io/public/rss/mw_topstories
+  - id: fed_press
+    outlet: Federal Reserve
+    section: Press Releases
+    url: https://www.federalreserve.gov/feeds/press_all.xml
