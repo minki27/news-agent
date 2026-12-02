@@ -8,3 +8,6 @@ __pycache__/
 
 # 중간발표 자료는 공개 저장소에 올리지 않아요
 presentation/
+
+# 로컬 미리보기 설정
+.claude/

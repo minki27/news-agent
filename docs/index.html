@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>한 시간의 미국 경제</title>
+  <meta name="description" content="미국 경제 기사를 일정 시간마다 모아 한국어 브리핑으로 정리해요.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <h1 class="site-title">한 시간의 미국 경제</h1>
+      <p class="site-sub">미국 경제 기사를 일정 시간마다 모아 한국어로 정리해요</p>
+      <p class="updated" id="updated"></p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div id="alert" class="alert" hidden></div>
+
+    <article id="briefing" class="briefing" aria-live="polite">
+      <p class="loading">브리핑을 불러오는 중이에요…</p>
+    </article>
+
+    <section class="history" aria-labelledby="history-title">
+      <h2 id="history-title">지난 브리핑</h2>
+      <ol id="history" class="history-list"></ol>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p><strong>AI가 만든 요약이며 투자 조언이 아니에요.</strong> 내용은 원문 기사를 바탕으로 하지만 틀릴 수 있으니, 중요한 내용은 각 이슈의 원문 링크에서 확인해 주세요.</p>
+      <p>원문 매체: The New York Times, NPR, CNBC, MarketWatch, Federal Reserve (RSS의 제목·리드문만 사용)</p>
+      <p>프롬프트 엔지니어링 기말 프로젝트 · <a href="https://github.com/minki27/news-agent">소스 코드</a></p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
