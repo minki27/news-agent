@@ -1,0 +1,131 @@
+{
+  "next_id": 19,
+  "issues": {
+    "i1": {
+      "first_seen_at": "2026-12-02T09:01:35+00:00",
+      "max_importance": 4,
+      "title_ko": "엔비디아 AI 칩 중국 밀반입 의혹",
+      "last_seen_at": "2026-12-02T09:01:35+00:00",
+      "last_direction": "negative"
+    },
+    "i2": {
+      "first_seen_at": "2026-12-02T09:01:35+00:00",
+      "max_importance": 4,
+      "title_ko": "10월 구인 건수 2년여 만에 최고",
+      "last_seen_at": "2026-12-02T09:01:35+00:00",
+      "last_direction": "positive"
+    },
+    "i3": {
+      "first_seen_at": "2026-12-02T09:01:35+00:00",
+      "max_importance": 4,
+      "title_ko": "워런 버핏 96세로 별세",
+      "last_seen_at": "2026-12-02T09:01:35+00:00",
+      "last_direction": "neutral"
+    },
+    "i4": {
+      "first_seen_at": "2026-12-02T09:01:35+00:00",
+      "max_importance": 3,
+      "title_ko": "블랙프라이데이·사이버먼데이 소비 견조",
+      "last_seen_at": "2026-12-02T09:01:35+00:00",
+      "last_direction": "positive"
+    },
+    "i5": {
+      "first_seen_at": "2026-12-02T09:01:35+00:00",
+      "max_importance": 3,
+      "title_ko": "국채 금리·유가 동반 급등",
+      "last_seen_at": "2026-12-02T09:01:35+00:00",
+      "last_direction": "mixed"
+    },
+    "i6": {
+      "first_seen_at": "2026-12-02T09:01:35+00:00",
+      "max_importance": 3,
+      "title_ko": "이민 단속으로 성장률 0.2%p 둔화 전망",
+      "last_seen_at": "2026-12-02T09:01:35+00:00",
+      "last_direction": "negative"
+    },
+    "i7": {
+      "first_seen_at": "2026-12-02T09:01:35+00:00",
+      "max_importance": 3,
+      "title_ko": "포드, 독일 생산 중단·최대 22억 달러 비용",
+      "last_seen_at": "2026-12-02T09:01:35+00:00",
+      "last_direction": "negative"
+    },
+    "i8": {
+      "first_seen_at": "2026-12-02T09:01:35+00:00",
+      "max_importance": 3,
+      "title_ko": "AI 인프라 네오클라우드 주가 급등",
+      "last_seen_at": "2026-12-02T09:01:35+00:00",
+      "last_direction": "positive"
+    },
+    "i9": {
+      "first_seen_at": "2026-12-02T09:01:35+00:00",
+      "max_importance": 2,
+      "title_ko": "11월 내부자 자사주 매수 3년래 최고",
+      "last_seen_at": "2026-12-02T09:01:35+00:00",
+      "last_direction": "positive"
+    },
+    "i10": {
+      "first_seen_at": "2026-12-02T09:01:35+00:00",
+      "max_importance": 2,
+      "title_ko": "러트닉 상무장관 상원 증언 확정",
+      "last_seen_at": "2026-12-02T09:01:35+00:00",
+      "last_direction": "neutral"
+    },
+    "i11": {
+      "first_seen_at": "2026-12-02T09:01:35+00:00",
+      "max_importance": 2,
+      "title_ko": "연준, FedNow 중개기관 이용 규정 확정",
+      "last_seen_at": "2026-12-02T09:01:35+00:00",
+      "last_direction": "neutral"
+    },
+    "i12": {
+      "first_seen_at": "2026-12-02T09:01:35+00:00",
+      "max_importance": 2,
+      "title_ko": "올스테이트·프루덴셜 장기 시스템 장애",
+      "last_seen_at": "2026-12-02T09:01:35+00:00",
+      "last_direction": "negative"
+    },
+    "i13": {
+      "first_seen_at": "2026-12-02T09:01:35+00:00",
+      "max_importance": 2,
+      "title_ko": "AI 규제 촉구에도 앤트로픽 투자 몰려",
+      "last_seen_at": "2026-12-02T09:01:35+00:00",
+      "last_direction": "neutral"
+    },
+    "i14": {
+      "first_seen_at": "2026-12-02T09:01:35+00:00",
+      "max_importance": 2,
+      "title_ko": "앤트로픽, 암호 해독 '이론적' 진전 발표",
+      "last_seen_at": "2026-12-02T09:01:35+00:00",
+      "last_direction": "neutral"
+    },
+    "i15": {
+      "first_seen_at": "2026-12-02T09:01:35+00:00",
+      "max_importance": 2,
+      "title_ko": "트럼프 아동계좌 미수령 다수, 90억 달러 적립",
+      "last_seen_at": "2026-12-02T09:01:35+00:00",
+      "last_direction": "neutral"
+    },
+    "i16": {
+      "first_seen_at": "2026-12-02T09:01:35+00:00",
+      "max_importance": 2,
+      "title_ko": "캔자스시티, 고층 데이터센터 건설 불허",
+      "last_seen_at": "2026-12-02T09:01:35+00:00",
+      "last_direction": "neutral"
+    },
+    "i17": {
+      "first_seen_at": "2026-12-02T09:01:35+00:00",
+      "max_importance": 1,
+      "title_ko": "베선트 재무장관 인물 조명",
+      "last_seen_at": "2026-12-02T09:01:35+00:00",
+      "last_direction": "neutral"
+    },
+    "i18": {
+      "first_seen_at": "2026-12-02T09:01:35+00:00",
+      "max_importance": 1,
+      "title_ko": "얼리전트항공, 아마존 레오 기내 와이파이 도입",
+      "last_seen_at": "2026-12-02T09:01:35+00:00",
+      "last_direction": "neutral"
+    }
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "id": "2026-12-02T0901Z",
+  "generated_at": "2026-12-02T09:01:35+00:00",
+  "window": {
+    "start": "2026-12-02T06:01:35+00:00",
+    "end": "2026-12-02T09:01:35+00:00",
+    "article_count": 173
+  },
+  "quiet": false,
+  "headline": "구인 건수와 연말 소비는 견조하지만, 엔비디아 AI 칩의 중국 밀반입 의혹이 부담이에요",
+  "mood": {
+    "label": "다소 낙관",
+    "score": 1,
+    "confidence": "medium",
+    "change_vs_last": "unknown",
+    "reasons": [
+      "10월 구인 건수가 2024년 5월 이후 가장 많아, 기업들의 인력 수요가 아직 탄탄해요.",
+      "물가 상승률(인플레이션)에 대한 걱정 속에서도 블랙프라이데이부터 사이버먼데이까지 소비가 높은 수준을 유지했어요.",
+      "반면 엔비디아의 AI 칩 중국 밀반입 의혹과 이민 단속에 따른 성장 둔화 전망은 부담이에요."
+    ]
+  },
+  "top_issues": [
+    {
+      "issue_id": "i1",
+      "title": "엔비디아 AI 칩 중국 밀반입 의혹",
+      "status": "new",
+      "what": "뉴욕타임스(The New York Times)에 따르면 엔비디아(Nvidia)의 가장 강력한 AI 칩을 탑재한 서버 약 400대가 앨리스 황(Alice Huang)과 그 가족과 연결된 중국 기업들에서 발견됐고, 엔비디아가 밀반입 우려가 커지는 동안에도 경고 신호를 무시했다는 보도가 나왔어요. 젠슨 황(Jensen Huang) 최고경영자는 미국 하원 비공개 면담에서 수출이 제한된 칩이 중국으로 갈 것이라고는 생각하지 않았다고 말했어요.",
+      "why_it_matters": "미국이 중국을 견제하려고 만든 수출 통제를 대표 AI 기업이 제대로 지키지 않았다는 의혹이어서, 엔비디아의 규제·법적 위험이 커질 수 있어요.",
+      "sources": [
+        {
+          "id": "f885a1a81082",
+          "outlet": "The New York Times",
+          "title": "How Nvidia’s A.I. Chips Were Smuggled Into China",
+          "url": "https://www.nytimes.com/video/business/100000011316084/how-nvidias-ai-chips-were-smuggled-into-china.html"
+        },
+        {
+          "id": "b4253bec739e",
+          "outlet": "The New York Times",
+          "title": "Nvidia Ignored Warning Signs as Chinese Chip Smuggling Fears Rose",
+          "url": "https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html"
+        },
+        {
+          "id": "f503cd643d3e",
+          "outlet": "The New York Times",
+          "title": "Restricted Nvidia Chips Found at Firms in China Linked to Alice Huang",
+          "url": "https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html"
+        },
+        {
+          "id": "f88e00a62806",
+          "outlet": "MarketWatch",
+          "title": "Jensen Huang tells lawmakers Nvidia didn’t believe its restricted chips would go to China",
+          "url": "https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i2",
+      "title": "10월 구인 건수 2년여 만에 최고",
+      "status": "new",
+      "what": "10월 미국의 구인 건수(기업이 사람을 뽑으려고 내놓은 빈 일자리 수)는 774만 개로, 9월보다 21만 4,000개 늘었어요. 2024년 5월 이후 가장 많은 수준이에요.",
+      "why_it_matters": "일자리가 많다는 건 기업들이 아직 인력을 필요로 한다는 뜻이라서, 노동시장이 크게 식지 않았다는 신호로 읽혀요.",
+      "sources": [
+        {
+          "id": "3fa66f0b8c99",
+          "outlet": "CNBC",
+          "title": "Job openings rose in October to highest level in more than two years",
+          "url": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i4",
+      "title": "블랙프라이데이·사이버먼데이 소비 견조",
+      "status": "new",
+      "what": "경제에 대한 걱정이 있었지만, 올해 블랙프라이데이부터 사이버먼데이까지 할인 기간에 소비자들은 높은 수준으로 돈을 썼어요. 한편 사람 대신 물건을 사 주는 AI 에이전트가 1년 중 쇼핑이 가장 많은 주에 산 물건은 약 2,000만 달러($20 million)어치에 그쳤어요.",
+      "why_it_matters": "미국 경제에서 큰 비중을 차지하는 가계 소비가 물가 상승률(인플레이션) 속에서도 버티고 있다는 점을 보여줘요.",
+      "sources": [
+        {
+          "id": "edce90d64a43",
+          "outlet": "CNBC",
+          "title": "Black Friday and Cyber Monday spending stays strong despite inflation",
+          "url": "https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html"
+        },
+        {
+          "id": "622b48d6bf8c",
+          "outlet": "The New York Times",
+          "title": "Who Used A.I. Agents to Shop Over Black Friday? Hardly Anyone.",
+          "url": "https://www.nytimes.com/2026/12/01/technology/ai-agents-black-friday.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i3",
+      "title": "워런 버핏 96세로 별세",
+      "status": "new",
+      "what": "버크셔 해서웨이(Berkshire Hathaway)를 이끈 억만장자 투자자 워런 버핏(Warren Buffett)이 96세로 세상을 떠났어요. 그는 세계 최고 부자 중 한 명이었고, 실용적인 투자 철학으로 일반 투자자와 월가 모두에게 존경받았어요.",
+      "why_it_matters": "미국 투자 문화를 상징하던 인물이 떠나면서, 그가 일군 버크셔 해서웨이에도 시장의 관심이 쏠릴 수 있어요.",
+      "sources": [
+        {
+          "id": "0a81bf0ee6f0",
+          "outlet": "The New York Times",
+          "title": "Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96",
+          "url": "https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i5",
+      "title": "국채 금리·유가 동반 급등",
+      "status": "new",
+      "what": "국채 금리(미국 정부가 돈을 빌릴 때 내는 이자율)와 유가가 함께 빠르게 오르고 있어요. 마켓워치(MarketWatch)는 이번에는 이 움직임이 경제에 좋은 소식일 수 있다고 분석했어요.",
+      "why_it_matters": "금리와 유가가 오르면 보통 기업과 가계의 부담이 커지지만, 경기가 좋아질 거라는 기대를 반영한 것이라면 해석이 달라질 수 있어요.",
+      "sources": [
+        {
+          "id": "d87948e7d706",
+          "outlet": "MarketWatch",
+          "title": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
+          "url": "https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc?mod=mw_rss_topstories"
+        }
+      ]
+    }
+  ],
+  "changes_since_last": "",
+  "alert": {
+    "level": "watch",
+    "reason": "엔비디아 AI 칩의 중국 밀반입 의혹에 기사 4건이 나왔고, 하원 면담까지 이어져 규제·법적 위험을 지켜볼 필요가 있어요."
+  },
+  "watchlist": [
+    "엔비디아 칩 밀반입 의혹을 둘러싼 의회 조사가 어떻게 이어지는지",
+    "백악관이 확인한 하워드 러트닉(Howard Lutnick) 상무장관의 상원 은행위원회(Senate Banking Committee) 증언",
+    "국채 금리와 유가가 함께 오르는 흐름이 계속되는지"
+  ],
+  "stats": {
+    "picked": 40,
+    "kept": 22,
+    "issues": 18
+  }
+}
