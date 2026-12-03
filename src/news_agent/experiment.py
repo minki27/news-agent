@@ -107,11 +107,13 @@ def render_chain_md(out: dict, by_id: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
-def run_once(set_data: dict, version: str, cfg: dict, runner, glossary: dict) -> tuple[dict, str]:
+def run_once(set_data: dict, version: str, cfg: dict, runner, glossary: dict, model: str | None = None) -> tuple[dict, str]:
     articles = set_data["articles"]
     by_id = {a["id"]: a for a in articles}
     started = datetime.now(timezone.utc)
-    record = {"set": set_data["name"], "version": version, "desc": cfg["desc"], "started_at": started.isoformat()}
+    # 모델이 다르면 결과를 비교할 수 없어서, 어떤 모델로 돌렸는지 함께 남겨요
+    record = {"set": set_data["name"], "version": version, "desc": cfg["desc"], "model": model or "default",
+              "started_at": started.isoformat()}
 
     if cfg["type"] == "single":
         system = Path(cfg["prompt"]).read_text(encoding="utf-8")
@@ -291,7 +293,7 @@ def main(argv: list[str] | None = None) -> int:
         runner = make_runner(settings.get("model"), settings["step_timeout_sec"])
         glossary = yaml.safe_load(Path("config/glossary.yaml").read_text(encoding="utf-8"))
         for _ in range(args.repeat):
-            record, md = run_once(set_data, args.version, versions[args.version], runner, glossary)
+            record, md = run_once(set_data, args.version, versions[args.version], runner, glossary, settings.get("model"))
             base, n = next_run_dir(args.set, args.version)
             write_json(base / f"run{n}.json", record)
             (base / f"run{n}.md").write_text(md, encoding="utf-8")

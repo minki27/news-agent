@@ -99,7 +99,7 @@ def run(*, now: datetime, settings: dict, state_dir: Path, data_dir: Path, promp
         return {"status": "dry_run", "window": window, "picked": [compact(a) for a in picked]}
 
     base = {"id": bid, "generated_at": now.isoformat(), "window": window}
-    record = {"at": now.isoformat(), "id": bid, "window": window, "picked": len(picked)}
+    record = {"at": now.isoformat(), "id": bid, "window": window, "picked": len(picked), "model": cfg.get("model")}
 
     def finish_quiet(reason: str) -> dict:
         quiet = {**base, "quiet": True, "headline": QUIET_HEADLINE, "top_issues": [],

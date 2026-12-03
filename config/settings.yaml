@@ -3,7 +3,7 @@ briefing:
   max_articles: 40        # 한 번에 체인에 넣는 최대 기사 수 (최신 발행 순). 구독 사용량을 아껴요
   min_articles: 5         # 이보다 적으면 Claude를 부르지 않고 "특이사항 없음"으로 기록
   first_window_hours: 3   # 첫 실행처럼 직전 브리핑이 없을 때 볼 시간 범위
-  model: null             # null이면 Claude Code 기본 모델. 예: sonnet, opus, haiku
+  model: sonnet           # Pro 사용량을 아끼려고 Sonnet(현재 Claude Sonnet 5.5). null이면 Claude Code 기본 모델(Opus)
   step_timeout_sec: 300   # 단계 하나의 최대 실행 시간
   index_limit: 200        # 웹사이트 목록에 남길 브리핑 수
 issues:
