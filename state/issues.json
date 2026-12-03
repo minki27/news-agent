@@ -1,11 +1,11 @@
 {
-  "next_id": 42,
+  "next_id": 46,
   "issues": {
     "i1": {
       "first_seen_at": "2026-12-02T09:01:35+00:00",
       "max_importance": 4,
-      "title_ko": "젠슨 황 청문회, 공화당 강한 질타",
-      "last_seen_at": "2026-12-03T18:53:10+00:00",
+      "title_ko": "젠슨 황 상원 증언, 중국 밀수 인정",
+      "last_seen_at": "2026-12-03T21:57:12+00:00",
       "last_direction": "negative"
     },
     "i2": {
@@ -287,6 +287,34 @@
       "title_ko": "빅토리아시크릿, 아도어미 브랜드 정리",
       "last_seen_at": "2026-12-03T18:53:10+00:00",
       "last_direction": "neutral"
+    },
+    "i42": {
+      "first_seen_at": "2026-12-03T21:57:12+00:00",
+      "max_importance": 4,
+      "title_ko": "11월 고용보고서 발표 앞두고 기대 집중",
+      "last_seen_at": "2026-12-03T21:57:12+00:00",
+      "last_direction": "neutral"
+    },
+    "i43": {
+      "first_seen_at": "2026-12-03T21:57:12+00:00",
+      "max_importance": 4,
+      "title_ko": "트럼프, 워시 연준 의장 통화 주장",
+      "last_seen_at": "2026-12-03T21:57:12+00:00",
+      "last_direction": "mixed"
+    },
+    "i44": {
+      "first_seen_at": "2026-12-03T21:57:12+00:00",
+      "max_importance": 3,
+      "title_ko": "AI 투자 쏠림에 S&P500 노출 확대",
+      "last_seen_at": "2026-12-03T21:57:12+00:00",
+      "last_direction": "negative"
+    },
+    "i45": {
+      "first_seen_at": "2026-12-03T21:57:12+00:00",
+      "max_importance": 2,
+      "title_ko": "저가 매수 확신, 증시 정점 경고",
+      "last_seen_at": "2026-12-03T21:57:12+00:00",
+      "last_direction": "negative"
     }
   }
 }
