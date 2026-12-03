@@ -35,8 +35,13 @@ def attach_sources(briefing: dict, articles: dict[str, dict]) -> dict:
 
 
 def publish(data_dir: Path, briefing: dict, index_limit: int) -> None:
-    write_json(data_dir / "briefings" / f"{briefing['id']}.json", briefing)
     index = load_json(data_dir / "index.json", {"briefings": []})
+    if briefing.get("quiet"):
+        # 기사가 적어 건너뛴 시간대는 사이트에 올리지 않아요. 마지막으로 확인한 시각만 남겨요
+        index["checked_at"] = briefing["generated_at"]
+        write_json(data_dir / "index.json", index)
+        return
+    write_json(data_dir / "briefings" / f"{briefing['id']}.json", briefing)
     entry = {
         "id": briefing["id"],
         "window_end": briefing["window"]["end"],
@@ -46,6 +51,7 @@ def publish(data_dir: Path, briefing: dict, index_limit: int) -> None:
         "mood": briefing.get("mood", {}).get("label"),
         "alert": briefing.get("alert", {}).get("level", "none"),
     }
-    rest = [b for b in index["briefings"] if b["id"] != entry["id"]]
-    index = {"updated_at": briefing["generated_at"], "briefings": ([entry] + rest)[:index_limit]}
+    rest = [b for b in index["briefings"] if b["id"] != entry["id"] and not b.get("quiet")]
+    index = {"updated_at": briefing["generated_at"], "checked_at": briefing["generated_at"],
+             "briefings": ([entry] + rest)[:index_limit]}
     write_json(data_dir / "index.json", index)

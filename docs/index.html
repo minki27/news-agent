@@ -23,8 +23,12 @@
           <div id="hero" class="hero">
             <p class="loading">브리핑을 불러오는 중이에요…</p>
           </div>
-          <h2 class="timeline-title">지난 한 줄 요약</h2>
+          <div class="timeline-head">
+            <h2 class="timeline-title" id="timeline-title">지난 한 줄 요약</h2>
+            <span class="timeline-count" id="timeline-count"></span>
+          </div>
           <ol id="timeline" class="timeline"></ol>
+          <nav id="pager" class="pager" aria-label="지난 요약 페이지" hidden></nav>
         </div>
       </section>
 

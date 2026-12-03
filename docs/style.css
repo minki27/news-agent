@@ -122,13 +122,24 @@ button { font: inherit; color: inherit; }
 .chip.alert { background: var(--neg); color: var(--surface); }
 
 /* ---------- 지난 한 줄 요약 타임라인 ---------- */
-.timeline-title { margin: 0 0 8px; font-size: 15px; color: var(--muted); font-weight: 600; }
+.timeline-head { display: flex; align-items: baseline; justify-content: space-between; margin: 0 0 4px; scroll-margin-top: 16px; }
+.timeline-title { margin: 0; font-size: 15px; color: var(--muted); font-weight: 600; scroll-margin-top: 16px; }
+.timeline-count { font-size: 13px; color: var(--muted); }
 .timeline { list-style: none; margin: 0; padding: 0; }
 .timeline li { border-top: 1px solid var(--border); }
 .timeline li:last-child { border-bottom: 1px solid var(--border); }
+.timeline li.day {
+  padding: 18px 4px 6px;
+  border-top: 0;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--brand);
+}
+.timeline li.day + li { border-top: 1px solid var(--border); }
+.timeline .empty-row { padding: 16px 4px; color: var(--muted); font-size: 14px; }
 .row {
   display: grid;
-  grid-template-columns: 92px 1fr 32px;
+  grid-template-columns: 56px 1fr 32px;
   align-items: center;
   gap: 12px;
   width: 100%;
@@ -139,14 +150,27 @@ button { font: inherit; color: inherit; }
   cursor: pointer;
 }
 .row:hover, .row:focus-visible { background: var(--surface-2); border-radius: 10px; }
-.row .when { font-size: 12px; line-height: 1.4; color: var(--muted); }
-.row .when b { display: block; font-size: 13px; color: var(--text); font-weight: 600; }
+.row .when { font-size: 14px; font-weight: 600; color: var(--text); font-variant-numeric: tabular-nums; }
 .row .line { font-size: 16px; line-height: 1.55; }
 .row .line .chip { margin-right: 6px; vertical-align: 1px; }
 .row .go { font-size: 24px; color: var(--brand); text-align: center; }
-.row.quiet { cursor: default; padding: 8px 4px; }
-.row.quiet:hover { background: none; }
-.row.quiet .line { font-size: 13px; color: var(--muted); }
+
+/* ---------- 페이지 번호 ---------- */
+.pager { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin: 24px 0 8px; }
+.pager .page {
+  min-width: 36px;
+  padding: 6px 10px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--text);
+  font-size: 14px;
+  text-align: center;
+  text-decoration: none;
+}
+.pager a.page:hover, .pager a.page:focus-visible { border-color: var(--brand); color: var(--brand-strong); }
+.pager .page[aria-current="page"] { background: var(--brand); border-color: var(--brand); color: var(--surface); font-weight: 700; }
+.pager .gap { border-color: transparent; background: none; color: var(--muted); }
 
 /* ---------- 자세히 보기 ---------- */
 .back {
@@ -204,11 +228,11 @@ button { font: inherit; color: inherit; }
 @media (max-width: 560px) {
   .hero { padding: 32px 18px 26px; margin-top: 16px; }
   .hero-headline { font-size: 23px; }
-  .row { grid-template-columns: 1fr 24px; gap: 4px 8px; }
-  .row .when { grid-column: 1; }
-  .row .when b { display: inline; margin-right: 6px; }
+  .row { grid-template-columns: 1fr 24px; gap: 2px 8px; }
+  .row .when { grid-column: 1; font-size: 13px; }
   .row .line { grid-column: 1; }
   .row .go { grid-column: 2; grid-row: 1 / span 2; }
+  .pager .step { flex-basis: 100%; order: 1; }
   .detail { padding: 22px 18px; }
   .detail-headline { font-size: 20px; }
 }

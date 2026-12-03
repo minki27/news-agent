@@ -106,8 +106,21 @@ def test_few_articles_is_quiet_without_calling_claude(tmp_path):
     fake = FakeClaude(responses())
     result = run_brief(tmp_path, fake)
     assert result["status"] == "quiet" and fake.calls == []
+    # 건너뛴 시간대는 목록에 올리지 않고, 확인한 시각만 남겨요
     index = json.loads((tmp_path / "data" / "index.json").read_text(encoding="utf-8"))
-    assert index["briefings"][0]["quiet"] is True
+    assert index["briefings"] == [] and index["checked_at"] == NOW.isoformat()
+    assert not (tmp_path / "data" / "briefings").exists()
+
+
+def test_quiet_run_keeps_previous_briefings_in_index(tmp_path):
+    make_articles(tmp_path / "state", 6, NOW - timedelta(hours=1))
+    first = run_brief(tmp_path, FakeClaude(responses()))
+    later = NOW + timedelta(hours=3)
+    make_articles(tmp_path / "state", 1, later - timedelta(hours=1))
+    assert run_brief(tmp_path, FakeClaude(responses()), now=later)["status"] == "quiet"
+    index = json.loads((tmp_path / "data" / "index.json").read_text(encoding="utf-8"))
+    assert [b["id"] for b in index["briefings"]] == [first["id"]]
+    assert index["checked_at"] == later.isoformat()
 
 
 def test_bad_json_is_retried_once(tmp_path):

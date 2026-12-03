@@ -1,8 +1,10 @@
-// 메인 화면: 최신 한 줄 요약을 가운데 크게, 그 아래로 지난 한 줄 요약을 시간순으로 보여줘요.
-// ">"를 누르면 화면이 옆으로 넘어가 그 시간대의 이슈와 원문 기사를 보여줘요. 주소는 #/b/<id>예요.
+// 메인 화면: 최신 한 줄 요약을 가운데 크게, 그 아래로 지난 한 줄 요약을 날짜별로 쭉 보여줘요.
+// 지난 요약이 많아지면 20개씩 페이지(1, 2, 3 …)로 나눠요. 주소: #/p/2
+// ">"를 누르면 화면이 옆으로 넘어가 그 시간대의 이슈와 원문 기사를 보여줘요. 주소: #/b/<id>
 // 기사 제목과 LLM이 쓴 글은 모두 textContent로 넣어서, 그 안의 HTML이 실행되지 않아요.
 
 const DATA = "data/";
+const PAGE_SIZE = 20;
 const MOOD_CLASS = { "비관": "m-2", "다소 비관": "m-1", "중립": "m0", "다소 낙관": "m1", "낙관": "m2" };
 const STATUS_LABEL = { new: "새 이슈", ongoing: "진행 중", escalating: "악화", easing: "완화" };
 const CHANGE_LABEL = { better: "직전보다 나아짐", worse: "직전보다 나빠짐", same: "직전과 비슷" };
@@ -10,6 +12,7 @@ const ALERT_LABEL = { watch: "주의", alert: "경보" };
 
 const TZ = { timeZone: "Asia/Seoul" };
 const dayFmt = new Intl.DateTimeFormat("ko-KR", { ...TZ, month: "numeric", day: "numeric", weekday: "short" });
+const dayLongFmt = new Intl.DateTimeFormat("ko-KR", { ...TZ, year: "numeric", month: "long", day: "numeric", weekday: "long" });
 const timeFmt = new Intl.DateTimeFormat("ko-KR", { ...TZ, hour: "2-digit", minute: "2-digit", hour12: false });
 const fullFmt = (iso) => `${dayFmt.format(new Date(iso))} ${timeFmt.format(new Date(iso))} (한국 시간)`;
 
@@ -43,7 +46,11 @@ async function getJson(path) {
 
 const moodChip = (label) => label ? el("span", { class: `chip ${MOOD_CLASS[label] || "m0"}` }, label) : null;
 const alertChip = (level) => ALERT_LABEL[level] ? el("span", { class: `chip ${level}` }, ALERT_LABEL[level]) : null;
-const openDetail = (id) => { location.hash = `#/b/${encodeURIComponent(id)}`; };
+let listScroll = 0;  // 상세 화면에서 돌아오면 보던 위치로 돌아가요
+const openDetail = (id) => {
+  listScroll = window.scrollY;
+  location.hash = `#/b/${encodeURIComponent(id)}`;
+};
 
 // ---------- 메인 화면 ----------
 
@@ -64,35 +71,70 @@ function renderHero(entry) {
   );
 }
 
-function renderTimeline(entries) {
-  const list = document.getElementById("timeline");
-  if (!entries.length) {
-    list.replaceChildren(el("li", {}, el("p", { class: "empty row quiet" }, "아직 지난 요약이 없어요.")));
+function pageNumbers(page, pages) {
+  // 페이지가 많으면 1 … 4 5 6 … 12 처럼 앞뒤와 현재 근처만 보여줘요
+  if (pages <= 7) return Array.from({ length: pages }, (_, i) => i + 1);
+  const keep = new Set([1, pages, page - 1, page, page + 1]);
+  const out = [];
+  for (let p = 1; p <= pages; p++) {
+    if (keep.has(p)) out.push(p);
+    else if (out[out.length - 1] !== "…") out.push("…");
+  }
+  return out;
+}
+
+function renderPager(page, pages) {
+  const nav = document.getElementById("pager");
+  if (pages <= 1) {
+    nav.replaceChildren();
+    nav.hidden = true;
     return;
   }
-  list.replaceChildren(...entries.map((e) => {
+  const link = (p, label, extra = {}) => el("a", { href: `#/p/${p}`, class: "page", ...extra }, label);
+  nav.hidden = false;
+  nav.replaceChildren(
+    page > 1 ? link(page - 1, "‹ 이전", { class: "page step", "aria-label": "이전 페이지" }) : null,
+    ...pageNumbers(page, pages).map((p) => p === "…"
+      ? el("span", { class: "page gap", "aria-hidden": "true" }, "…")
+      : link(p, String(p), { "aria-current": p === page ? "page" : null, "aria-label": `${p}페이지` })),
+    page < pages ? link(page + 1, "다음 ›", { class: "page step", "aria-label": "다음 페이지" }) : null,
+  );
+}
+
+function renderTimeline(past, page) {
+  const list = document.getElementById("timeline");
+  const pages = Math.max(1, Math.ceil(past.length / PAGE_SIZE));
+  page = Math.min(Math.max(1, page), pages);
+  document.getElementById("timeline-count").textContent = past.length ? `총 ${past.length}건` : "";
+
+  if (!past.length) {
+    list.replaceChildren(el("li", { class: "empty-row" }, "아직 지난 요약이 없어요."));
+    renderPager(1, 1);
+    return;
+  }
+  const rows = [];
+  let lastDay = null;
+  for (const e of past.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE)) {
     const d = new Date(e.window_end);
-    const when = el("span", { class: "when" }, el("b", {}, timeFmt.format(d)), dayFmt.format(d));
-    if (e.quiet) {
-      return el("li", {}, el("div", { class: "row quiet" }, when,
-        el("span", { class: "line" }, "새 기사가 적어 건너뛰었어요"), el("span", {})));
+    const day = dayLongFmt.format(d);
+    if (day !== lastDay) {
+      rows.push(el("li", { class: "day" }, day));  // 날짜가 바뀌는 곳에 날짜 제목을 넣어요
+      lastDay = day;
     }
-    return el("li", {}, el("button", {
-      type: "button", class: "row", onclick: () => openDetail(e.id), "aria-label": `${e.headline} 자세히 보기`,
-    }, when, el("span", { class: "line" }, moodChip(e.mood), e.headline),
-      el("span", { class: "go", "aria-hidden": "true" }, "›")));
-  }));
+    rows.push(el("li", {}, el("button", {
+      type: "button", class: "row", onclick: () => openDetail(e.id), "aria-label": `${timeFmt.format(d)} ${e.headline} 자세히 보기`,
+    }, el("span", { class: "when" }, timeFmt.format(d)),
+      el("span", { class: "line" }, moodChip(e.mood), e.headline),
+      el("span", { class: "go", "aria-hidden": "true" }, "›"))));
+  }
+  list.replaceChildren(...rows);
+  renderPager(page, pages);
 }
 
 // ---------- 자세히 보기 화면 ----------
 
 function renderDetail(b) {
   const root = document.getElementById("detail");
-  if (b.quiet) {
-    root.replaceChildren(el("div", { class: "detail-meta" }, fullFmt(b.window.end)),
-      el("h2", { class: "detail-headline" }, b.headline));
-    return;
-  }
   const mood = b.mood || {};
   const analyzed = b.stats ? b.stats.picked : b.window.article_count;
   const level = b.alert && b.alert.level;
@@ -131,7 +173,9 @@ function renderDetail(b) {
 const track = document.getElementById("track");
 const listScreen = document.getElementById("list-screen");
 const detailScreen = document.getElementById("detail-screen");
+let past = [];
 let cameFromList = false;
+let onDetail = false;
 
 let slideTimer;
 function slideTo(detail) {
@@ -143,23 +187,32 @@ function slideTo(detail) {
   outgoing.inert = true;
   requestAnimationFrame(() => track.classList.toggle("show-detail", detail));
   slideTimer = setTimeout(() => outgoing.classList.add("off"), 360);
-  window.scrollTo({ top: 0 });
 }
 
 async function route() {
-  const m = location.hash.match(/^#\/b\/(.+)$/);
-  if (!m) {
-    slideTo(false);
+  const detail = location.hash.match(/^#\/b\/(.+)$/);
+  if (detail) {
+    try {
+      renderDetail(await getJson(`briefings/${encodeURIComponent(decodeURIComponent(detail[1]))}.json`));
+    } catch {
+      document.getElementById("detail").replaceChildren(el("p", { class: "empty" }, "브리핑을 불러오지 못했어요."));
+    }
+    slideTo(true);
+    onDetail = true;
+    window.scrollTo({ top: 0 });
+    document.getElementById("back").focus({ preventScroll: true });
     return;
   }
-  const id = decodeURIComponent(m[1]);
-  try {
-    renderDetail(await getJson(`briefings/${encodeURIComponent(id)}.json`));
-  } catch {
-    document.getElementById("detail").replaceChildren(el("p", { class: "empty" }, "브리핑을 불러오지 못했어요."));
+  const pageMatch = location.hash.match(/^#\/p\/(\d+)$/);
+  const page = pageMatch ? Number(pageMatch[1]) : 1;
+  renderTimeline(past, page);
+  slideTo(false);
+  if (onDetail) {
+    window.scrollTo({ top: listScroll });
+  } else if (pageMatch) {
+    document.getElementById("timeline-title").scrollIntoView({ block: "start" });  // 페이지를 넘기면 목록 처음으로
   }
-  slideTo(true);
-  document.getElementById("back").focus({ preventScroll: true });
+  onDetail = false;
 }
 
 document.getElementById("back").addEventListener("click", () => {
@@ -176,9 +229,9 @@ async function main() {
   try {
     entries = (await getJson("index.json")).briefings || [];
   } catch { /* 아직 데이터가 없으면 빈 화면을 보여줘요 */ }
-  const latest = entries.find((e) => !e.quiet);
-  renderHero(latest);
-  renderTimeline(entries.filter((e) => e !== latest));
+  entries = entries.filter((e) => !e.quiet);  // 기사가 적어 건너뛴 시간대는 보여주지 않아요
+  renderHero(entries[0]);
+  past = entries.slice(1);
   cameFromList = !location.hash.startsWith("#/b/");
   route();
 }

@@ -2,15 +2,6 @@
   "updated_at": "2026-12-03T11:31:46+00:00",
   "briefings": [
     {
-      "id": "2026-12-03T1131Z",
-      "window_end": "2026-12-03T11:31:46+00:00",
-      "article_count": 0,
-      "quiet": true,
-      "headline": "새 기사가 적어 이번 시간대 브리핑은 건너뛰었어요",
-      "mood": null,
-      "alert": "none"
-    },
-    {
       "id": "2026-12-03T1121Z",
       "window_end": "2026-12-03T11:21:52+00:00",
       "article_count": 42,
@@ -18,24 +9,6 @@
       "headline": "엔비디아 의회 조사와 세일즈포스·메이시스 급락이 겹쳤지만, 민간 고용은 예상 수준을 지켰어요",
       "mood": "다소 비관",
       "alert": "watch"
-    },
-    {
-      "id": "2026-12-02T0937Z",
-      "window_end": "2026-12-02T09:37:17+00:00",
-      "article_count": 0,
-      "quiet": true,
-      "headline": "새 기사가 적어 이번 시간대 브리핑은 건너뛰었어요",
-      "mood": null,
-      "alert": "none"
-    },
-    {
-      "id": "2026-12-02T0923Z",
-      "window_end": "2026-12-02T09:23:58+00:00",
-      "article_count": 1,
-      "quiet": true,
-      "headline": "새 기사가 적어 이번 시간대 브리핑은 건너뛰었어요",
-      "mood": null,
-      "alert": "none"
     },
     {
       "id": "2026-12-02T0901Z",
