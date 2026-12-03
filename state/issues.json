@@ -1,11 +1,11 @@
 {
-  "next_id": 34,
+  "next_id": 39,
   "issues": {
     "i1": {
       "first_seen_at": "2026-12-02T09:01:35+00:00",
       "max_importance": 4,
-      "title_ko": "엔비디아 젠슨 황 의회 조사·스파이 논란",
-      "last_seen_at": "2026-12-03T11:21:52+00:00",
+      "title_ko": "젠슨 황 의회 청문회, 중국 군사기업 의혹",
+      "last_seen_at": "2026-12-03T15:56:42+00:00",
       "last_direction": "negative"
     },
     "i2": {
@@ -18,8 +18,8 @@
     "i3": {
       "first_seen_at": "2026-12-02T09:01:35+00:00",
       "max_importance": 4,
-      "title_ko": "워런 버핏 유산과 버크셔 브랜드 조명",
-      "last_seen_at": "2026-12-03T11:21:52+00:00",
+      "title_ko": "버핏 부유세 제안, 세법은 그대로",
+      "last_seen_at": "2026-12-03T15:56:42+00:00",
       "last_direction": "neutral"
     },
     "i4": {
@@ -230,6 +230,41 @@
       "max_importance": 1,
       "title_ko": "헌책방 대량 주문과 AI 학습 의혹",
       "last_seen_at": "2026-12-03T11:21:52+00:00",
+      "last_direction": "neutral"
+    },
+    "i34": {
+      "first_seen_at": "2026-12-03T15:56:42+00:00",
+      "max_importance": 5,
+      "title_ko": "연준 금리 인상 준비, 11월 고용지표 주목",
+      "last_seen_at": "2026-12-03T15:56:42+00:00",
+      "last_direction": "mixed"
+    },
+    "i35": {
+      "first_seen_at": "2026-12-03T15:56:42+00:00",
+      "max_importance": 4,
+      "title_ko": "AI 암호 공격 우려에 비트코인 2년래 최저",
+      "last_seen_at": "2026-12-03T15:56:42+00:00",
+      "last_direction": "negative"
+    },
+    "i36": {
+      "first_seen_at": "2026-12-03T15:56:42+00:00",
+      "max_importance": 2,
+      "title_ko": "골드만, 마이크론 매수·씨게이트 신중",
+      "last_seen_at": "2026-12-03T15:56:42+00:00",
+      "last_direction": "mixed"
+    },
+    "i37": {
+      "first_seen_at": "2026-12-03T15:56:42+00:00",
+      "max_importance": 2,
+      "title_ko": "토요타 RAV4, 2027년 미국 판매 신기록 기대",
+      "last_seen_at": "2026-12-03T15:56:42+00:00",
+      "last_direction": "mixed"
+    },
+    "i38": {
+      "first_seen_at": "2026-12-03T15:56:42+00:00",
+      "max_importance": 2,
+      "title_ko": "OSHA, 캘리포니아에 석영 상판 금지 말라 촉구",
+      "last_seen_at": "2026-12-03T15:56:42+00:00",
       "last_direction": "neutral"
     }
   }

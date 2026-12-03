@@ -1,0 +1,123 @@
+{
+  "id": "2026-12-03T1556Z",
+  "generated_at": "2026-12-03T15:56:42+00:00",
+  "window": {
+    "start": "2026-12-03T12:54:11+00:00",
+    "end": "2026-12-03T15:56:42+00:00",
+    "article_count": 14
+  },
+  "quiet": false,
+  "headline": "연준이 금리 인상을 준비하는 가운데 엔비디아 청문회와 비트코인 2년래 최저가 불안 요인으로 부각돼요",
+  "mood": {
+    "label": "다소 비관",
+    "score": -1,
+    "confidence": "medium",
+    "change_vs_last": "same",
+    "reasons": [
+      "엔비디아가 중국 군사기업 관련 의혹으로 의회 청문회에 섰어요.",
+      "AI가 암호화폐의 기반 체계를 위협할 수 있다는 연방 기관 경고에 비트코인이 2년여 만에 최저로 떨어졌어요.",
+      "증시는 큰 매도 뒤 반등하고 경제도 예상보다 빠르게 성장하지만, 연준이 금리 인상을 준비하고 있어 방향이 엇갈려요."
+    ]
+  },
+  "top_issues": [
+    {
+      "issue_id": "i34",
+      "title": "연준 금리 인상 준비, 11월 고용 보고서 주목",
+      "status": "new",
+      "what": "미국 증시는 큰 매도세 뒤 반등했고 경제도 예상보다 빠르게 성장하고 있어요. 연준(Federal Reserve)은 물가 상승률(인플레이션) 억제에 집중할 수 있도록 너무 뜨겁지도 차갑지도 않은 '골디락스' 11월 고용 보고서를 바란다고 해요.",
+      "why_it_matters": "고용 보고서 결과에 따라 연준의 금리 인상 판단이 달라질 수 있어서 증시와 대출 금리에 영향을 줄 수 있어요.",
+      "sources": [
+        {
+          "id": "95ff3e1bd472",
+          "outlet": "MarketWatch",
+          "title": "The Fed is ready to raise interest rates. Could the November jobs report throw a curveball?",
+          "url": "https://www.marketwatch.com/story/the-fed-is-ready-to-raise-interest-rates-could-the-november-jobs-report-throw-a-curveball-ffc5e61f?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i1",
+      "title": "젠슨 황 의회 청문회, 중국 군사기업 의혹",
+      "status": "ongoing",
+      "what": "엔비디아(Nvidia)의 젠슨 황(Jensen Huang) CEO가 의회 청문회에 나왔어요. 의원들에 따르면 엔비디아 법무 책임자는 중국 군사기업이 미국 반도체 규제 마련에 영향을 줬을 수 있다고 시사했고, 황 CEO는 사전 발언에서 엔비디아와 본인이 법을 어기지 않았다고 밝혔어요.",
+      "why_it_matters": "미국 대표 반도체 기업이 국가 안보 문제로 의회의 질문을 받고 있어서 투자자들의 관심이 커요.",
+      "sources": [
+        {
+          "id": "4994447901ad",
+          "outlet": "MarketWatch",
+          "title": "They lined up at 3:45 a.m. for the Jensen Huang hearing. ‘We’re here to watch Jensen get raked over the coals.’",
+          "url": "https://www.marketwatch.com/story/they-lined-up-at-3-45-a-m-for-the-jensen-huang-hearing-were-here-to-watch-jensen-get-raked-over-the-coals-291e7211?mod=mw_rss_topstories"
+        },
+        {
+          "id": "6767d9638743",
+          "outlet": "The New York Times",
+          "title": "Nvidia’s general counsel suggests Chinese military companies helped shape U.S. chip rules, lawmakers say.",
+          "url": "https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress/nvidias-general-counsel-suggests-chinese-military-companies-helped-shape-us-chip-rules-lawmakers-say"
+        },
+        {
+          "id": "d38e29ed6b5b",
+          "outlet": "The New York Times",
+          "title": "Nvidia’s top lawyer suggests Huang had more knowledge about Megaspeed, House lawmakers say.",
+          "url": "https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress/nvidias-top-lawyer-suggests-huang-had-more-knowledge-about-megaspeed-house-lawmakers-say"
+        },
+        {
+          "id": "2def928fc737",
+          "outlet": "The New York Times",
+          "title": "Round 2 in Washington for Jensen Huang",
+          "url": "https://www.nytimes.com/2026/12/03/business/dealbook/round-2-in-washington-for-jensen-huang.html"
+        },
+        {
+          "id": "272904d62607",
+          "outlet": "The New York Times",
+          "title": "In prepared remarks, Jensen Huang says he and Nvidia broke no laws.",
+          "url": "https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress/in-prepared-remarks-jensen-huang-says-he-and-nvidia-broke-no-laws"
+        }
+      ]
+    },
+    {
+      "issue_id": "i35",
+      "title": "AI 암호 공격 우려에 비트코인 2년래 최저",
+      "status": "new",
+      "what": "연방 기관들이 AI가 암호화폐가 의존하는 체계를 위협할 수 있다고 경고하자 비트코인이 2년 넘게 만에 가장 낮은 수준으로 떨어졌어요.",
+      "why_it_matters": "AI 보안 위험이 암호화폐 시장의 신뢰와 위험 자산 투자 심리에 부담이 될 수 있어요.",
+      "sources": [
+        {
+          "id": "5b9381f6845f",
+          "outlet": "The New York Times",
+          "title": "Crypto Prices Plunge on Fears of A.I. Attacking Encryption Systems",
+          "url": "https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i36",
+      "title": "골드만, 마이크론 매수·씨게이트 신중",
+      "status": "new",
+      "what": "골드만삭스(Goldman Sachs) 애널리스트는 마이크론(Micron) 주가가 부당하게 많이 떨어졌다고 보고 '매수' 의견을 냈어요. 반면 씨게이트(Seagate)는 더 신중하게 보고 있어요.",
+      "why_it_matters": "같은 반도체 업종 안에서도 종목별 평가가 갈린다는 점을 보여줘요.",
+      "sources": [
+        {
+          "id": "eb1f1af1e975",
+          "outlet": "MarketWatch",
+          "title": "Micron’s stock is now a ‘buy’ — and more of Goldman Sachs’s new calls on the chip sector",
+          "url": "https://www.marketwatch.com/story/microns-stock-is-now-a-buy-and-more-of-goldman-sachss-new-calls-on-the-chip-sector-d31622b6?mod=mw_rss_topstories"
+        }
+      ]
+    }
+  ],
+  "changes_since_last": "직전 브리핑의 엔비디아 의회 조사 이슈는 청문회 공방으로 이어졌고, 새로 연준 금리 인상 준비와 비트코인 2년래 최저가 부각됐어요.",
+  "alert": {
+    "level": "watch",
+    "reason": "연준 금리 인상 준비와 11월 고용 보고서, 엔비디아 청문회 등 주의해서 볼 이슈가 있어요."
+  },
+  "watchlist": [
+    "11월 고용 보고서 결과와 연준의 금리 인상 판단",
+    "엔비디아 청문회 이후 중국 군사기업 관련 의혹의 전개",
+    "AI의 암호 체계 위협에 대한 연방 기관 경고와 비트코인 흐름"
+  ],
+  "stats": {
+    "picked": 14,
+    "kept": 11,
+    "issues": 7
+  }
+}
