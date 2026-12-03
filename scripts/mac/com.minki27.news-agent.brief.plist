@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  GitHub의 예약 실행이 시작되지 않아서, 이 맥이 3시간마다(한국 시간 0, 3, 6, ... 21시 50분)
+  브리핑 워크플로를 실행시켜요. 맥이 켜져 있을 때만 돌고, 잠들어 있던 동안 지나간 시각은 깨어나면 한 번만 실행돼요.
+  macOS는 백그라운드 작업이 데스크톱 폴더의 파일을 읽지 못하게 막아서, 스크립트 없이 gh를 바로 불러요.
+
+  설치: cp 이 파일 ~/Library/LaunchAgents/ 후
+        launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.minki27.news-agent.brief.plist
+  지금 한 번 실행: launchctl kickstart gui/$(id -u)/com.minki27.news-agent.brief
+  해제: launchctl bootout gui/$(id -u)/com.minki27.news-agent.brief
+  로그: ~/Library/Logs/news-agent-trigger.log
+-->
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.minki27.news-agent.brief</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/opt/homebrew/bin/gh</string>
+    <string>workflow</string>
+    <string>run</string>
+    <string>brief.yml</string>
+    <string>-R</string>
+    <string>minki27/news-agent</string>
+  </array>
+  <key>StartCalendarInterval</key>
+  <array>
+    <dict><key>Hour</key><integer>0</integer><key>Minute</key><integer>50</integer></dict>
+    <dict><key>Hour</key><integer>3</integer><key>Minute</key><integer>50</integer></dict>
+    <dict><key>Hour</key><integer>6</integer><key>Minute</key><integer>50</integer></dict>
+    <dict><key>Hour</key><integer>9</integer><key>Minute</key><integer>50</integer></dict>
+    <dict><key>Hour</key><integer>12</integer><key>Minute</key><integer>50</integer></dict>
+    <dict><key>Hour</key><integer>15</integer><key>Minute</key><integer>50</integer></dict>
+    <dict><key>Hour</key><integer>18</integer><key>Minute</key><integer>50</integer></dict>
+    <dict><key>Hour</key><integer>21</integer><key>Minute</key><integer>50</integer></dict>
+  </array>
+  <key>StandardOutPath</key>
+  <string>/Users/minki/Library/Logs/news-agent-trigger.log</string>
+  <key>StandardErrorPath</key>
+  <string>/Users/minki/Library/Logs/news-agent-trigger.log</string>
+</dict>
+</plist>
