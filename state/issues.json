@@ -1,11 +1,11 @@
 {
-  "next_id": 39,
+  "next_id": 42,
   "issues": {
     "i1": {
       "first_seen_at": "2026-12-02T09:01:35+00:00",
       "max_importance": 4,
-      "title_ko": "젠슨 황 의회 청문회, 중국 군사기업 의혹",
-      "last_seen_at": "2026-12-03T15:56:42+00:00",
+      "title_ko": "젠슨 황 청문회, 공화당 강한 질타",
+      "last_seen_at": "2026-12-03T18:53:10+00:00",
       "last_direction": "negative"
     },
     "i2": {
@@ -94,9 +94,9 @@
     },
     "i14": {
       "first_seen_at": "2026-12-02T09:01:35+00:00",
-      "max_importance": 3,
-      "title_ko": "빅테크 암호 보안 경고에 사이버보안주 급등",
-      "last_seen_at": "2026-12-03T11:21:52+00:00",
+      "max_importance": 4,
+      "title_ko": "암호화 경고로 사이버보안주 수혜 기대",
+      "last_seen_at": "2026-12-03T18:53:10+00:00",
       "last_direction": "mixed"
     },
     "i15": {
@@ -235,15 +235,15 @@
     "i34": {
       "first_seen_at": "2026-12-03T15:56:42+00:00",
       "max_importance": 5,
-      "title_ko": "연준 금리 인상 준비, 11월 고용지표 주목",
-      "last_seen_at": "2026-12-03T15:56:42+00:00",
+      "title_ko": "연준 금리 인상 속도가 2027 증시 좌우",
+      "last_seen_at": "2026-12-03T18:53:10+00:00",
       "last_direction": "mixed"
     },
     "i35": {
       "first_seen_at": "2026-12-03T15:56:42+00:00",
       "max_importance": 4,
-      "title_ko": "AI 암호 공격 우려에 비트코인 2년래 최저",
-      "last_seen_at": "2026-12-03T15:56:42+00:00",
+      "title_ko": "빅테크 암호화 경고에 비트코인 10% 급락",
+      "last_seen_at": "2026-12-03T18:53:10+00:00",
       "last_direction": "negative"
     },
     "i36": {
@@ -265,6 +265,27 @@
       "max_importance": 2,
       "title_ko": "OSHA, 캘리포니아에 석영 상판 금지 말라 촉구",
       "last_seen_at": "2026-12-03T15:56:42+00:00",
+      "last_direction": "neutral"
+    },
+    "i39": {
+      "first_seen_at": "2026-12-03T18:53:10+00:00",
+      "max_importance": 4,
+      "title_ko": "11월 서비스업 호조, 높은 물가는 부담",
+      "last_seen_at": "2026-12-03T18:53:10+00:00",
+      "last_direction": "mixed"
+    },
+    "i40": {
+      "first_seen_at": "2026-12-03T18:53:10+00:00",
+      "max_importance": 3,
+      "title_ko": "후티 공격에 사우디 경제 타격",
+      "last_seen_at": "2026-12-03T18:53:10+00:00",
+      "last_direction": "negative"
+    },
+    "i41": {
+      "first_seen_at": "2026-12-03T18:53:10+00:00",
+      "max_importance": 2,
+      "title_ko": "빅토리아시크릿, 아도어미 브랜드 정리",
+      "last_seen_at": "2026-12-03T18:53:10+00:00",
       "last_direction": "neutral"
     }
   }

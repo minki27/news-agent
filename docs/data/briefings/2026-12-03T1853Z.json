@@ -1,0 +1,132 @@
+{
+  "id": "2026-12-03T1853Z",
+  "generated_at": "2026-12-03T18:53:10+00:00",
+  "window": {
+    "start": "2026-12-03T15:56:42+00:00",
+    "end": "2026-12-03T18:53:10+00:00",
+    "article_count": 12
+  },
+  "quiet": false,
+  "headline": "비트코인이 암호화 경고로 10% 넘게 급락하고 엔비디아 청문회 부담이 이어지는 가운데, 서비스업은 호조를 보였어요",
+  "mood": {
+    "label": "다소 비관",
+    "score": -1,
+    "confidence": "medium",
+    "change_vs_last": "same",
+    "reasons": [
+      "빅테크의 암호화 경고로 비트코인이 10% 넘게 급락해 위험자산 심리가 위축됐어요.",
+      "엔비디아 CEO 청문회에서 공화당이 강하게 질타하며 대형 기술주를 둘러싼 정치적 불확실성이 커졌어요.",
+      "11월 서비스업이 9개월 만에 가장 빠르게 성장했지만, 높은 물가가 성장과 고용의 제동 요인으로 지적돼요."
+    ]
+  },
+  "top_issues": [
+    {
+      "issue_id": "i35",
+      "title": "빅테크 암호화 경고에 비트코인 10% 급락",
+      "status": "escalating",
+      "what": "AI 업계 대형 기업들이 AI의 빠른 발전이 비트코인을 디지털 소매치기에 취약하게 만들 수 있다고 경고했고, 이에 비트코인이 목요일 10% 넘게 급락했어요.",
+      "why_it_matters": "비트코인은 최대 암호화폐(가상자산)라서, 급락하면 위험자산 전반의 투자 심리가 위축될 수 있어요.",
+      "sources": [
+        {
+          "id": "d79497001a89",
+          "outlet": "MarketWatch",
+          "title": "Why Big Tech’s encryption warning sent bitcoin down over 10%",
+          "url": "https://www.marketwatch.com/story/why-big-techs-encryption-warning-sent-bitcoin-down-over-10-77ba7697?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i14",
+      "title": "암호화 경고로 사이버보안주 수혜 기대",
+      "status": "ongoing",
+      "what": "미국 국가안보국(NSA)과 빅테크의 긴급 경고가 대규모 사이버보안 지출 증가로 이어질 수 있다는 전망이 나왔고, 앤트로픽(Anthropic) 주가는 사이버보안 우려가 커지는 가운데 신고가를 기록했어요.",
+      "why_it_matters": "암호화 위험이 한쪽에는 악재지만, 사이버보안 업체에는 새로운 수요가 될 수 있어요.",
+      "sources": [
+        {
+          "id": "b2036eca4bb1",
+          "outlet": "MarketWatch",
+          "title": "The internet has an encryption problem. These cybersecurity stocks could be the biggest winners.",
+          "url": "https://www.marketwatch.com/story/the-internet-has-an-encryption-problem-these-cybersecurity-stocks-could-be-the-biggest-winners-73731ea5?mod=mw_rss_topstories"
+        },
+        {
+          "id": "40a16da45034",
+          "outlet": "MarketWatch",
+          "title": "Anthropic shares reach a new high as cybersecurity fears spike",
+          "url": "https://www.marketwatch.com/story/anthropic-shares-reach-a-new-high-as-cybersecurity-fears-spike-6f632de1?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i1",
+      "title": "젠슨 황 청문회, 공화당 강한 질타",
+      "status": "ongoing",
+      "what": "공화당 의원들이 엔비디아(Nvidia) CEO 젠슨 황(Jensen Huang)을 강하게 질타하고 하워드 러트닉(Howard Lutnick) 상무장관의 답변도 요구했어요. 황 CEO는 청문회에서 보안 인가를 보유했지만 불륜을 보고하지 않았다고 밝혔어요.",
+      "why_it_matters": "대표적인 AI 반도체 기업 경영진을 둘러싼 논란이 트럼프 대통령과 공화당 사이의 균열로 번지고 있어요.",
+      "sources": [
+        {
+          "id": "6d03742eb41e",
+          "outlet": "The New York Times",
+          "title": "Republicans Unleash on Nvidia CEO Jensen Huang, Deepening a Rift With Trump",
+          "url": "https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-gop-trump.html"
+        },
+        {
+          "id": "b8cf158f3a35",
+          "outlet": "The New York Times",
+          "title": "Huang Says He Had Security Clearance but Did Not Report His Affair",
+          "url": "https://www.nytimes.com/2026/12/03/business/jensen-huang-security-clearance-testimony.html"
+        },
+        {
+          "id": "313ec99714c1",
+          "outlet": "The New York Times",
+          "title": "A Timeline of Jensen Huang’s Exit and Return as Nvidia CEO",
+          "url": "https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-return-timeline.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i39",
+      "title": "11월 서비스업 호조, 높은 물가는 부담",
+      "status": "new",
+      "what": "미국 경제에서 가장 큰 비중을 차지하는 서비스업이 11월에 신규 주문이 몰리며 9개월 만에 가장 빠르게 성장했어요. 다만 높은 원자재 비용과 곳곳의 공급 부족이 성장과 고용을 제약했어요.",
+      "why_it_matters": "경기가 탄탄해도 물가 상승률(인플레이션)이 높게 유지되면 경제의 약점으로 남을 수 있어요.",
+      "sources": [
+        {
+          "id": "f3a9d59fad5b",
+          "outlet": "MarketWatch",
+          "title": "The economy is growing rapidly as the year comes to an end, but high inflation is an Achilles heel",
+          "url": "https://www.marketwatch.com/story/the-economy-is-growing-rapidly-as-the-year-comes-to-an-end-but-high-inflation-is-an-achilles-heel-61a173bc?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i34",
+      "title": "연준 금리 인상 속도가 2027 증시 좌우",
+      "status": "ongoing",
+      "what": "찰스슈왑(Schwab)의 리즈 앤 손더스(Liz Ann Sonders) 수석 투자전략가는 연준의 금리 인상 속도가 2027년 증시 수익률을 좌우할 수 있다고 봤어요. AI 지출이 둔화하면 경제가 취약해질 수 있다고도 설명했어요.",
+      "why_it_matters": "금리 인상 속도와 AI 투자 흐름이 앞으로 주식시장의 방향에 영향을 줄 수 있어요.",
+      "sources": [
+        {
+          "id": "b8b4247ea8f4",
+          "outlet": "MarketWatch",
+          "title": "Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027",
+          "url": "https://www.marketwatch.com/story/why-schwabs-liz-ann-sonders-says-the-pace-of-fed-rate-hikes-could-shape-stock-returns-in-2027-b9fcad6f?mod=mw_rss_topstories"
+        }
+      ]
+    }
+  ],
+  "changes_since_last": "직전 브리핑의 비트코인과 엔비디아 청문회 불안이 이어지는 가운데, 서비스업 호조와 사이버보안주 기대가 새로 부각됐어요.",
+  "alert": {
+    "level": "watch",
+    "reason": "비트코인 10% 급락과 엔비디아 청문회 등 주의해서 볼 부정적 이슈가 이어지고 있어요."
+  },
+  "watchlist": [
+    "AI 발전이 암호화 보안에 미치는 위험을 둘러싼 경고 이후 사이버보안 지출이 실제로 늘어나는지 지켜봐요.",
+    "엔비디아 청문회 이후 공화당과 트럼프 행정부 사이의 입장 차이가 어떻게 전개되는지 살펴봐요.",
+    "연준의 금리 인상 속도와 높은 물가가 성장과 고용에 미치는 영향을 지켜봐요."
+  ],
+  "stats": {
+    "picked": 12,
+    "kept": 10,
+    "issues": 7
+  }
+}
