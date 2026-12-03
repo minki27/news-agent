@@ -4,7 +4,7 @@ name: collect
 
 on:
   schedule:
-    - cron: "*/5 * * * *"   # 임시: 예약이 도는지 확인용 5분마다 (확인 후 매시간으로 되돌려요)
+    - cron: "31 * * * *"   # 매시 31분 (UTC). GitHub 예약이 불안정해서 외부 스케줄러도 함께 써요
   workflow_dispatch:        # 시연·테스트용 수동 실행
 
 permissions:
