@@ -1,0 +1,144 @@
+{
+  "id": "2026-12-03T1121Z",
+  "generated_at": "2026-12-03T11:21:52+00:00",
+  "window": {
+    "start": "2026-12-02T09:37:17+00:00",
+    "end": "2026-12-03T11:21:52+00:00",
+    "article_count": 42
+  },
+  "quiet": false,
+  "headline": "엔비디아 의회 조사와 세일즈포스·메이시스 급락이 겹쳤지만, 민간 고용은 예상 수준을 지켰어요",
+  "mood": {
+    "label": "다소 비관",
+    "score": -1,
+    "confidence": "medium",
+    "change_vs_last": "worse",
+    "reasons": [
+      "엔비디아 젠슨 황(Jensen Huang) CEO의 의회 조사와 스파이 논란이 이어져 AI 대장주 관련 불확실성이 커졌어요.",
+      "세일즈포스(Salesforce)와 메이시스(Macy's)가 실적 전망 실망으로 주가가 크게 떨어져 소프트웨어와 유통 업종에 부담이 됐어요.",
+      "ADP 민간 고용이 7만6천 명 늘어 예상에 가까웠고 스노우플레이크(Snowflake)는 강한 매출 전망으로 올라, 심리를 일부 받쳐 줬어요."
+    ]
+  },
+  "top_issues": [
+    {
+      "issue_id": "i1",
+      "title": "엔비디아 젠슨 황 의회 조사·스파이 논란",
+      "status": "escalating",
+      "what": "젠슨 황 CEO와 법무책임자 팀 테터(Tim Teter)가 하원 두 위원회에서 몇 시간 동안 추궁을 받았고, 의원들은 두 사람이 서로 다른 정보를 줬다고 밝혔어요. 황 CEO는 칩 밀반입 의혹을 받는 핵심 고객에 대해 아는 바가 없다고 말한 것으로 알려졌고, 미국 당국이 그를 감시했다고 보는 앨리스 황(Alice Huang) 관련 논란도 이어지고 있어요.",
+      "why_it_matters": "엔비디아는 인공지능(AI) 붐의 중심에 있는 기업이라, 의회 조사가 길어지면 AI 업계 전반의 불확실성이 커질 수 있어요.",
+      "sources": [
+        {
+          "id": "690b30ac6c38",
+          "outlet": "The New York Times",
+          "title": "The Woman at the Center of the Nvidia Spy Saga",
+          "url": "https://www.nytimes.com/2026/12/03/podcasts/the-daily/alice-huang-nvidia-spy.html"
+        },
+        {
+          "id": "97d92961235e",
+          "outlet": "The New York Times",
+          "title": "How Jensen Huang Operates as Silicon Valley’s Most Powerful Deal Maker",
+          "url": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia.html"
+        },
+        {
+          "id": "f33408d9c432",
+          "outlet": "The New York Times",
+          "title": "Jensen Huang and Nvidia Lawyer Tim Teter Gave Contradicting Information, Lawmakers Say",
+          "url": "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html"
+        },
+        {
+          "id": "e90f83b86060",
+          "outlet": "The New York Times",
+          "title": "The Most Glaring Contradiction in Jensen Huang’s Interview With Congress",
+          "url": "https://www.nytimes.com/2026/12/02/business/economy/jensen-huang-testimony-contradiction.html"
+        },
+        {
+          "id": "3ae41ed40ac6",
+          "outlet": "The New York Times",
+          "title": "Silicon Valley’s Spying Problem Goes Beyond Nvidia",
+          "url": "https://www.nytimes.com/2026/12/02/business/silicon-valley-spying-ai-nvidia.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i19",
+      "title_ko": "ADP 11월 민간고용 7만6천 명 증가",
+      "title": "ADP 11월 민간 고용 7만6천 명 증가",
+      "status": "new",
+      "what": "ADP 보고서에 따르면 11월 민간 기업의 고용이 7만6천 명 늘었고, 이는 예상에 가까운 수치예요.",
+      "why_it_matters": "이 보고서는 노동통계국(Bureau of Labor Statistics)이 금요일에 발표할 비농업 신규 고용의 사전 지표 역할을 해요.",
+      "sources": [
+        {
+          "id": "12fad4706542",
+          "outlet": "CNBC",
+          "title": "Private companies added 76,000 jobs in November, close to expectations",
+          "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i20",
+      "title": "세일즈포스 실적 후 성장 둔화 우려로 급락",
+      "status": "new",
+      "what": "세일즈포스는 실적과 매출이 예상을 웃돌았지만, 인수 효과가 사라지면서 4분기 성장 둔화를 전망해 주가가 크게 떨어졌어요. 이번 분기 매출 전망이 시장 기대에 못 미쳤다는 점도 투자자들의 우려를 키웠어요.",
+      "why_it_matters": "월가의 AI 성장 우려를 키운 사례라, 소프트웨어 업종 전반의 투자 심리에 부담이 될 수 있어요.",
+      "sources": [
+        {
+          "id": "695572748893",
+          "outlet": "MarketWatch",
+          "title": "Why Salesforce’s stock is falling hard in the wake of earnings",
+          "url": "https://www.marketwatch.com/story/why-salesforces-stock-is-falling-hard-in-the-wake-of-earnings-f539efc6?mod=mw_rss_topstories"
+        },
+        {
+          "id": "0f1f27fc9b25",
+          "outlet": "MarketWatch",
+          "title": "Salesforce’s stock sinks as earnings stoke Wall Street’s fears about AI growth",
+          "url": "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i22",
+      "title": "메이시스 실적 전망 실망에 주가 15% 하락",
+      "status": "new",
+      "what": "메이시스는 6분기 연속 비교 매장 매출 증가를 발표했지만, 실적 전망이 월가 기대에 못 미쳐 주가가 15% 떨어졌어요.",
+      "why_it_matters": "매출이 늘고 있어도 앞으로의 전망이 약하면 소비 지출과 유통업 업황을 보는 시선이 신중해질 수 있어요.",
+      "sources": [
+        {
+          "id": "5eff824d7bad",
+          "outlet": "CNBC",
+          "title": "Macy's stock drops 15% as guidance underwhelms Wall Street",
+          "url": "https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i21",
+      "title": "스노우플레이크 매출 전망 호조에 주가 상승",
+      "status": "new",
+      "what": "스노우플레이크는 4분기 연속으로 제품 매출 성장세를 높였고, 강한 매출 전망이 실적 부진을 상쇄해 주가가 올랐어요. 수익성이 낮은 AI 작업 비중이 늘어 실적에는 부담이 됐어요.",
+      "why_it_matters": "세일즈포스가 부진했던 것과 달리, 스노우플레이크는 강한 매출 전망으로 시장의 평가를 받아 같은 소프트웨어 업종 안에서도 반응이 갈렸어요.",
+      "sources": [
+        {
+          "id": "dcca07c3b6d7",
+          "outlet": "MarketWatch",
+          "title": "Snowflake’s stock pops as blowout sales forecast outweighs earnings miss",
+          "url": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories"
+        }
+      ]
+    }
+  ],
+  "changes_since_last": "직전에는 구인 건수와 연말 소비가 견조해 다소 낙관이었지만, 이번에는 엔비디아 조사가 깊어지고 세일즈포스·메이시스 급락이 더해져 다소 비관으로 바뀌었어요.",
+  "alert": {
+    "level": "watch",
+    "reason": "엔비디아 CEO를 둘러싼 의회 조사와 스파이 논란이 이어지고 있고, 세일즈포스와 메이시스가 실적 전망 실망으로 크게 하락했어요."
+  },
+  "watchlist": [
+    "노동통계국(Bureau of Labor Statistics)이 금요일에 발표할 비농업 신규 고용이 ADP 수치와 비슷하게 나오는지 지켜봐요.",
+    "젠슨 황이 목요일 상원 청문회에서 증언할 것으로 예상돼, 의회 조사가 어떻게 이어지는지 봐야 해요."
+  ],
+  "stats": {
+    "picked": 40,
+    "kept": 26,
+    "issues": 19
+  }
+}
