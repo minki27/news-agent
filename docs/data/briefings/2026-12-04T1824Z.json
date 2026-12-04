@@ -1,0 +1,100 @@
+{
+  "id": "2026-12-04T1824Z",
+  "generated_at": "2026-12-04T18:24:35+00:00",
+  "window": {
+    "start": "2026-12-04T15:50:25+00:00",
+    "end": "2026-12-04T18:24:35+00:00",
+    "article_count": 11
+  },
+  "quiet": false,
+  "headline": "고용은 줄었는데 실업률은 내려갔고, 기술주 약세에 증시가 하락했어요",
+  "mood": {
+    "label": "다소 비관",
+    "score": -1,
+    "confidence": "medium",
+    "change_vs_last": "same",
+    "reasons": [
+      "11월 고용은 줄고 채용도 부진해 노동시장이 정체 상태예요.",
+      "엔비디아(Nvidia) 등 기술주 부진과 예상보다 약한 노동시장 지표로 증시가 내렸어요.",
+      "실업률이 내려가고 국채 금리가 하락한 점은 부담을 일부 덜어 주는 신호예요."
+    ]
+  },
+  "top_issues": [
+    {
+      "issue_id": "i50",
+      "title": "11월 고용 감소, 실업률은 하락",
+      "status": "ongoing",
+      "what": "미국 기업들이 11월에 일자리를 줄였지만, 실업률(unemployment rate)은 오히려 내려갔어요. 기사는 신규 채용이 부진한데도 일할 사람의 공급이 빠듯한 상황이라고 설명해요.",
+      "why_it_matters": "고용 보고서(jobs report)에서 일자리 수와 실업률이 엇갈려서, 노동시장이 약해지는지 단순히 일할 사람이 줄어드는지 가늠하기 어려워요.",
+      "sources": [
+        {
+          "id": "14243eb813b3",
+          "outlet": "The New York Times",
+          "title": "Job Market Treads Water as a Shrinking Work Force Meets Lower Hiring",
+          "url": "https://www.nytimes.com/2026/12/04/business/economy/november-jobs-report-labor-market.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i55",
+      "title_ko": "기술주 부진·고용 부진에 증시 하락",
+      "title": "기술주 부진·고용 부진에 증시 하락",
+      "status": "new",
+      "what": "엔비디아와 다른 기술 기업들이 시장을 끌어내렸고, 투자자들은 예상보다 약한 노동시장 지표에도 놀랐어요.",
+      "why_it_matters": "기술주 약세와 고용 부진이 한꺼번에 나와 투자 심리가 약해질 수 있어요.",
+      "sources": [
+        {
+          "id": "d606ba462cef",
+          "outlet": "The New York Times",
+          "title": "Stock Market Today: Stocks Drop on Tech Sector Worries",
+          "url": "https://www.nytimes.com/2026/12/04/business/economy/stocks-job-market-tech.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i34",
+      "title": "국채 금리 하락과 연준 긴축 논평",
+      "status": "ongoing",
+      "what": "금요일 국채 금리(Treasury yield)가 내리고 있어요. 한 포트폴리오 매니저는 최근 주식시장 하락이 연준(Federal Reserve)의 긴축을 일부 대신해 주지만, 약한 고용 수치는 그렇지 않다고 말했어요.",
+      "why_it_matters": "국채 금리 하락은 고용 부진 때문이 아니라 최근 주식시장 하락이 긴축 효과를 일부 낸 영향이라는 해석이라, 연준의 다음 행보를 읽는 데 참고가 돼요.",
+      "sources": [
+        {
+          "id": "1fb1b5d30194",
+          "outlet": "MarketWatch",
+          "title": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
+          "url": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i56",
+      "title": "프리덤홀딩, SEC 사기 혐의로 주가 급락",
+      "status": "new",
+      "what": "미국 증권거래위원회(SEC)가 프리덤홀딩(Freedom Holding Corp.)과 그 CEO에게 사기 혐의를 제기했어요. 이 회사 주가는 30% 안팎으로 떨어지며 시가총액 30억 달러 넘게 사라지고 있어요.",
+      "why_it_matters": "나스닥(Nasdaq)에 상장된 개별 기업의 문제지만, 혐의가 확정된 것은 아니어서 이후 전개를 지켜볼 필요가 있어요.",
+      "sources": [
+        {
+          "id": "bd8163f8e574",
+          "outlet": "MarketWatch",
+          "title": "Kazakh billionaire and chess chief hit with SEC fraud charges. His company’s Nasdaq-listed stock is plunging.",
+          "url": "https://www.marketwatch.com/story/kazakh-billionaire-and-chess-chief-hit-with-sec-fraud-charges-his-companys-nasdaq-listed-stock-is-plunging-2b8c2589?mod=mw_rss_topstories"
+        }
+      ]
+    }
+  ],
+  "changes_since_last": "직전 브리핑과 분위기는 '다소 비관'으로 같고, 이번에는 기술주 약세에 따른 증시 하락과 프리덤홀딩의 SEC 사기 혐의 이슈가 새로 들어왔어요.",
+  "alert": {
+    "level": "watch",
+    "reason": "11월 고용 감소와 실업률 하락이 엇갈리는 가운데, 기술주 약세로 증시가 내려 주의가 필요해요."
+  },
+  "watchlist": [
+    "고용 감소와 실업률 하락이 엇갈린 상황에서 노동시장이 어느 쪽으로 기우는지 지켜봐요.",
+    "엔비디아 등 기술주 약세가 이어지는지, 주식시장 하락이 연준의 긴축 판단에 영향을 주는지 봐야 해요.",
+    "프리덤홀딩에 대한 SEC 사기 혐의가 어떻게 전개되는지 확인해요."
+  ],
+  "stats": {
+    "picked": 11,
+    "kept": 7,
+    "issues": 7
+  }
+}
