@@ -1,0 +1,133 @@
+{
+  "id": "2026-12-04T1250Z",
+  "generated_at": "2026-12-04T12:50:25+00:00",
+  "window": {
+    "start": "2026-12-04T09:50:29+00:00",
+    "end": "2026-12-04T12:50:25+00:00",
+    "article_count": 16
+  },
+  "quiet": false,
+  "headline": "연준이 올해 두 번째 금리 인상을 앞두고, 엔비디아 청문회와 OpenAI 재무 우려가 AI 관련주에 부담을 주고 있어요",
+  "mood": {
+    "label": "다소 비관",
+    "score": -1,
+    "confidence": "medium",
+    "change_vs_last": "same",
+    "reasons": [
+      "연준(Federal Reserve)이 다음 주 올해 두 번째 금리 인상을 할 것으로 예상돼, 증시에 금리 부담이 이어지고 있어요.",
+      "엔비디아(Nvidia) 젠슨 황(Jensen Huang) CEO의 청문회와 OpenAI 재무 우려 보도로 AI 관련주가 흔들리고 있어요.",
+      "탄탄한 노동시장은 긍정적이지만, 금리 부담 탓에 AI 관련주에는 오히려 악재가 될 수 있다는 분석이 나와요."
+    ]
+  },
+  "top_issues": [
+    {
+      "issue_id": "i34",
+      "title": "연준 금리 인상 사이클과 2027 증시 전망",
+      "status": "ongoing",
+      "what": "연준은 올해 마지막 회의에서 올해 두 번째 금리 인상을 할 것으로 예상돼요. 마이클 하트넷(Michael Hartnett)은 연준의 긴축 사이클이 끝나고 투자 포지션이 완전히 정리된 뒤에야 2027년 상반기 말쯤 강세 쪽으로 돌아서고 싶다고 했어요.",
+      "why_it_matters": "금리 인상은 기업과 가계의 이자 부담을 키우고 증시에 부담을 줄 수 있어서, 지금 시장 분위기를 좌우하는 가장 큰 변수예요.",
+      "status_note": "",
+      "sources": [
+        {
+          "id": "0d3069d687a1",
+          "outlet": "MarketWatch",
+          "title": "What the swarm of interest-rate hikes gathering on the horizon means for the stock market right now",
+          "url": "https://www.marketwatch.com/story/what-the-swarm-of-interest-rate-hikes-gathering-on-the-horizon-means-for-the-stock-market-right-now-27d9ca68?mod=mw_rss_topstories"
+        },
+        {
+          "id": "9920a7b41e7b",
+          "outlet": "The New York Times",
+          "title": "Solid Labor Market Gives Fed Flexibility to Focus on Inflation",
+          "url": "https://www.nytimes.com/2026/12/04/business/economy/solid-labor-market-gives-fed-flexibility-to-focus-on-inflation.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i1",
+      "title": "젠슨 황 3시간 청문회, 엔비디아 스파이 논란",
+      "status": "ongoing",
+      "what": "복직한 엔비디아 CEO 젠슨 황이 약 3시간 동안 강도 높은 질문을 받았어요. 스파이 논란의 중심에 있는 데이터센터를 만든 인물로 캉웨이(Kang Wei)가 지목됐고, 그는 중국 금융권의 회색지대에서 활동해 온 것으로 알려졌어요.",
+      "why_it_matters": "AI 대표 기업인 엔비디아에 대한 정책·규제 불확실성이 커지면 AI 관련 투자 전반의 분위기에도 영향을 줄 수 있어요.",
+      "sources": [
+        {
+          "id": "cbaac858a580",
+          "outlet": "The New York Times",
+          "title": "The Public Interrogation of Jensen Huang",
+          "url": "https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html"
+        },
+        {
+          "id": "4dea2566f770",
+          "outlet": "The New York Times",
+          "title": "Scams, Lawsuits and Data Centers: The Man Married to Alice Huang",
+          "url": "https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i42",
+      "title": "강한 고용보고서가 AI 트레이드에 부담",
+      "status": "ongoing",
+      "what": "AI 트레이드(AI 관련주에 돈이 몰리는 투자 흐름)에 이미 또 다른 타격이 가해졌을 수 있는 가운데, 앞으로 나올 고용 보고서가 강하게 나오면 월가에 부담이 될 수 있다는 분석이 나왔어요.",
+      "why_it_matters": "고용이 강하면 경제에는 좋지만 금리 인상 기대를 키워 AI 관련주에는 부담이 될 수 있어서, 좋은 소식과 나쁜 소식이 엇갈려요.",
+      "sources": [
+        {
+          "id": "c8b9cf02f28a",
+          "outlet": "MarketWatch",
+          "title": "Jensen Huang was in the hot seat. Why a strong jobs report could make Wall Street sweat.",
+          "url": "https://www.marketwatch.com/story/jensen-huang-was-in-the-hot-seat-why-a-strong-jobs-report-could-make-wall-street-sweat-61564c0a?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i46",
+      "title": "OpenAI 재무 우려에 엔비디아·오라클 하락",
+      "status": "new",
+      "what": "월스트리트저널(Wall Street Journal) 보도에 따르면 ChatGPT를 만든 OpenAI가 주목받는 재무 지표에서 내부 목표에 못 미친 것으로 나타났어요. 이 소식에 엔비디아, 오라클(Oracle) 등 AI 관련주가 하락했어요.",
+      "why_it_matters": "AI 업계의 핵심 기업 재무에 의문이 생기면 AI 투자 열기에 기대 온 주식들이 함께 흔들릴 수 있어요.",
+      "sources": [
+        {
+          "id": "259bee557d5b",
+          "outlet": "MarketWatch",
+          "title": "Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI’s finances",
+          "url": "https://www.marketwatch.com/story/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances-b83d696a?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i44",
+      "title": "기술주 매력 약화, 가치주 강세",
+      "status": "ongoing",
+      "what": "엔비디아 같은 성장주의 매력이 줄고 프록터앤드갬블(Procter & Gamble) 같은 안정적인 가치주가 오르고 있다고 NYT 칼럼니스트가 짚었어요. 마이크론(Micron)은 메모리 반도체 가격 호황이 꺼질 경우를 가정한 분석이 나왔어요.",
+      "why_it_matters": "증시를 이끌던 기술주 쏠림이 바뀌는지는 앞으로 지수 흐름과 투자 판단에 영향을 줄 수 있어요.",
+      "sources": [
+        {
+          "id": "399d2b4bec18",
+          "outlet": "The New York Times",
+          "title": "Are Tech Stocks a Bargain or Are They Heading for Trouble?",
+          "url": "https://www.nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html"
+        },
+        {
+          "id": "76bfa784820c",
+          "outlet": "MarketWatch",
+          "title": "Micron’s stock tends to look cheapest right before a bust. Is this time different?",
+          "url": "https://www.marketwatch.com/story/microns-stock-tends-to-look-cheapest-right-before-a-bust-is-this-time-different-7d1e5b85?mod=mw_rss_topstories"
+        }
+      ]
+    }
+  ],
+  "changes_since_last": "고용 보고서를 기다리던 직전 브리핑과 달리, 이번에는 연준의 올해 두 번째 금리 인상 전망과 OpenAI 재무 우려라는 새 악재가 더해졌어요.",
+  "alert": {
+    "level": "alert",
+    "reason": "연준의 금리 인상 사이클 이슈가 중요도 5의 부정 이슈예요."
+  },
+  "watchlist": [
+    "연준이 올해 마지막 회의에서 금리를 올리는지 확인해야 해요.",
+    "고용 보고서가 AI 관련주에 어떤 영향을 주는지 살펴봐야 해요.",
+    "엔비디아 청문회와 스파이 논란이 어떻게 이어지는지 지켜봐야 해요."
+  ],
+  "stats": {
+    "picked": 16,
+    "kept": 11,
+    "issues": 8
+  }
+}

@@ -1,11 +1,11 @@
 {
-  "next_id": 46,
+  "next_id": 50,
   "issues": {
     "i1": {
       "first_seen_at": "2026-12-02T09:01:35+00:00",
       "max_importance": 4,
-      "title_ko": "젠슨 황 상원 증언, 중국 밀수 인정",
-      "last_seen_at": "2026-12-03T21:57:12+00:00",
+      "title_ko": "젠슨 황 3시간 청문회, 엔비디아 스파이 논란",
+      "last_seen_at": "2026-12-04T12:50:25+00:00",
       "last_direction": "negative"
     },
     "i2": {
@@ -235,9 +235,9 @@
     "i34": {
       "first_seen_at": "2026-12-03T15:56:42+00:00",
       "max_importance": 5,
-      "title_ko": "연준 금리 인상 속도가 2027 증시 좌우",
-      "last_seen_at": "2026-12-03T18:53:10+00:00",
-      "last_direction": "mixed"
+      "title_ko": "연준 금리 인상 사이클과 2027 증시 전망",
+      "last_seen_at": "2026-12-04T12:50:25+00:00",
+      "last_direction": "negative"
     },
     "i35": {
       "first_seen_at": "2026-12-03T15:56:42+00:00",
@@ -291,9 +291,9 @@
     "i42": {
       "first_seen_at": "2026-12-03T21:57:12+00:00",
       "max_importance": 4,
-      "title_ko": "11월 고용보고서 발표 앞두고 기대 집중",
-      "last_seen_at": "2026-12-03T21:57:12+00:00",
-      "last_direction": "neutral"
+      "title_ko": "강한 고용보고서가 AI 트레이드에 부담",
+      "last_seen_at": "2026-12-04T12:50:25+00:00",
+      "last_direction": "mixed"
     },
     "i43": {
       "first_seen_at": "2026-12-03T21:57:12+00:00",
@@ -305,9 +305,9 @@
     "i44": {
       "first_seen_at": "2026-12-03T21:57:12+00:00",
       "max_importance": 3,
-      "title_ko": "AI 투자 쏠림에 S&P500 노출 확대",
-      "last_seen_at": "2026-12-03T21:57:12+00:00",
-      "last_direction": "negative"
+      "title_ko": "기술주 매력 약화, 가치주 강세",
+      "last_seen_at": "2026-12-04T12:50:25+00:00",
+      "last_direction": "mixed"
     },
     "i45": {
       "first_seen_at": "2026-12-03T21:57:12+00:00",
@@ -315,6 +315,34 @@
       "title_ko": "저가 매수 확신, 증시 정점 경고",
       "last_seen_at": "2026-12-03T21:57:12+00:00",
       "last_direction": "negative"
+    },
+    "i46": {
+      "first_seen_at": "2026-12-04T12:50:25+00:00",
+      "max_importance": 3,
+      "title_ko": "OpenAI 재무 우려에 엔비디아·오라클 하락",
+      "last_seen_at": "2026-12-04T12:50:25+00:00",
+      "last_direction": "negative"
+    },
+    "i47": {
+      "first_seen_at": "2026-12-04T12:50:25+00:00",
+      "max_importance": 2,
+      "title_ko": "토큰화 주식, 월가에서 거래 시작",
+      "last_seen_at": "2026-12-04T12:50:25+00:00",
+      "last_direction": "neutral"
+    },
+    "i48": {
+      "first_seen_at": "2026-12-04T12:50:25+00:00",
+      "max_importance": 2,
+      "title_ko": "2027년 주택 가격·모기지 금리 전망",
+      "last_seen_at": "2026-12-04T12:50:25+00:00",
+      "last_direction": "mixed"
+    },
+    "i49": {
+      "first_seen_at": "2026-12-04T12:50:25+00:00",
+      "max_importance": 1,
+      "title_ko": "블루밍데일스, 백화점 업계서 선전",
+      "last_seen_at": "2026-12-04T12:50:25+00:00",
+      "last_direction": "positive"
     }
   }
 }
