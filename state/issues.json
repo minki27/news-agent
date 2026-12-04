@@ -1,11 +1,11 @@
 {
-  "next_id": 50,
+  "next_id": 55,
   "issues": {
     "i1": {
       "first_seen_at": "2026-12-02T09:01:35+00:00",
       "max_importance": 4,
-      "title_ko": "젠슨 황 3시간 청문회, 엔비디아 스파이 논란",
-      "last_seen_at": "2026-12-04T12:50:25+00:00",
+      "title_ko": "의회, 젠슨 황 추가 소환 가능성",
+      "last_seen_at": "2026-12-04T15:50:25+00:00",
       "last_direction": "negative"
     },
     "i2": {
@@ -235,9 +235,9 @@
     "i34": {
       "first_seen_at": "2026-12-03T15:56:42+00:00",
       "max_importance": 5,
-      "title_ko": "연준 금리 인상 사이클과 2027 증시 전망",
-      "last_seen_at": "2026-12-04T12:50:25+00:00",
-      "last_direction": "negative"
+      "title_ko": "부진한 고용에도 연준 인플레 우선, 금리 인상 전망",
+      "last_seen_at": "2026-12-04T15:50:25+00:00",
+      "last_direction": "mixed"
     },
     "i35": {
       "first_seen_at": "2026-12-03T15:56:42+00:00",
@@ -343,6 +343,41 @@
       "title_ko": "블루밍데일스, 백화점 업계서 선전",
       "last_seen_at": "2026-12-04T12:50:25+00:00",
       "last_direction": "positive"
+    },
+    "i50": {
+      "first_seen_at": "2026-12-04T15:50:25+00:00",
+      "max_importance": 5,
+      "title_ko": "11월 고용 6천 명 감소, 실업률은 하락",
+      "last_seen_at": "2026-12-04T15:50:25+00:00",
+      "last_direction": "negative"
+    },
+    "i51": {
+      "first_seen_at": "2026-12-04T15:50:25+00:00",
+      "max_importance": 3,
+      "title_ko": "엔비디아 10-Q 제출 지연 가능성에 주가 하락",
+      "last_seen_at": "2026-12-04T15:50:25+00:00",
+      "last_direction": "negative"
+    },
+    "i52": {
+      "first_seen_at": "2026-12-04T15:50:25+00:00",
+      "max_importance": 3,
+      "title_ko": "OECD, 성장 전망 상향하나 AI 급락 경고",
+      "last_seen_at": "2026-12-04T15:50:25+00:00",
+      "last_direction": "mixed"
+    },
+    "i53": {
+      "first_seen_at": "2026-12-04T15:50:25+00:00",
+      "max_importance": 2,
+      "title_ko": "S&P500 매수 신호 늘어, 옵션 전략 제안",
+      "last_seen_at": "2026-12-04T15:50:25+00:00",
+      "last_direction": "mixed"
+    },
+    "i54": {
+      "first_seen_at": "2026-12-04T15:50:25+00:00",
+      "max_importance": 2,
+      "title_ko": "일본 키옥시아, 미국 상장 추진",
+      "last_seen_at": "2026-12-04T15:50:25+00:00",
+      "last_direction": "neutral"
     }
   }
 }
