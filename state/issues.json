@@ -1,11 +1,11 @@
 {
-  "next_id": 60,
+  "next_id": 64,
   "issues": {
     "i1": {
       "first_seen_at": "2026-12-02T09:01:35+00:00",
       "max_importance": 4,
-      "title_ko": "의회, 젠슨 황 추가 소환 가능성",
-      "last_seen_at": "2026-12-04T15:50:25+00:00",
+      "title_ko": "젠슨 황, 의회 증언서 기억 안 난다 100여 차례",
+      "last_seen_at": "2026-12-05T00:59:10+00:00",
       "last_direction": "negative"
     },
     "i2": {
@@ -347,9 +347,9 @@
     "i50": {
       "first_seen_at": "2026-12-04T15:50:25+00:00",
       "max_importance": 5,
-      "title_ko": "11월 고용 감소, 실업률은 하락",
-      "last_seen_at": "2026-12-04T18:24:35+00:00",
-      "last_direction": "mixed"
+      "title_ko": "11월 고용 6,000명 감소, 성장 정체",
+      "last_seen_at": "2026-12-05T00:59:10+00:00",
+      "last_direction": "negative"
     },
     "i51": {
       "first_seen_at": "2026-12-04T15:50:25+00:00",
@@ -413,6 +413,34 @@
       "title_ko": "엔비디아 스파이 스캔들 앨리스 황 조명",
       "last_seen_at": "2026-12-04T18:24:35+00:00",
       "last_direction": "negative"
+    },
+    "i60": {
+      "first_seen_at": "2026-12-05T00:59:10+00:00",
+      "max_importance": 3,
+      "title_ko": "나스닥·NYSE 아카, 23시간 거래 도입",
+      "last_seen_at": "2026-12-05T00:59:10+00:00",
+      "last_direction": "neutral"
+    },
+    "i61": {
+      "first_seen_at": "2026-12-05T00:59:10+00:00",
+      "max_importance": 3,
+      "title_ko": "체니어·로이반트, S&P500 편입",
+      "last_seen_at": "2026-12-05T00:59:10+00:00",
+      "last_direction": "neutral"
+    },
+    "i62": {
+      "first_seen_at": "2026-12-05T00:59:10+00:00",
+      "max_importance": 2,
+      "title_ko": "파키스탄 대형 광산 무장세력 공격",
+      "last_seen_at": "2026-12-05T00:59:10+00:00",
+      "last_direction": "negative"
+    },
+    "i63": {
+      "first_seen_at": "2026-12-05T00:59:10+00:00",
+      "max_importance": 2,
+      "title_ko": "버핏 사후 버크셔 해서웨이 향방",
+      "last_seen_at": "2026-12-05T00:59:10+00:00",
+      "last_direction": "neutral"
     }
   }
 }

@@ -1,0 +1,114 @@
+{
+  "id": "2026-12-05T0059Z",
+  "generated_at": "2026-12-05T00:59:10+00:00",
+  "window": {
+    "start": "2026-12-04T21:50:26+00:00",
+    "end": "2026-12-05T00:59:10+00:00",
+    "article_count": 7
+  },
+  "quiet": false,
+  "headline": "11월 미국 고용이 6,000명 줄며 일자리 증가가 멈췄고, 9~10월 수치도 하향 수정됐어요",
+  "mood": {
+    "label": "다소 비관",
+    "score": -1,
+    "confidence": "medium",
+    "change_vs_last": "same",
+    "reasons": [
+      "11월 고용이 6,000명 줄었고 9월과 10월 고용 증가분도 낮춰 수정돼, 노동시장이 멈춘 모습이에요.",
+      "엔비디아(Nvidia) CEO 젠슨 황(Jensen Huang)이 의회 비공개 청문회에서 '기억나지 않는다'는 답을 100여 차례 했고, 엔비디아가 주요 서류 제출을 늦춘다고 밝혔어요.",
+      "파키스탄 발루치스탄(Balochistan) 지방의 대형 광산 프로젝트가 무장세력에 공격받아 인질 사태가 벌어졌고, 현지 보안 당국이 구조 작전에 나섰어요."
+    ]
+  },
+  "top_issues": [
+    {
+      "issue_id": "i50",
+      "title": "11월 고용 6,000명 감소, 성장 정체",
+      "status": "ongoing",
+      "what": "미국 기업들이 11월에 일자리를 6,000개 줄였어요. 9월과 10월의 고용 증가분도 아래로 수정됐어요.",
+      "why_it_matters": "고용이 멈추면 소비 지출이 위축될 수 있어서, 미국 경제 흐름을 가늠하는 핵심 신호예요.",
+      "sources": [
+        {
+          "id": "69f985ea6426",
+          "outlet": "NPR",
+          "title": "U.S. job growth stalls in November with loss of 6,000 jobs",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6064911/u-s-job-growth-stalls-in-november-with-loss-of-6-000-jobs"
+        }
+      ]
+    },
+    {
+      "issue_id": "i1",
+      "title": "젠슨 황, 의회 증언서 '기억 안 난다' 100여 차례",
+      "status": "ongoing",
+      "what": "엔비디아(Nvidia)의 젠슨 황(Jensen Huang) CEO가 하원 비공개 청문회에서 '기억나지 않는다(I do not recall)'고 100번 넘게 답한 사실이 공개된 청문회 녹취록에서 드러났어요. 녹취록은 엔비디아가 주요 서류 제출 지연을 인정한 직후에 나왔어요.",
+      "why_it_matters": "엔비디아는 시장에서 주목받는 대표 기술기업이라, 의회 증언과 서류 제출 지연 소식은 투자자들이 지켜보는 사안이에요.",
+      "sources": [
+        {
+          "id": "7dce914aaaf9",
+          "outlet": "MarketWatch",
+          "title": "Jensen Huang said ‘I do not recall’ more than 100 times in House testimony — and other new takeaways",
+          "url": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i60",
+      "title": "나스닥·NYSE 아카, 23시간 거래 도입",
+      "status": "new",
+      "what": "나스닥 지수(Nasdaq)를 운영하는 거래소와 NYSE 아카(NYSE Arca)가 야간 거래 시간을 추가해 거래 시간을 23시간으로 늘릴 예정이에요.",
+      "why_it_matters": "주식을 거래할 수 있는 시간이 크게 늘어나 투자자의 거래 방식이 달라질 수 있어요.",
+      "sources": [
+        {
+          "id": "1953ac624fd9",
+          "outlet": "MarketWatch",
+          "title": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
+          "url": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i61",
+      "title": "체니어·로이반트, S&P 500 지수 편입",
+      "status": "new",
+      "what": "체니어 에너지(Cheniere Energy)와 로이반트 사이언시스(Roivant Sciences)가 12월 21일 S&P 500 지수에 편입돼요.",
+      "why_it_matters": "에너지와 헬스케어 업종에서 지수 구성 종목이 바뀌는 것이라 지수를 따르는 투자자들이 알아둘 만해요.",
+      "sources": [
+        {
+          "id": "9c1f19a1db83",
+          "outlet": "MarketWatch",
+          "title": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
+          "url": "https://www.marketwatch.com/story/the-s-p-500-is-shaking-up-its-ranks-adding-these-stocks-from-the-energy-and-healthcare-sectors-70dc83f4?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i62",
+      "title": "파키스탄 대형 광산 무장세력 공격",
+      "status": "new",
+      "what": "파키스탄 발루치스탄(Balochistan) 지방의 대형 광산 프로젝트가 무장세력에 공격받아 인질 사태가 벌어졌고, 현지 보안 당국이 구조 작전에 나섰어요.",
+      "why_it_matters": "이번 공격은 광물이 풍부한 이 지역에서 사업하는 기업들이 보안 문제를 안고 있음을 보여줘요.",
+      "sources": [
+        {
+          "id": "84bf75d4cbf4",
+          "outlet": "The New York Times",
+          "title": "Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say",
+          "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html"
+        }
+      ]
+    }
+  ],
+  "changes_since_last": "직전 브리핑에 이어 이번에도 고용 약화가 중심이며, 11월 고용이 6,000명 감소했고 9~10월 수치도 하향 수정된 점이 확인돼요.",
+  "alert": {
+    "level": "alert",
+    "reason": "중요도 5의 부정 이슈인 11월 고용 6,000명 감소가 있어요."
+  },
+  "watchlist": [
+    "엔비디아가 지연을 인정한 주요 서류를 언제 제출하는지 지켜봐요.",
+    "12월 21일 체니어 에너지와 로이반트 사이언시스가 S&P 500 지수에 편입돼요.",
+    "나스닥과 NYSE 아카의 야간 거래 시간 추가가 어떻게 시행되는지 지켜봐요."
+  ],
+  "stats": {
+    "picked": 7,
+    "kept": 6,
+    "issues": 6
+  }
+}
