@@ -1,0 +1,105 @@
+{
+  "id": "2026-12-05T1239Z",
+  "generated_at": "2026-12-05T12:39:27+00:00",
+  "window": {
+    "start": "2026-12-05T01:24:22+00:00",
+    "end": "2026-12-05T12:39:27+00:00",
+    "article_count": 6
+  },
+  "quiet": false,
+  "headline": "연준이 월가 경고에도 금리 인상을 이어갈 전망이고, 엔비디아 CEO 증언 여파와 메디케어 가입 제한 문제도 이어져요",
+  "mood": {
+    "label": "다소 비관",
+    "score": -1,
+    "confidence": "medium",
+    "change_vs_last": "same",
+    "reasons": [
+      "연준(Federal Reserve)이 월가의 경고에도 금리 인상(rate hike)을 이어갈 가능성이 있다는 기사가 나왔어요.",
+      "젠슨 황(Jensen Huang)의 의회 증언 이후 첨단 반도체 수출 통제를 강화하자는 초당적 합의가 굳어지고 있다는 분석이 나왔어요.",
+      "일부 민간 메디케어(Medicare) 플랜이 가입 인원에 상한을 두면서, 가입 마감을 앞두고 선택한 플랜이 거절된 고령층이 생겼어요."
+    ]
+  },
+  "top_issues": [
+    {
+      "issue_id": "i64",
+      "title": "연준, 월가 경고에도 금리 인상 지속 전망",
+      "status": "new",
+      "what": "마켓워치(MarketWatch)는 연준이 월가의 경고에도 금리 인상을 이어갈 가능성이 크다고 전했어요. 기사에 따르면 연준은 수년째 물가 상승률(인플레이션)을 연 2% 목표로 되돌리는 데 어려움을 겪고 있어요.",
+      "why_it_matters": "금리 인상은 대출 이자 등 차입 비용을 높이는 방향으로 작용해서, 기업과 가계의 부담이 커질 수 있어요.",
+      "sources": [
+        {
+          "id": "014c2f8ebf64",
+          "outlet": "MarketWatch",
+          "title": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
+          "url": "https://www.marketwatch.com/story/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-from-wall-street-b21eb808?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i1",
+      "title": "젠슨 황 의회 증언 요약과 중국 반응",
+      "status": "ongoing",
+      "what": "미국 하원이 엔비디아(Nvidia)의 젠슨 황 CEO가 화요일에 한 약 11시간 분량의 비공개 증언 녹취록을 공개했어요. 중국에서는 일부 논평가가 청문회에 인종적 측면이 있다고 봤고, 분석가들은 첨단 반도체 수출 통제를 강화하자는 초당적 합의가 굳어지고 있다고 봤어요.",
+      "why_it_matters": "반도체 수출 규제가 강화되는 흐름이면 미국 반도체 기업과 대중국 관계에 불확실성이 이어질 수 있어요.",
+      "sources": [
+        {
+          "id": "2da85b08bcf6",
+          "outlet": "The New York Times",
+          "title": "Five Takeaways From Jensen Huang’s Closed-Door Congressional Testimony",
+          "url": "https://www.nytimes.com/2026/12/05/us/jensen-huang-house-transcript-takeaways.html"
+        },
+        {
+          "id": "9d768a6de056",
+          "outlet": "The New York Times",
+          "title": "Sympathy and Indignation in China After Huang’s Grilling in Congress",
+          "url": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i65",
+      "title": "민간 메디케어 플랜 가입 제한으로 고령층 배제",
+      "status": "new",
+      "what": "일부 민간 메디케어 플랜이 가입자 수에 상한을 두면서, 처음 고른 플랜이 거절돼 다른 플랜을 찾아야 하는 고령층이 생겼어요. 월요일 가입 마감을 앞두고 보험을 구하려는 사람들이 서두르고 있어요.",
+      "why_it_matters": "고령층의 의료보험 선택 폭이 좁아지면 의료 접근성과 가계의 의료비 부담에 영향을 줄 수 있어요.",
+      "sources": [
+        {
+          "id": "84687ab76dad",
+          "outlet": "The New York Times",
+          "title": "New Caps on Some Private Medicare Plans Shut Out Older Americans",
+          "url": "https://www.nytimes.com/2026/12/05/business/medicare-advantage-caps-enrollment.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i66",
+      "title": "스머커스 언크러스터블 공급 부족 우려",
+      "status": "new",
+      "what": "땅콩버터 젤리 간식 언크러스터블(Uncrustables)을 만드는 스머커스(Smucker's)가 수요를 따라가지 못하고 있다고 밝혔어요. 이 발표로 부모와 운동선수 등 소비자의 걱정이 커졌어요.",
+      "why_it_matters": "특정 식품의 공급 부족 우려는 소비자의 구매 행동에 영향을 줄 수 있지만, 기사만으로는 경제 전반에 미치는 영향이 크다고 보기는 어려워요.",
+      "sources": [
+        {
+          "id": "41252b0086e5",
+          "outlet": "The New York Times",
+          "title": "Uncrustables Announced a Possible Shortage. Cue Panic.",
+          "url": "https://www.nytimes.com/2026/12/05/business/uncrustables-smuckers-shortage.html"
+        }
+      ]
+    }
+  ],
+  "changes_since_last": "직전 브리핑의 고용 둔화 중심 흐름에서, 이번에는 연준의 금리 인상 전망과 반도체 규제, 메디케어 가입 제한 이슈가 중심이 됐어요.",
+  "alert": {
+    "level": "watch",
+    "reason": "연준의 금리 인상 지속 전망(중요도 4)이 차입 비용에 영향을 줄 수 있어 주의해서 볼 필요가 있어요."
+  },
+  "watchlist": [
+    "연준이 실제로 금리 인상을 이어갈지, 물가 상승률이 2% 목표에 가까워지는지 지켜봐요.",
+    "첨단 반도체 수출 통제를 강화하자는 미국 의회의 움직임이 구체적인 규제로 이어지는지 지켜봐요.",
+    "월요일 민간 메디케어 플랜 가입 마감 이후 가입 제한으로 배제된 고령층 사례가 더 나오는지 지켜봐요."
+  ],
+  "stats": {
+    "picked": 6,
+    "kept": 5,
+    "issues": 4
+  }
+}
