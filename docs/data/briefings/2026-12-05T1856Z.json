@@ -1,0 +1,114 @@
+{
+  "id": "2026-12-05T1856Z",
+  "generated_at": "2026-12-05T18:56:20+00:00",
+  "window": {
+    "start": "2026-12-05T12:39:27+00:00",
+    "end": "2026-12-05T18:56:20+00:00",
+    "article_count": 10
+  },
+  "quiet": false,
+  "headline": "AI가 일자리를 없애기보다 채용과 일하는 방식을 바꾸고 있고, 사회보장 기금 고갈 우려는 이어져요",
+  "mood": {
+    "label": "중립",
+    "score": 0,
+    "confidence": "low",
+    "change_vs_last": "better",
+    "reasons": [
+      "AI가 대규모 일자리 감소를 일으키지는 않았지만 채용과 구직 방식을 바꾸고 있다는 보도가 나와 긍정과 부정이 섞여 있어요.",
+      "사회보장(Social Security) 기금이 앞으로 6년 안에 바닥날 것으로 예상된다는 점은 중장기 재정 부담을 키우는 부정 요인이에요.",
+      "메이저리그(MLB) 직장폐쇄는 부정적이지만 경제 전체에 미치는 영향은 제한적이라고 판단했어요."
+    ]
+  },
+  "top_issues": [
+    {
+      "issue_id": "i67",
+      "title": "AI가 바꾸는 미국 노동시장",
+      "status": "new",
+      "what": "CNBC는 AI가 미국에서 대규모 일자리 감소를 일으키지는 않았지만, 채용과 구직, 직원들이 시간을 쓰는 방식을 바꾸고 있다고 전했어요.",
+      "why_it_matters": "일자리 총량보다 일하는 방식이 먼저 바뀌고 있어서, 앞으로 노동시장 변화를 읽는 기준이 달라질 수 있어요.",
+      "sources": [
+        {
+          "id": "5683151c8f76",
+          "outlet": "CNBC",
+          "title": "AI is changing the labor market — even if it’s not killing jobs",
+          "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i69",
+      "title": "사회보장 정년 67세, 기금 고갈 우려",
+      "status": "new",
+      "what": "사회보장(Social Security)의 전체 수령 연령이 모든 사람에게 67세가 됐어요. 연금을 지급하는 기금은 앞으로 6년 안에 바닥날 것으로 예상된다고 MarketWatch가 전했어요.",
+      "why_it_matters": "기금 고갈 우려는 은퇴를 앞둔 사람들의 노후 계획과 정부의 장기 재정 부담에 영향을 줄 수 있어요.",
+      "sources": [
+        {
+          "id": "f565b4619aea",
+          "outlet": "MarketWatch",
+          "title": "Social Security’s full retirement age is now 67 for everyone — and it may need to change again",
+          "url": "https://www.marketwatch.com/story/social-securitys-full-retirement-age-is-now-67-for-everyone-and-it-may-need-to-change-again-0c39a605?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i70",
+      "title": "MLB 직장폐쇄와 월가의 개입",
+      "status": "new",
+      "what": "메이저리그(MLB)가 다시 고통스러운 직장폐쇄(구단주가 선수들의 경기 참여를 막는 조치)에 들어갔고, 이번에는 월가가 변수로 등장했다고 뉴욕타임스(The New York Times)가 전했어요.",
+      "why_it_matters": "구단주마다 이해관계가 달라 갈등이 길어질 수 있다는 점에서 스포츠 산업과 금융권의 관계를 보여줘요.",
+      "sources": [
+        {
+          "id": "b6a876697236",
+          "outlet": "The New York Times",
+          "title": "M.L.B. Is in Another Painful Lockout. This Time Wall Street Is a Player.",
+          "url": "https://www.nytimes.com/2026/12/05/business/dealbook/mlb-lockout-owners.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i1",
+      "title": "젠슨 황 상원 증언 후 위상 변화",
+      "status": "ongoing",
+      "what": "MarketWatch는 한때 AI 업계의 거물로 여겨진 엔비디아(Nvidia)의 젠슨 황(Jensen Huang)이 상원 증언에서 평범하고 위축된 모습이었다고 평가했어요.",
+      "why_it_matters": "AI 업계를 이끄는 인물에 대한 시장의 시각이 달라지고 있는지 가늠할 단서가 돼요.",
+      "sources": [
+        {
+          "id": "ec4de16551f4",
+          "outlet": "MarketWatch",
+          "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
+          "url": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i68",
+      "title": "스카이댄스 신임 공동 CEO 선임",
+      "status": "new",
+      "what": "데이비드 엘리슨(David Ellison)이 합병 뒤 혼란을 정리하기 위해 비용 절감으로 알려진 이논 크라이츠(Ynon Kreiz)를 스카이댄스(Skydance) 공동 CEO로 영입했다고 뉴욕타임스가 전했어요.",
+      "why_it_matters": "합병 이후 비용 절감 방향이 미디어 기업의 구조조정으로 이어질지 볼 수 있는 신호예요.",
+      "sources": [
+        {
+          "id": "6562201b975a",
+          "outlet": "The New York Times",
+          "title": "Skydance Has a New Co-C.E.O. Some Call Him the Terminator.",
+          "url": "https://www.nytimes.com/2026/12/05/business/media/ynon-kreiz-skydance.html"
+        }
+      ]
+    }
+  ],
+  "changes_since_last": "직전 브리핑의 연준 금리 인상 전망 중심 분위기에서 벗어나, 이번에는 AI와 노동시장 등 비교적 완만한 이슈가 중심이 되면서 분위기가 '다소 비관'에서 '중립'으로 나아졌어요.",
+  "alert": {
+    "level": "watch",
+    "reason": "사회보장 기금이 6년 안에 바닥날 것으로 예상된다는 보도가 있어 주의해서 볼 필요가 있어요."
+  },
+  "watchlist": [
+    "AI가 채용과 구직 방식에 미치는 영향이 실제 고용 지표에서 드러나는지 지켜봐요.",
+    "사회보장 기금 고갈 시점과 정년 추가 조정 논의가 어떻게 이어지는지 지켜봐요.",
+    "MLB 직장폐쇄가 길어지는 가운데 월가의 개입이 협상에 어떤 영향을 주는지 지켜봐요."
+  ],
+  "stats": {
+    "picked": 10,
+    "kept": 5,
+    "issues": 5
+  }
+}
