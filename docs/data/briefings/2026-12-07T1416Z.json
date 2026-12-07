@@ -1,0 +1,138 @@
+{
+  "id": "2026-12-07T1416Z",
+  "generated_at": "2026-12-07T14:16:10+00:00",
+  "window": {
+    "start": "2026-12-07T02:54:15+00:00",
+    "end": "2026-12-07T14:16:10+00:00",
+    "article_count": 21
+  },
+  "quiet": false,
+  "headline": "연준이 수요일 금리 인상을 앞두고 2027년 속도 논쟁이 깊어졌고, 테슬라·비트코인·AI주는 흔들려요",
+  "mood": {
+    "label": "다소 비관",
+    "score": -1,
+    "confidence": "medium",
+    "change_vs_last": "worse",
+    "reasons": [
+      "연준(Federal Reserve)이 수요일 금리를 다시 올릴 예정이고 2027년 인상 속도를 둘러싼 논쟁이 깊어져 긴축 부담이 커졌어요.",
+      "테슬라와 스페이스X(SpaceX)의 합병 협상 결렬, 비트코인의 사상 최악 이틀 하락, 마이크론(Micron) 실적 앞둔 AI 거래 부담이 겹쳤어요.",
+      "일라이릴리(Eli Lilly)의 비만 치료제 임상 성공과 골드만삭스(Goldman Sachs)의 자사주 매입 전망은 일부 긍정 요인이에요."
+    ]
+  },
+  "top_issues": [
+    {
+      "issue_id": "i64",
+      "title": "연준 수요일 금리 인상, 2027년 속도 논쟁",
+      "status": "ongoing",
+      "what": "연준이 수요일 금리를 다시 올릴 준비를 하고 있어요. 케빈 워시(Kevin M. Warsh) 연준 의장이 정책 선호를 잘 밝히지 않아, 물가 상승률(인플레이션)을 잡는 전략의 불확실성이 커졌다고 뉴욕타임스(The New York Times)가 전했어요.",
+      "why_it_matters": "금리 인상은 기업과 가계의 대출 부담을 키울 수 있어서, 2027년 인상 속도에 대한 힌트가 시장의 큰 관심사예요.",
+      "sources": [
+        {
+          "id": "c89acc35ac4e",
+          "outlet": "The New York Times",
+          "title": "As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace",
+          "url": "https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html"
+        },
+        {
+          "id": "6a4e0665d32c",
+          "outlet": "MarketWatch",
+          "title": "Nvidia missed its filing deadline. Its next one falls on the day the Fed decides rates.",
+          "url": "https://www.marketwatch.com/story/nvidia-missed-its-filing-deadline-its-next-one-falls-on-the-day-the-fed-decides-rates-81ecf8ab?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i71",
+      "title": "테슬라·스페이스X 합병 협상 결렬",
+      "status": "new",
+      "what": "테슬라(Tesla)와 스페이스X가 합병 협상을 중단했어요. 제출 서류에 따르면 양사가 조건에 합의하지 못했고, 테슬라 주가는 하락했어요.",
+      "why_it_matters": "일론 머스크(Elon Musk)의 사업을 하나로 묶을 수 있었던 거래가 무산되면서 테슬라 주가와 기업가치 평가에 대한 관심이 커졌어요.",
+      "sources": [
+        {
+          "id": "67f9c559123a",
+          "outlet": "MarketWatch",
+          "title": "Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’",
+          "url": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories"
+        },
+        {
+          "id": "d78c8723b864",
+          "outlet": "The New York Times",
+          "title": "Tesla and SpaceX Abandon Merger Talks",
+          "url": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html"
+        },
+        {
+          "id": "032bd8440539",
+          "outlet": "The New York Times",
+          "title": "Gaming Out the Fates of SpaceX and Tesla",
+          "url": "https://www.nytimes.com/2026/12/07/business/dealbook/tesla-spacex-merger-end.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i72",
+      "title": "일라이릴리 레타트루타이드 임상 성공",
+      "status": "new",
+      "what": "일라이릴리의 비만 치료제 레타트루타이드(retatrutide)가 직접 비교 후기 임상에서 젭바운드(Zepbound)보다 체중 감량 효과가 컸어요. 릴리는 2027년 1분기에 미국 식품의약국(FDA)에 승인을 신청할 계획이에요.",
+      "why_it_matters": "한 애널리스트는 이 약이 5년 안에 150억 달러의 매출을 낼 수 있다고 봐서, 비만 치료제 시장의 경쟁 구도에 영향을 줄 수 있어요.",
+      "sources": [
+        {
+          "id": "2b608c940469",
+          "outlet": "MarketWatch",
+          "title": "Lilly’s newest weight-loss shot helped patients lose more weight than Zepbound",
+          "url": "https://www.marketwatch.com/story/lillys-newest-weight-loss-shot-helped-patients-lose-more-weight-than-zepbound-09dd8365?mod=mw_rss_topstories"
+        },
+        {
+          "id": "63140d5e2119",
+          "outlet": "CNBC",
+          "title": "Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial",
+          "url": "https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i74",
+      "title": "비트코인 사상 최악의 이틀 하락",
+      "status": "new",
+      "what": "비트코인이 주말에 2년 만의 최저치를 찍은 뒤 일부 반등했고, 기록상 최악의 이틀 하락을 보였어요.",
+      "why_it_matters": "비트코인과 S&P 500 지수의 관계를 두고 분석이 나오고 있어서, 위험자산 투자 심리를 가늠하는 단서로 볼 수 있어요.",
+      "sources": [
+        {
+          "id": "fd63f0a86848",
+          "outlet": "MarketWatch",
+          "title": "What bitcoin’s worst two-day loss on record signals for the S&P 500’s next move",
+          "url": "https://www.marketwatch.com/story/what-bitcoins-worst-two-day-loss-on-record-signals-for-the-s-p-500s-next-move-d4a43e14?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i75",
+      "title": "마이크론 실적 앞두고 AI 거래 부담",
+      "status": "new",
+      "what": "마이크론 주가가 월요일 하락했어요. AI 관련 투자(AI 거래)가 압박을 받는 가운데 일부 애널리스트가 신중한 의견을 냈어요.",
+      "why_it_matters": "마켓워치(MarketWatch)가 마이크론을 'AI 탄광의 카나리아'라고 부른 만큼, 다음 주 실적이 AI 투자 분위기를 가늠하는 기준이 될 수 있어요.",
+      "sources": [
+        {
+          "id": "55335f489e8e",
+          "outlet": "MarketWatch",
+          "title": "Micron is ‘the canary in the AI coal mine,’ raising the stakes for next week’s earnings",
+          "url": "https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3?mod=mw_rss_topstories"
+        }
+      ]
+    }
+  ],
+  "changes_since_last": "직전 브리핑의 분위기는 '중립'이었는데, 이번에는 연준 금리 인상과 테슬라·비트코인·AI주 부담이 겹치며 '다소 비관'으로 나빠졌어요.",
+  "alert": {
+    "level": "watch",
+    "reason": "연준의 수요일 금리 인상과 2027년 속도를 둘러싼 논쟁이 시장에 부담이 될 수 있어 주의해서 볼 필요가 있어요."
+  },
+  "watchlist": [
+    "수요일 연준 결정에서 2027년 금리 인상 속도에 대해 어떤 신호가 나오는지 지켜봐요.",
+    "엔비디아(Nvidia)가 제출 기한을 놓쳤고, 다음 제출 기한이 연준이 금리를 결정하는 날과 같다는 점을 지켜봐요.",
+    "미국 5개 주요 거래소가 하루 23시간, 주 5일 거래로 전환하려는 움직임을 지켜봐요."
+  ],
+  "stats": {
+    "picked": 21,
+    "kept": 15,
+    "issues": 11
+  }
+}
