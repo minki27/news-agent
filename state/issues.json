@@ -1,11 +1,11 @@
 {
-  "next_id": 80,
+  "next_id": 83,
   "issues": {
     "i1": {
       "first_seen_at": "2026-12-02T09:01:35+00:00",
       "max_importance": 4,
-      "title_ko": "젠슨 황 상원 증언 후 위상 변화",
-      "last_seen_at": "2026-12-05T18:56:20+00:00",
+      "title_ko": "젠슨 황, 엔비디아 지분 상속세 회피",
+      "last_seen_at": "2026-12-07T15:59:18+00:00",
       "last_direction": "neutral"
     },
     "i34": {
@@ -21,34 +21,6 @@
       "title_ko": "11월 고용 6,000명 감소, 성장 정체",
       "last_seen_at": "2026-12-05T00:59:10+00:00",
       "last_direction": "negative"
-    },
-    "i51": {
-      "first_seen_at": "2026-12-04T15:50:25+00:00",
-      "max_importance": 3,
-      "title_ko": "엔비디아 10-Q 제출 지연 가능성에 주가 하락",
-      "last_seen_at": "2026-12-04T15:50:25+00:00",
-      "last_direction": "negative"
-    },
-    "i52": {
-      "first_seen_at": "2026-12-04T15:50:25+00:00",
-      "max_importance": 3,
-      "title_ko": "OECD, 성장 전망 상향하나 AI 급락 경고",
-      "last_seen_at": "2026-12-04T15:50:25+00:00",
-      "last_direction": "mixed"
-    },
-    "i53": {
-      "first_seen_at": "2026-12-04T15:50:25+00:00",
-      "max_importance": 2,
-      "title_ko": "S&P500 매수 신호 늘어, 옵션 전략 제안",
-      "last_seen_at": "2026-12-04T15:50:25+00:00",
-      "last_direction": "mixed"
-    },
-    "i54": {
-      "first_seen_at": "2026-12-04T15:50:25+00:00",
-      "max_importance": 2,
-      "title_ko": "일본 키옥시아, 미국 상장 추진",
-      "last_seen_at": "2026-12-04T15:50:25+00:00",
-      "last_direction": "neutral"
     },
     "i55": {
       "first_seen_at": "2026-12-04T18:24:35+00:00",
@@ -116,9 +88,9 @@
     "i64": {
       "first_seen_at": "2026-12-05T12:39:27+00:00",
       "max_importance": 5,
-      "title_ko": "연준 수요일 금리 인상, 2027년 속도 논쟁",
-      "last_seen_at": "2026-12-07T14:16:10+00:00",
-      "last_direction": "negative"
+      "title_ko": "연준 회의 앞두고 금융여건 긴축",
+      "last_seen_at": "2026-12-07T15:59:18+00:00",
+      "last_direction": "mixed"
     },
     "i65": {
       "first_seen_at": "2026-12-05T12:39:27+00:00",
@@ -165,9 +137,9 @@
     "i71": {
       "first_seen_at": "2026-12-07T14:16:10+00:00",
       "max_importance": 4,
-      "title_ko": "테슬라·스페이스X 합병 협상 결렬",
-      "last_seen_at": "2026-12-07T14:16:10+00:00",
-      "last_direction": "negative"
+      "title_ko": "테슬라·스페이스X 합병 무산",
+      "last_seen_at": "2026-12-07T15:59:18+00:00",
+      "last_direction": "neutral"
     },
     "i72": {
       "first_seen_at": "2026-12-07T14:16:10+00:00",
@@ -222,8 +194,29 @@
       "first_seen_at": "2026-12-07T14:16:10+00:00",
       "max_importance": 2,
       "title_ko": "뉴욕타임스, 레터박스드 3억3천만 달러 인수",
-      "last_seen_at": "2026-12-07T14:16:10+00:00",
+      "last_seen_at": "2026-12-07T15:59:18+00:00",
       "last_direction": "neutral"
+    },
+    "i80": {
+      "first_seen_at": "2026-12-07T15:59:18+00:00",
+      "max_importance": 4,
+      "title_ko": "엔비디아 10-Q 제출 지연에 주가 하락",
+      "last_seen_at": "2026-12-07T15:59:18+00:00",
+      "last_direction": "negative"
+    },
+    "i81": {
+      "first_seen_at": "2026-12-07T15:59:18+00:00",
+      "max_importance": 3,
+      "title_ko": "블루오리진, 엔비디아·오픈AI서 100억 달러 유치",
+      "last_seen_at": "2026-12-07T15:59:18+00:00",
+      "last_direction": "positive"
+    },
+    "i82": {
+      "first_seen_at": "2026-12-07T15:59:18+00:00",
+      "max_importance": 2,
+      "title_ko": "A24, 4억 달러 유치로 기업가치 50억 달러",
+      "last_seen_at": "2026-12-07T15:59:18+00:00",
+      "last_direction": "positive"
     }
   }
 }

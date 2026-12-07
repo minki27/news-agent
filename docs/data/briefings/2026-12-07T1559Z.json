@@ -1,0 +1,113 @@
+{
+  "id": "2026-12-07T1559Z",
+  "generated_at": "2026-12-07T15:59:18+00:00",
+  "window": {
+    "start": "2026-12-07T14:16:10+00:00",
+    "end": "2026-12-07T15:59:18+00:00",
+    "article_count": 7
+  },
+  "quiet": false,
+  "headline": "연준 회의를 앞두고 금융여건이 이미 긴축됐다는 분석이 나왔고, 엔비디아는 공시 지연으로 흔들려요",
+  "mood": {
+    "label": "중립",
+    "score": 0,
+    "confidence": "low",
+    "change_vs_last": "better",
+    "reasons": [
+      "연준(Federal Reserve) 회의를 앞두고 금융여건이 이미 긴축됐다는 분석이 나와, 조정이 오면 매수하라는 시각과 부담 요인이 함께 있어요.",
+      "엔비디아(Nvidia)가 분기 보고서(10-Q) 제출을 늦추면서 주가가 떨어지고 투자자 의문이 커졌어요.",
+      "블루오리진(Blue Origin)이 100억 달러 넘게, A24가 4억 달러를 유치해 민간 자금은 계속 움직이고 있어요."
+    ]
+  },
+  "top_issues": [
+    {
+      "issue_id": "i64",
+      "title": "연준 회의 앞두고 금융여건 긴축",
+      "status": "ongoing",
+      "what": "모건스탠리(Morgan Stanley)는 연준의 다음 금리 결정을 앞두고 금융여건이 이미 긴축됐다고 봤어요. 금융여건은 대출 금리, 주가, 달러 가치 등이 돈을 빌리고 투자하는 환경에 주는 부담을 뜻해요.",
+      "why_it_matters": "시장이 이미 연준의 역할을 일부 해냈다는 해석이라, 회의 후 조정이 와도 매수 기회라는 시각이 나와요.",
+      "sources": [
+        {
+          "id": "332be9461f33",
+          "outlet": "MarketWatch",
+          "title": "Buy any dip following the Fed meeting: The market has already done the central bank’s job, analyst says",
+          "url": "https://www.marketwatch.com/story/buy-any-dip-following-the-fed-meeting-the-market-has-already-done-the-central-banks-job-analyst-says-1104d813?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i80",
+      "title": "엔비디아 10-Q 제출 지연에 주가 하락",
+      "status": "new",
+      "what": "엔비디아의 분기 보고서(10-Q) 제출이 늦어지면서 주가가 떨어졌어요. 연장된 마감일은 수요일이고, 애널리스트들은 추가 위험 요인과 재무 공시가 나오는지 지켜볼 예정이에요.",
+      "why_it_matters": "AI 대표 종목에 대한 의문이 커지면 시장 전반의 투자 심리에도 부담이 될 수 있어요.",
+      "sources": [
+        {
+          "id": "8749b2c69b6d",
+          "outlet": "MarketWatch",
+          "title": "Nvidia’s stock drops as 10-Q delay raises fresh questions for investors",
+          "url": "https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i71",
+      "title": "테슬라·스페이스X 합병 무산",
+      "status": "ongoing",
+      "what": "테슬라(Tesla)와 스페이스X(SpaceX)가 합병을 일단 중단했어요. 합병이 이뤄졌다면 일론 머스크(Elon Musk)의 두 회사 장악력이 더 커졌을 거예요.",
+      "why_it_matters": "머스크 관련 기업의 지배구조 방향에 영향을 주는 소식이에요.",
+      "sources": [
+        {
+          "id": "4f8228145340",
+          "outlet": "NPR",
+          "title": "Tesla and SpaceX call off a merger — at least for now",
+          "url": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off"
+        }
+      ]
+    },
+    {
+      "issue_id": "i81",
+      "title": "블루오리진, 엔비디아·오픈AI서 100억 달러 유치",
+      "status": "new",
+      "what": "제프 베이조스(Jeff Bezos)의 우주기업 블루오리진(Blue Origin)이 엔비디아, 오픈AI(OpenAI) 등에서 100억 달러 넘게 유치했어요. 첫 외부 투자 라운드를 마친 거예요.",
+      "why_it_matters": "스페이스X에 도전하는 우주 분야로 큰 자금이 들어오고 있다는 신호예요.",
+      "sources": [
+        {
+          "id": "7ccf56b3d463",
+          "outlet": "MarketWatch",
+          "title": "Blue Origin pulls in over $10 billion from Nvidia, OpenAI and others in bid to challenge SpaceX",
+          "url": "https://www.marketwatch.com/story/blue-origin-pulls-in-over-10-billion-from-nvidia-openai-and-others-in-bid-to-challenge-spacex-dcf6285b?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i82",
+      "title": "A24, 4억 달러 유치로 기업가치 50억 달러",
+      "status": "new",
+      "what": "영화 스튜디오 A24가 4억 달러를 유치했고, 기업가치는 약 50억 달러로 평가받았어요.",
+      "why_it_matters": "콘텐츠 분야 민간 기업에도 투자 자금이 이어진다는 사례예요.",
+      "sources": [
+        {
+          "id": "4aeb858f3566",
+          "outlet": "The New York Times",
+          "title": "A24, the Studio Behind ‘You Can See Everything,’ Raises $400 Million",
+          "url": "https://www.nytimes.com/2026/12/07/business/dealbook/a24-400-million-fundraising.html"
+        }
+      ]
+    }
+  ],
+  "changes_since_last": "이번에는 연준 회의를 앞둔 금융여건 긴축 분석과 엔비디아 10-Q 제출 지연이 새로 부각됐어요.",
+  "alert": {
+    "level": "watch",
+    "reason": "엔비디아의 10-Q 제출 지연으로 주가가 하락했고, 연장 마감일인 수요일 공시 내용에 관심이 쏠려 있어요."
+  },
+  "watchlist": [
+    "수요일로 연장된 엔비디아 10-Q 제출 내용과 추가 위험 요인 공시",
+    "연준의 다음 금리 결정 이후 금융여건과 시장 반응"
+  ],
+  "stats": {
+    "picked": 7,
+    "kept": 7,
+    "issues": 7
+  }
+}
