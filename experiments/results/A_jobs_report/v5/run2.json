@@ -1,0 +1,371 @@
+{
+  "set": "A_jobs_report",
+  "version": "v5",
+  "desc": "v4 + 자체 검증 (최종 버전, 웹사이트와 같음)",
+  "model": "sonnet",
+  "started_at": "2026-12-07T17:27:27.142408+00:00",
+  "steps": [
+    {
+      "step": "filter",
+      "attempt": 1,
+      "duration_ms": 9818,
+      "input_tokens": 6125,
+      "output_tokens": 1091,
+      "ok": true
+    },
+    {
+      "step": "cluster",
+      "attempt": 1,
+      "duration_ms": 15978,
+      "input_tokens": 5531,
+      "output_tokens": 1871,
+      "ok": false,
+      "error": "JSON 문법 오류: Expecting ',' delimiter: line 1 column 593 (char 592)",
+      "raw_head": "{\"issues\": [{\"issue_ref\": \"new\", \"title_ko\": \"11월 고용 6천 명 감소, 실업률은 하락\", \"article_ids\": [\"7da837f7df9c\", \"14243eb813b3\", \"b1dbc236e7ba\", \"e3233facdf78\", \"1fb1b5d30194\"], \"importance\": 5, \"direction\": \"negative\", \"importance_reason\": \"주요 고용 지표가 예상보다 크게 부진했고 CNBC, NYT, MarketWatch 등 여러 매체가 함께 다뤘어요\"}, {",
+      "raw_tail": "\"article_ids\": [\"0eb2c34a9ff4\"], \"importance\": 1, \"direction\": \"neutral\", \"importance_reason\": \"지수 편입 후보를 다룬 단신 성격의 기사예요\"}, {\"issue_ref\": \"new\", \"title_ko\": \"연준, 퍼스트 뱅코프 신청 승인\", \"article_ids\": [\"5c685d9e5389\"], \"importance\": 1, \"direction\": \"neutral\", \"importance_reason\": \"개별 은행의 승인 소식으로 영향이 작아요\"}]}"
+    },
+    {
+      "step": "cluster",
+      "attempt": 2,
+      "duration_ms": 15162,
+      "input_tokens": 5618,
+      "output_tokens": 1882,
+      "ok": true
+    },
+    {
+      "step": "mood",
+      "attempt": 1,
+      "duration_ms": 10844,
+      "input_tokens": 3958,
+      "output_tokens": 1087,
+      "ok": true
+    },
+    {
+      "step": "briefing",
+      "attempt": 1,
+      "duration_ms": 21051,
+      "input_tokens": 8314,
+      "output_tokens": 2663,
+      "ok": true
+    },
+    {
+      "step": "verify",
+      "attempt": 1,
+      "duration_ms": 13892,
+      "input_tokens": 7105,
+      "output_tokens": 1758,
+      "ok": true
+    }
+  ],
+  "status": "ok",
+  "mood_label": "다소 비관",
+  "kept": [
+    "9372ce71c9f1",
+    "7da837f7df9c",
+    "8852637dcd79",
+    "d11dafdc2cea",
+    "ef3b48dd9822",
+    "4a62477be8c0",
+    "bd8163f8e574",
+    "6287d617f390",
+    "14243eb813b3",
+    "82ffdcde3e79",
+    "f86731e2cff0",
+    "d606ba462cef",
+    "0eb2c34a9ff4",
+    "1fb1b5d30194",
+    "b1dbc236e7ba",
+    "e3233facdf78",
+    "26cf1e2e69e0",
+    "ffb02ed94a2f",
+    "a1ce799f4bbf",
+    "10196f4d5359",
+    "a052f13c3f76",
+    "5707ebe510d6",
+    "0d3069d687a1",
+    "c8b9cf02f28a",
+    "76bfa784820c",
+    "259bee557d5b",
+    "4dea2566f770",
+    "d61cded2962e",
+    "5c685d9e5389"
+  ],
+  "issues": [
+    {
+      "issue_id": "i1",
+      "title_ko": "11월 고용 6,000명 감소, 연준 부담",
+      "importance": 5,
+      "direction": "negative",
+      "article_ids": [
+        "7da837f7df9c",
+        "14243eb813b3",
+        "b1dbc236e7ba",
+        "e3233facdf78",
+        "1fb1b5d30194",
+        "a052f13c3f76"
+      ]
+    },
+    {
+      "issue_id": "i2",
+      "title_ko": "AI·기술주 약세로 증시 하락",
+      "importance": 5,
+      "direction": "negative",
+      "article_ids": [
+        "d606ba462cef",
+        "259bee557d5b",
+        "d11dafdc2cea",
+        "c8b9cf02f28a",
+        "4a62477be8c0",
+        "ffb02ed94a2f"
+      ]
+    },
+    {
+      "issue_id": "i3",
+      "title_ko": "엔비디아 중국 반도체 밀반출 스캔들",
+      "importance": 4,
+      "direction": "negative",
+      "article_ids": [
+        "f86731e2cff0",
+        "4dea2566f770",
+        "5707ebe510d6",
+        "26cf1e2e69e0"
+      ]
+    },
+    {
+      "issue_id": "i4",
+      "title_ko": "연준 금리 인상 전망과 증시 영향",
+      "importance": 4,
+      "direction": "negative",
+      "article_ids": [
+        "0d3069d687a1"
+      ]
+    },
+    {
+      "issue_id": "i5",
+      "title_ko": "OECD, 세계 성장률 상향하나 위험 경고",
+      "importance": 3,
+      "direction": "mixed",
+      "article_ids": [
+        "10196f4d5359"
+      ]
+    },
+    {
+      "issue_id": "i6",
+      "title_ko": "프리덤홀딩 SEC 사기 혐의로 급락",
+      "importance": 3,
+      "direction": "negative",
+      "article_ids": [
+        "bd8163f8e574"
+      ]
+    },
+    {
+      "issue_id": "i7",
+      "title_ko": "정부 셧다운 위협에 연휴 여행 차질",
+      "importance": 3,
+      "direction": "negative",
+      "article_ids": [
+        "ef3b48dd9822"
+      ]
+    },
+    {
+      "issue_id": "i8",
+      "title_ko": "마이크론·키옥시아 등 메모리 반도체주",
+      "importance": 2,
+      "direction": "mixed",
+      "article_ids": [
+        "76bfa784820c",
+        "a1ce799f4bbf"
+      ]
+    },
+    {
+      "issue_id": "i9",
+      "title_ko": "AI가 고용에 미치는 영향 논쟁",
+      "importance": 2,
+      "direction": "mixed",
+      "article_ids": [
+        "8852637dcd79",
+        "82ffdcde3e79"
+      ]
+    },
+    {
+      "issue_id": "i10",
+      "title_ko": "라가르드, 다보스 포럼 수장으로",
+      "importance": 2,
+      "direction": "neutral",
+      "article_ids": [
+        "6287d617f390"
+      ]
+    },
+    {
+      "issue_id": "i11",
+      "title_ko": "헬스케어·소형주 유망 종목 추천",
+      "importance": 2,
+      "direction": "positive",
+      "article_ids": [
+        "9372ce71c9f1"
+      ]
+    },
+    {
+      "issue_id": "i12",
+      "title_ko": "2027년 주택 가격·모기지 금리 전망",
+      "importance": 2,
+      "direction": "positive",
+      "article_ids": [
+        "d61cded2962e"
+      ]
+    },
+    {
+      "issue_id": "i13",
+      "title_ko": "S&P 500 신규 편입 후보 거론",
+      "importance": 1,
+      "direction": "neutral",
+      "article_ids": [
+        "0eb2c34a9ff4"
+      ]
+    },
+    {
+      "issue_id": "i14",
+      "title_ko": "연준, 퍼스트뱅코프 신청 승인",
+      "importance": 1,
+      "direction": "neutral",
+      "article_ids": [
+        "5c685d9e5389"
+      ]
+    }
+  ],
+  "mood": {
+    "evidence_for": [
+      {
+        "issue_id": "i12",
+        "point": "2027년 주택 가격·모기지 금리 하락 가능성을 다루는 전망 기사로 주택시장에 우호적이지만 중요도가 낮고 전망 성격이 강함"
+      },
+      {
+        "issue_id": "i11",
+        "point": "헬스케어 업종이 호조라는 펀드매니저 의견으로 일부 업종의 건전성을 시사하나 중요도가 낮음"
+      },
+      {
+        "issue_id": "i5",
+        "point": "OECD가 세계 성장률 전망을 상향했다는 점은 긍정 요소이나 위험 경고와 섞여 있음"
+      }
+    ],
+    "evidence_against": [
+      {
+        "issue_id": "i1",
+        "point": "11월 고용이 6,000명 감소해 노동시장이 정체되고 연준의 판단이 복잡해짐. 중요도 5, 기사 6건으로 가장 무거운 이슈"
+      },
+      {
+        "issue_id": "i2",
+        "point": "OpenAI 재무 우려와 오라클 부채 우려로 AI·기술주가 하락해 증시 부담이 커짐. 중요도 5, 기사 6건"
+      },
+      {
+        "issue_id": "i3",
+        "point": "엔비디아 중국 반도체 밀반출 스캔들과 10-Q 제출 지연 가능성으로 대형 기술주 불확실성이 커짐. 중요도 4"
+      },
+      {
+        "issue_id": "i4",
+        "point": "연준 금리 인상 전망이 증시에 부담이 된다는 분석. 중요도 4이나 기사는 1건"
+      },
+      {
+        "issue_id": "i7",
+        "point": "정부 셧다운 위협으로 연휴 여행 차질 우려. 중요도 3"
+      },
+      {
+        "issue_id": "i6",
+        "point": "프리덤홀딩이 SEC 사기 혐의로 급락함. 다만 개별 기업 이슈라 파급력은 제한적. 중요도 3"
+      },
+      {
+        "issue_id": "i5",
+        "point": "OECD가 AI 주가 급락이 세계 성장을 저해할 수 있고 경제 완충력이 약해졌다고 경고함"
+      }
+    ],
+    "weighing": "긍정 이슈는 중요도 2~3 수준이고 전망·종목 추천 성격이라 무게가 작다. 반면 중요도 5인 고용 감소와 AI·기술주 약세가 기사 수도 가장 많고, 중요도 4인 엔비디아 스캔들과 금리 인상 전망까지 겹쳐 부정 쪽이 확실히 무겁다. 다만 개별 기업 이슈(i3, i6)가 섞여 있고, 금리 하락(국채 수익률 하락)이나 일부 매수 신호 같은 완충 요소가 있어 '비관'까지는 아니다. 부정 이슈가 여럿이고 긍정이 거의 없어 비관 기준에 근접하지만 거시 악재는 고용과 금리 전망 두 가지로 압축되므로 '다소 비관'으로 판단한다.",
+    "label": "다소 비관",
+    "score": -1,
+    "confidence": "medium",
+    "change_vs_last": "unknown"
+  },
+  "briefing": {
+    "headline": "11월 고용 6,000명 감소에 AI·기술주 약세가 겹쳐 시장 부담이 커졌어요",
+    "mood_reasons": [
+      "11월 비농업 신규 고용이 6,000명 줄어 노동시장이 식는 모습이고, 연준(Federal Reserve)은 금리 인상을 앞두고 판단이 복잡해졌어요.",
+      "OpenAI 재무 우려와 오라클(Oracle) 부채 우려로 엔비디아(Nvidia) 등 AI·기술주가 약세를 보이며 증시를 눌렀어요.",
+      "OECD가 세계 성장률 전망을 올렸다는 긍정 신호와 헬스케어 업종의 선전도 있지만, 비중은 부정 이슈보다 작아요."
+    ],
+    "top_issues": [
+      {
+        "issue_id": "i1",
+        "title": "11월 고용 6,000명 감소, 연준 부담",
+        "status": "new",
+        "what": "미국 노동통계국(Bureau of Labor Statistics)의 고용 보고서에서 11월 신규 고용이 6,000명 줄었어요. 실업률(unemployment rate)은 오히려 소폭 낮아졌어요.",
+        "why_it_matters": "일자리가 줄었는데도 연준은 물가 상승률(인플레이션)에 집중하고 있고, 다음 주 올해 마지막 회의에서 두 번째 금리 인상이 예상돼요.",
+        "sources": [
+          "7da837f7df9c",
+          "14243eb813b3",
+          "b1dbc236e7ba",
+          "e3233facdf78",
+          "1fb1b5d30194",
+          "a052f13c3f76"
+        ]
+      },
+      {
+        "issue_id": "i2",
+        "title": "AI·기술주 약세로 증시 하락",
+        "status": "new",
+        "what": "월스트리트저널(Wall Street Journal)이 OpenAI가 주목받는 재무 지표에서 내부 목표에 못 미친다고 보도하자 엔비디아와 오라클 등이 떨어졌어요. 오라클은 부채 우려 속에 2001년 이후 가장 나쁜 한 해로 향하고 있어요.",
+        "why_it_matters": "AI 기업 주가가 시장 전체를 끌어내리고 있어서, 기술주 비중이 큰 증시와 투자자 심리에 부담이 돼요.",
+        "sources": [
+          "d606ba462cef",
+          "259bee557d5b",
+          "d11dafdc2cea",
+          "c8b9cf02f28a"
+        ]
+      },
+      {
+        "issue_id": "i3",
+        "title": "엔비디아 중국 반도체 밀반출 스캔들",
+        "status": "new",
+        "what": "엔비디아 칩이 중국으로 밀반출된 사건을 두고 미국 의회가 젠슨 황(Jensen Huang) 최고경영자를 다시 불러 질문할 수 있다고 해요. 엔비디아가 분기 보고서(10-Q) 제출 기한을 놓칠 수 있다는 보도에 주가도 내렸어요.",
+        "why_it_matters": "시가총액이 큰 대표 AI 기업을 둘러싼 불확실성이 커지면 기술주 전반의 분위기에 영향을 줄 수 있어요.",
+        "sources": [
+          "f86731e2cff0",
+          "4dea2566f770",
+          "5707ebe510d6",
+          "26cf1e2e69e0"
+        ]
+      },
+      {
+        "issue_id": "i4",
+        "title": "연준 금리 인상 전망과 증시 영향",
+        "status": "new",
+        "what": "마이클 하트넷(Michael Hartnett)은 연준의 긴축이 끝나고 투자 포지션이 충분히 정리된 뒤에야 2027년 상반기 말쯤 낙관적인 포트폴리오로 돌아서고 싶다고 했어요.",
+        "why_it_matters": "금리 인상이 이어질 수 있다는 전망은 당분간 증시의 부담 요인으로 읽혀요.",
+        "sources": [
+          "0d3069d687a1"
+        ]
+      },
+      {
+        "issue_id": "i5",
+        "title": "OECD, 세계 성장률 상향하나 위험 경고",
+        "status": "new",
+        "what": "경제협력개발기구(OECD)는 금요일 세계 성장률 전망을 올렸어요. 다만 물가 상승률, 높은 부채, 금융시장 위험이 얇아진 경제 완충력을 시험할 수 있다고 경고했어요.",
+        "why_it_matters": "AI 주가 급락이 세계 성장을 해칠 수 있다는 지적이라, 최근 증시 약세가 실물경제로 번질 가능성을 보여줘요.",
+        "sources": [
+          "10196f4d5359"
+        ]
+      }
+    ],
+    "changes_since_last": "",
+    "alert": {
+      "level": "alert",
+      "reason": "11월 고용이 6,000명 줄었고 AI·기술주 약세로 증시가 흔들리는 등 중요도 5의 부정 이슈가 두 건 있어요."
+    },
+    "watchlist": [
+      "다음 주 열리는 올해 마지막 연준 회의에서 금리 인상이 실제로 결정되는지 지켜봐야 해요.",
+      "엔비디아의 10-Q 제출 기한 준수 여부와 의회의 젠슨 황 추가 질의 여부를 확인해야 해요.",
+      "정부 셧다운(일시 업무 중단) 위협이 현실이 되는지, 연휴 여행 계획에 미치는 영향이 어떤지 봐야 해요."
+    ]
+  },
+  "verify_rounds": [
+    []
+  ]
+}

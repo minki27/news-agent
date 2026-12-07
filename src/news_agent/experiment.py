@@ -212,7 +212,9 @@ def report() -> Path:
              "|---|---|---|---|---|---|---|---|---|---|---|---|"]
     for (set_name, version), rs in sorted(groups.items()):
         labels = [r.get("mood_label") or "?" for r in rs]
-        top = Counter(labels).most_common(1)[0][1]
+        found = [lb for lb in labels if lb != "?"]
+        # 라벨을 못 찾은 실행은 일관된 것으로 세지 않아요 (전부 못 찾으면 "라벨 없음")
+        consistency = f"{Counter(found).most_common(1)[0][1]}/{len(rs)}" if found else "라벨 없음"
         retries = sum(1 for r in rs for s in r.get("steps", []) if not s.get("ok", True))
         first_verify = [len(r["verify_rounds"][0]) for r in rs if r.get("verify_rounds")]
         tokens = mean([sum(s.get("input_tokens") or 0 for s in r.get("steps", [])) for r in rs])
@@ -222,7 +224,7 @@ def report() -> Path:
         errors = [r for r in rs if r.get("status") not in {"ok", "quiet"}]
         lines.append(
             f"| {set_name} | {version} | {len(rs)}" + (f" (실패 {len(errors)})" if errors else "")
-            + f" | {', '.join(labels)} | {top}/{len(rs)} | {retries} | {fmt(mean(first_verify))} | {fmt(tokens, 0)}"
+            + f" | {', '.join(labels)} | {consistency} | {retries} | {fmt(mean(first_verify))} | {fmt(tokens, 0)}"
             + f" | {fmt(mean([num(s.get('출처_없는_주장')) for s in sc]))} | {fmt(mean([num(s.get('사실_오류')) for s in sc]))}"
             + f" | {'-' if recall is None else f'{recall:.0%}'} | {fmt(mean([num(s.get('유용성_평균')) for s in sc]))} |")
 
@@ -231,7 +233,7 @@ def report() -> Path:
         links = ", ".join(f"[run{r['_run']}]({r['_path'].with_suffix('.md').relative_to(EXP)})" for r in rs)
         lines.append(f"- {set_name} / {version}: {links}")
     lines += ["", "## 지표 설명", "",
-              "- **일관성**: 같은 입력으로 여러 번 돌렸을 때 가장 많이 나온 분위기 라벨의 비율",
+              "- **일관성**: 같은 입력으로 여러 번 돌렸을 때 가장 많이 나온 분위기 라벨의 비율 (v1은 정해진 라벨 없이 자유롭게 써서 라벨을 못 찾으면 ?로 표시하고 일관성에 넣지 않아요)",
               "- **형식 오류**: JSON 형식이 틀려 다시 시킨 횟수 (단일 프롬프트 버전은 형식을 검사하지 않아요)",
               "- **검증 지적(1차)**: 자체 검증(v5)이 첫 초안에서 찾은 문제 수의 평균",
               "- **입력 토큰**: 실행 한 번에 Claude에 넣은 토큰 수의 평균 (구독 사용량의 기준)",

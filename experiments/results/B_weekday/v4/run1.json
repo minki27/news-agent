@@ -1,0 +1,287 @@
+{
+  "set": "B_weekday",
+  "version": "v4",
+  "desc": "v3 + Few-shot(경계 사례, 중요도 루브릭, 문체 예시) + CoT(분위기 판단) + 용어집",
+  "model": "sonnet",
+  "started_at": "2026-12-07T17:10:41.817416+00:00",
+  "steps": [
+    {
+      "step": "filter",
+      "attempt": 1,
+      "duration_ms": 8174,
+      "input_tokens": 5003,
+      "output_tokens": 881,
+      "ok": true
+    },
+    {
+      "step": "cluster",
+      "attempt": 1,
+      "duration_ms": 13614,
+      "input_tokens": 3911,
+      "output_tokens": 1581,
+      "ok": true
+    },
+    {
+      "step": "mood",
+      "attempt": 1,
+      "duration_ms": 10423,
+      "input_tokens": 3339,
+      "output_tokens": 1017,
+      "ok": true
+    },
+    {
+      "step": "briefing",
+      "attempt": 1,
+      "duration_ms": 20639,
+      "input_tokens": 6361,
+      "output_tokens": 2637,
+      "ok": true
+    }
+  ],
+  "status": "ok",
+  "mood_label": "중립",
+  "kept": [
+    "f503cd643d3e",
+    "d87948e7d706",
+    "66167f33c9f6",
+    "0d817bc2e20e",
+    "f88e00a62806",
+    "4132749ceb5a",
+    "cbcaa1ffd117",
+    "960bb592f6ee",
+    "edce90d64a43",
+    "a58ba0158145",
+    "48d1f073f3c9",
+    "3fa66f0b8c99",
+    "5d05aef05891",
+    "5799050f4a41"
+  ],
+  "issues": [
+    {
+      "issue_id": "i1",
+      "title_ko": "엔비디아 제한 칩 중국 유입 논란",
+      "importance": 4,
+      "direction": "negative",
+      "article_ids": [
+        "f503cd643d3e",
+        "f88e00a62806"
+      ]
+    },
+    {
+      "issue_id": "i2",
+      "title_ko": "10월 구인 건수 2년 만에 최고",
+      "importance": 4,
+      "direction": "positive",
+      "article_ids": [
+        "3fa66f0b8c99"
+      ]
+    },
+    {
+      "issue_id": "i3",
+      "title_ko": "포드, 독일 차량 생산 중단",
+      "importance": 4,
+      "direction": "negative",
+      "article_ids": [
+        "48d1f073f3c9",
+        "5d05aef05891"
+      ]
+    },
+    {
+      "issue_id": "i4",
+      "title_ko": "워런 버핏 별세",
+      "importance": 4,
+      "direction": "neutral",
+      "article_ids": [
+        "66167f33c9f6"
+      ]
+    },
+    {
+      "issue_id": "i5",
+      "title_ko": "국채금리·유가 동반 급등",
+      "importance": 3,
+      "direction": "mixed",
+      "article_ids": [
+        "d87948e7d706"
+      ]
+    },
+    {
+      "issue_id": "i6",
+      "title_ko": "이민 단속으로 GDP 성장률 0.2%p 감소",
+      "importance": 3,
+      "direction": "negative",
+      "article_ids": [
+        "960bb592f6ee"
+      ]
+    },
+    {
+      "issue_id": "i7",
+      "title_ko": "네오클라우드 주식 AI 인프라 훈풍에 급등",
+      "importance": 3,
+      "direction": "positive",
+      "article_ids": [
+        "4132749ceb5a"
+      ]
+    },
+    {
+      "issue_id": "i8",
+      "title_ko": "올스테이트·푸르덴셜 장기 전산 장애",
+      "importance": 3,
+      "direction": "negative",
+      "article_ids": [
+        "0d817bc2e20e"
+      ]
+    },
+    {
+      "issue_id": "i9",
+      "title_ko": "블랙프라이데이·사이버먼데이 소비 견조",
+      "importance": 3,
+      "direction": "positive",
+      "article_ids": [
+        "edce90d64a43"
+      ]
+    },
+    {
+      "issue_id": "i10",
+      "title_ko": "연준, 연방 FedNow 중개기관 이용 규정 확정",
+      "importance": 2,
+      "direction": "positive",
+      "article_ids": [
+        "cbcaa1ffd117"
+      ]
+    },
+    {
+      "issue_id": "i11",
+      "title_ko": "트럼프 계좌 어린이 저축 90억 달러 적립",
+      "importance": 2,
+      "direction": "neutral",
+      "article_ids": [
+        "5799050f4a41"
+      ]
+    },
+    {
+      "issue_id": "i12",
+      "title_ko": "베센트 재무장관 인물 분석",
+      "importance": 1,
+      "direction": "neutral",
+      "article_ids": [
+        "a58ba0158145"
+      ]
+    }
+  ],
+  "mood": {
+    "evidence_for": [
+      {
+        "issue_id": "i2",
+        "point": "10월 구인 건수가 2년 만에 최고치로 올라 노동시장 수요가 견조함을 시사한다 (중요도 4)."
+      },
+      {
+        "issue_id": "i9",
+        "point": "인플레이션 속에서도 블랙프라이데이·사이버먼데이 소비가 견조해 가계 소비가 버티고 있다 (중요도 3)."
+      },
+      {
+        "issue_id": "i7",
+        "point": "AI 인프라 관련 호재로 네오클라우드 주식이 급등해 AI 투자 심리가 살아 있다 (중요도 3)."
+      },
+      {
+        "issue_id": "i10",
+        "point": "연준이 FedNow 중개기관 이용 규정을 확정해 결제 인프라가 개선된다 (중요도 2, 영향은 제한적)."
+      }
+    ],
+    "evidence_against": [
+      {
+        "issue_id": "i3",
+        "point": "포드가 독일 차량 생산을 중단하고 최대 22억 달러 비용을 반영해 제조업 구조조정 부담을 보여준다 (중요도 4)."
+      },
+      {
+        "issue_id": "i1",
+        "point": "제한된 엔비디아 칩이 중국 기업에 유입된 논란으로 규제·정책 리스크가 커졌다 (중요도 4)."
+      },
+      {
+        "issue_id": "i6",
+        "point": "이민 단속이 GDP 성장률을 약 0.2%p 낮추고 인구를 줄여 성장 둔화 요인이 된다 (중요도 3)."
+      },
+      {
+        "issue_id": "i8",
+        "point": "올스테이트·푸르덴셜의 장기 전산 장애로 금융·보험권 운영 리스크가 부각됐다 (중요도 3)."
+      }
+    ],
+    "weighing": "긍정 쪽에는 중요도 4의 고용 지표(i2)와 중요도 3의 소비(i9)·AI 투자 심리(i7)가 있고, 부정 쪽에는 중요도 4의 포드 구조조정(i3)과 엔비디아 규제 논란(i1), 중요도 3의 이민 단속 영향(i6)과 보험사 전산 장애(i8)가 있다. 개수와 중요도 합은 비슷하다. 긍정은 거시 지표(고용·소비)에 해당해 경제 전반에 미치는 영향이 크다. 반면 부정은 개별 기업 또는 정책 이슈 성격이 강하고, 이민 단속의 성장 영향(0.2%p)도 제한적이다. 국채금리·유가 동반 급등(i5)은 방향이 혼재되어 있고, 버핏 별세(i4)는 중요도는 높지만 방향이 중립이라 판단에서 제외했다. 따라서 어느 쪽도 확실히 우세하지 않아 중립으로 판단한다.",
+    "label": "중립",
+    "score": 0,
+    "confidence": "medium",
+    "change_vs_last": "unknown"
+  },
+  "briefing": {
+    "headline": "구인 건수는 2년 만에 최고지만, 포드 구조조정과 엔비디아 칩 논란이 부담이에요",
+    "mood_reasons": [
+      "10월 구인 건수가 7.74 million으로 2024년 5월 이후 가장 많아서 노동시장 수요가 탄탄해 보여요.",
+      "인플레이션 우려에도 블랙프라이데이부터 사이버먼데이까지 소비가 높은 수준을 유지했어요.",
+      "포드(Ford)의 독일 생산 중단, 엔비디아(Nvidia) 칩 논란, 이민 단속의 성장률 영향 같은 부담 요인이 호재와 맞서고 있어요."
+    ],
+    "top_issues": [
+      {
+        "issue_id": "i1",
+        "title": "엔비디아 제한 칩 중국 유입 논란",
+        "status": "new",
+        "what": "뉴욕타임스(The New York Times)는 엔비디아(Nvidia)의 고성능 AI 칩이 들어간 서버 400대 가까이가 앨리스 황(Alice Huang)과 가족 관련 기업에 흘러간 것으로 기업 공시에 나온다고 전했어요. 젠슨 황(Jensen Huang) 엔비디아 CEO는 비공개 하원 면담에서 제한된 칩이 중국으로 갈 것이라고 보지 않았다고 말했어요.",
+        "why_it_matters": "제한된 칩의 중국 유입 논란이 커지면서 엔비디아가 규제와 정책 면에서 받는 압박이 커질 수 있어요.",
+        "sources": [
+          "f503cd643d3e",
+          "f88e00a62806"
+        ]
+      },
+      {
+        "issue_id": "i2",
+        "title": "10월 구인 건수 2년 만에 최고",
+        "status": "new",
+        "what": "10월 구인 건수(기업이 채우려고 내놓은 빈 일자리 수)가 7.74 million으로 9월보다 214,000개 늘었어요. 2024년 5월 이후 가장 높은 수준이에요.",
+        "why_it_matters": "기업의 채용 수요가 살아 있다는 신호라서 노동시장이 견조하다는 근거가 돼요.",
+        "sources": [
+          "3fa66f0b8c99"
+        ]
+      },
+      {
+        "issue_id": "i3",
+        "title": "포드, 독일 차량 생산 중단",
+        "status": "new",
+        "what": "포드(Ford)가 거의 100년 만에 독일 차량 생산을 멈추기로 했어요. 쾰른 니엘(Cologne Niehl) 공장 생산이 끝나면 약 2,300개 일자리가 영향을 받고, 최대 $2.2 billion의 비용을 반영할 예정이에요.",
+        "why_it_matters": "저렴한 전기차와 하이브리드차를 앞세운 중국 브랜드가 유럽에서 커지면서 미국 자동차 업체가 부담을 받고 있다는 사례예요.",
+        "sources": [
+          "48d1f073f3c9",
+          "5d05aef05891"
+        ]
+      },
+      {
+        "issue_id": "i4",
+        "title": "워런 버핏 별세",
+        "status": "new",
+        "what": "워런 버핏(Warren Buffett)이 세상을 떠났다고 NPR이 전했어요. 세계 최고 투자자 중 한 명으로 널리 평가받았지만 소탈한 오마하(Omaha) 사람으로 남았다고 해요.",
+        "why_it_matters": "전 세계 투자자들에게 상징적인 인물이어서 시장 참여자들의 관심이 클 수 있어요.",
+        "sources": [
+          "66167f33c9f6"
+        ]
+      },
+      {
+        "issue_id": "i6",
+        "title": "이민 단속으로 GDP 성장률 0.2%p 감소",
+        "status": "new",
+        "what": "한 보고서에 따르면 이민자 유입이 줄고 떠나는 사람이 늘면서 올해 미국 국내총생산(GDP) 성장률이 약 0.2 percentage points(퍼센트포인트) 낮아질 전망이에요.",
+        "why_it_matters": "이민 단속이 일할 사람과 소비자를 줄여 경제 성장 속도를 늦추는 요인이 될 수 있어요.",
+        "sources": [
+          "960bb592f6ee"
+        ]
+      }
+    ],
+    "changes_since_last": "",
+    "alert": {
+      "level": "watch",
+      "reason": "중요도 4의 부정 이슈인 포드의 독일 생산 중단과 엔비디아 칩 중국 유입 논란이 이어지고 있어요."
+    },
+    "watchlist": [
+      "엔비디아 칩의 중국 유입 논란이 의회와 규제 당국 조사로 이어지는지 지켜봐요.",
+      "포드의 쾰른 니엘 공장 생산 종료와 최대 $2.2 billion 비용 반영이 어떻게 진행되는지 봐요.",
+      "올스테이트(Allstate)와 푸르덴셜(Prudential)의 전산 장애 원인이 공개되는지 확인해요."
+    ]
+  },
+  "verify_rounds": []
+}

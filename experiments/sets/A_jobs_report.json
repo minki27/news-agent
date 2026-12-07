@@ -1,0 +1,392 @@
+{
+  "name": "A_jobs_report",
+  "note": "큰 이슈: 11월 고용보고서 발표 전후 (12월 4일 미 동부 오전 7시~오후 5시)",
+  "frozen_at": "2026-12-07T17:05:41.121451+00:00",
+  "window": {
+    "start": "2026-12-04T12:00:00+00:00",
+    "end": "2026-12-04T22:00:00+00:00",
+    "by": "published_at"
+  },
+  "articles": [
+    {
+      "first_seen_at": "2026-12-04T21:50:23+00:00",
+      "id": "9372ce71c9f1",
+      "lead": "Healthcare and small-cap stocks have been outperforming as the broader market has weakened, and these three stocks that are part of both groups stand out, a fund manager says.",
+      "outlet": "MarketWatch",
+      "published_at": "2026-12-04T21:45:00+00:00",
+      "source_id": "marketwatch_top",
+      "title": "These 3 stocks look like strong bets in the thriving healthcare sector, a fund manager says",
+      "url": "https://www.marketwatch.com/story/3-stocks-of-small-cap-healthcare-innovators-selected-by-a-five-star-money-manager-4e6987d8?mod=mw_rss_topstories"
+    },
+    {
+      "first_seen_at": "2026-12-04T21:50:23+00:00",
+      "id": "5c685d9e5389",
+      "lead": "Federal Reserve Board announces approval of application by First Bancorp",
+      "outlet": "Federal Reserve",
+      "published_at": "2026-12-04T21:30:00+00:00",
+      "source_id": "fed_press",
+      "title": "Federal Reserve Board announces approval of application by First Bancorp",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm"
+    },
+    {
+      "first_seen_at": "2026-12-04T21:50:23+00:00",
+      "id": "7da837f7df9c",
+      "lead": "The Bureau of Labor Statistics’ jobs report released Friday estimates 6,000 job losses",
+      "outlet": "MarketWatch",
+      "published_at": "2026-12-04T21:21:00+00:00",
+      "source_id": "marketwatch_top",
+      "title": "The winners and losers of November’s job market, in 3 charts",
+      "url": "https://www.marketwatch.com/story/the-winners-and-losers-of-novembers-job-market-in-3-charts-e8d929e5?mod=mw_rss_topstories"
+    },
+    {
+      "first_seen_at": "2026-12-04T21:50:23+00:00",
+      "id": "8852637dcd79",
+      "lead": "Maybe artificial intelligence has a human side after all: The new technology appears to creating more jobs for people than it’s destroying.",
+      "outlet": "MarketWatch",
+      "published_at": "2026-12-04T20:22:00+00:00",
+      "source_id": "marketwatch_top",
+      "title": "AI isn’t coming for your job. It’s creating new ones instead.",
+      "url": "https://www.marketwatch.com/story/ai-isnt-coming-for-your-job-its-creating-new-ones-instead-3727a2b3?mod=mw_rss_topstories"
+    },
+    {
+      "first_seen_at": "2026-12-04T21:50:23+00:00",
+      "id": "d11dafdc2cea",
+      "lead": "Fresh questions about OpenAI’s growth trajectory are hanging over Oracle’s stock and credit markets.",
+      "outlet": "MarketWatch",
+      "published_at": "2026-12-04T20:16:00+00:00",
+      "source_id": "marketwatch_top",
+      "title": "Oracle shares sink toward their worst year since 2001 as debt fears mount",
+      "url": "https://www.marketwatch.com/story/oracle-shares-sink-toward-their-worst-year-since-2001-as-debt-fears-mount-caa58e20?mod=mw_rss_topstories"
+    },
+    {
+      "first_seen_at": "2026-12-04T21:50:23+00:00",
+      "id": "fb516aae13ab",
+      "lead": "Unexpected home expenses, and their impact on both homebuyers and their parents, is one area policymakers should look at closer",
+      "outlet": "MarketWatch",
+      "published_at": "2026-12-04T20:15:00+00:00",
+      "source_id": "marketwatch_top",
+      "title": "Housing costs aren’t just a Gen Z problem — their parents also pay a price when young adults buy homes",
+      "url": "https://www.marketwatch.com/story/housing-costs-arent-just-a-gen-z-problem-their-parents-also-pay-a-price-when-young-adults-buy-homes-41dcd092?mod=mw_rss_topstories"
+    },
+    {
+      "first_seen_at": "2026-12-04T18:50:21+00:00",
+      "id": "ef3b48dd9822",
+      "lead": "Over half of Americans with holiday travel plans said they would change or cancel those plans if the government shuts down, per a survey by Morning Consult.",
+      "outlet": "CNBC",
+      "published_at": "2026-12-04T18:37:32+00:00",
+      "source_id": "cnbc_business",
+      "title": "Government shutdown threat could derail holiday travel",
+      "url": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html"
+    },
+    {
+      "first_seen_at": "2026-12-04T18:50:21+00:00",
+      "id": "4a62477be8c0",
+      "lead": "The market might not be as overvalued as we thought, but it’s not all good news",
+      "outlet": "MarketWatch",
+      "published_at": "2026-12-04T18:35:00+00:00",
+      "source_id": "marketwatch_top",
+      "title": "Why has the stock market’s most famous predictor failed?",
+      "url": "https://www.marketwatch.com/story/why-has-the-stock-markets-most-famous-predictor-failed-3c45cd0e?mod=mw_rss_topstories"
+    },
+    {
+      "first_seen_at": "2026-12-04T18:24:30+00:00",
+      "id": "bd8163f8e574",
+      "lead": "Freedom Holding Corp.’s stock was falling by 30% and losing more than $3 billion in market cap as SEC alleges fraud against the company and its CEO.",
+      "outlet": "MarketWatch",
+      "published_at": "2026-12-04T18:19:00+00:00",
+      "source_id": "marketwatch_top",
+      "title": "Kazakh billionaire and chess chief hit with SEC fraud charges. His company’s Nasdaq-listed stock is plunging.",
+      "url": "https://www.marketwatch.com/story/kazakh-billionaire-and-chess-chief-hit-with-sec-fraud-charges-his-companys-nasdaq-listed-stock-is-plunging-2b8c2589?mod=mw_rss_topstories"
+    },
+    {
+      "first_seen_at": "2026-12-04T18:24:30+00:00",
+      "id": "6287d617f390",
+      "lead": "The World Economic Forum said Ms. Lagarde, the soon-to-be-former president of the European Central Bank, has been offered the top job, and will likely begin in March.",
+      "outlet": "The New York Times",
+      "published_at": "2026-12-04T18:17:50+00:00",
+      "source_id": "nyt_business",
+      "title": "Christine Lagarde Lands a New Job Running the Davos Forum",
+      "url": "https://www.nytimes.com/2026/12/04/business/christine-lagarde-world-economic-forum-davos.html"
+    },
+    {
+      "first_seen_at": "2026-12-04T18:24:30+00:00",
+      "id": "2c6e333790d1",
+      "lead": "Knowing what foods are highly processed could help Americans make healthier choices, but the proposed policy falls short",
+      "outlet": "MarketWatch",
+      "published_at": "2026-12-04T18:16:00+00:00",
+      "source_id": "marketwatch_top",
+      "title": "The U.S. proposed the first definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda.",
+      "url": "https://www.marketwatch.com/story/the-u-s-proposed-a-definition-of-ultraprocessed-foods-and-it-puts-most-whole-grain-breads-in-the-same-category-as-soda-473873de?mod=mw_rss_topstories"
+    },
+    {
+      "first_seen_at": "2026-12-04T18:24:30+00:00",
+      "id": "14243eb813b3",
+      "lead": "Employers shed jobs in November while the unemployment rate sank, showing a tight supply of workers even with anemic job creation.",
+      "outlet": "The New York Times",
+      "published_at": "2026-12-04T17:57:28+00:00",
+      "source_id": "nyt_business",
+      "title": "Job Market Treads Water as a Shrinking Work Force Meets Lower Hiring",
+      "url": "https://www.nytimes.com/2026/12/04/business/economy/november-jobs-report-labor-market.html"
+    },
+    {
+      "first_seen_at": "2026-12-04T18:24:30+00:00",
+      "id": "82ffdcde3e79",
+      "lead": "AI will decimate jobs. But these two stocks could capitalize on a field that will grow thanks to the AI trade.",
+      "outlet": "MarketWatch",
+      "published_at": "2026-12-04T17:49:00+00:00",
+      "source_id": "marketwatch_top",
+      "title": "This hedge-fund manager says these two stocks could be the real AI play",
+      "url": "https://www.marketwatch.com/story/this-hedge-fund-manager-says-these-two-stocks-could-be-the-real-ai-play-54a57746?mod=mw_rss_topstories"
+    },
+    {
+      "first_seen_at": "2026-12-04T18:24:30+00:00",
+      "id": "f86731e2cff0",
+      "lead": "",
+      "outlet": "The New York Times",
+      "published_at": "2026-12-04T17:35:15+00:00",
+      "source_id": "nyt_business",
+      "title": "Who is Alice Huang, the woman in the middle of the Nvidia spy scandal?",
+      "url": "https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump/who-is-alice-huang-the-woman-in-the-middle-of-the-nvidia-spy-scandal"
+    },
+    {
+      "first_seen_at": "2026-12-04T18:24:30+00:00",
+      "id": "d606ba462cef",
+      "lead": "The markets were dragged down by Nvidia and other technology companies, with investors also jarred by weaker-than-expected labor market data.",
+      "outlet": "The New York Times",
+      "published_at": "2026-12-04T17:32:15+00:00",
+      "source_id": "nyt_business",
+      "title": "Stock Market Today: Stocks Drop on Tech Sector Worries",
+      "url": "https://www.nytimes.com/2026/12/04/business/economy/stocks-job-market-tech.html"
+    },
+    {
+      "first_seen_at": "2026-12-04T18:24:30+00:00",
+      "id": "5bc8b624e097",
+      "lead": "The actions represent an unusual level of interference in an agency that is supposed to be nonpolitical and driven by science.",
+      "outlet": "The New York Times",
+      "published_at": "2026-12-04T17:26:04+00:00",
+      "source_id": "nyt_business",
+      "title": "How Trump and Kennedy Have Overruled F.D.A. Scientists on Product Safety",
+      "url": "https://www.nytimes.com/2026/12/04/health/fda-trump-kennedy-interference.html"
+    },
+    {
+      "first_seen_at": "2026-12-04T18:24:30+00:00",
+      "id": "0eb2c34a9ff4",
+      "lead": "Cheniere Energy, Astera Labs and Atlassian are among the large eligible contenders.",
+      "outlet": "MarketWatch",
+      "published_at": "2026-12-04T17:01:00+00:00",
+      "source_id": "marketwatch_top",
+      "title": "S&P 500 changes are coming. These companies are top picks to join the index.",
+      "url": "https://www.marketwatch.com/story/s-p-500-changes-are-coming-these-companies-are-top-picks-to-join-the-index-249c9678?mod=mw_rss_topstories"
+    },
+    {
+      "first_seen_at": "2026-12-04T16:17:17+00:00",
+      "id": "1fb1b5d30194",
+      "lead": "The recent selloff in the stock market “does some of the Fed’s tightening for it,” one portfolio manager said. “A soft payroll number does not.”",
+      "outlet": "MarketWatch",
+      "published_at": "2026-12-04T16:16:00+00:00",
+      "source_id": "marketwatch_top",
+      "title": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
+      "url": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories"
+    },
+    {
+      "first_seen_at": "2026-12-04T16:17:17+00:00",
+      "id": "90027cdeb647",
+      "lead": "“We live on a pension and Social Security, which is more than enough.”",
+      "outlet": "MarketWatch",
+      "published_at": "2026-12-04T16:15:00+00:00",
+      "source_id": "marketwatch_top",
+      "title": "‘We have $4,000 a month in interest we don’t even touch’: I’m 66 and financially secure. Why is it so hard to spend money?",
+      "url": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories"
+    },
+    {
+      "first_seen_at": "2026-12-04T15:50:22+00:00",
+      "id": "b1dbc236e7ba",
+      "lead": "The new payroll numbers counter earlier signs of labor market stability, though the unemployment rate edged lower.",
+      "outlet": "CNBC",
+      "published_at": "2026-12-04T15:43:37+00:00",
+      "source_id": "cnbc_economy",
+      "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+    },
+    {
+      "first_seen_at": "2026-12-04T15:50:22+00:00",
+      "id": "e3233facdf78",
+      "lead": "Changes in the trajectory of the U.S. population are affecting the shape of the work force.",
+      "outlet": "The New York Times",
+      "published_at": "2026-12-04T15:13:09+00:00",
+      "source_id": "nyt_business",
+      "title": "Declining Payrolls and Falling Unemployment? Get Used to It.",
+      "url": "https://www.nytimes.com/2026/12/04/business/economy/jobs-economy-labor-market-size.html"
+    },
+    {
+      "first_seen_at": "2026-12-04T15:50:22+00:00",
+      "id": "4ce8038c1022",
+      "lead": "“Between my pension and Social Security, we have an income of about $7,600 a month.”",
+      "outlet": "MarketWatch",
+      "published_at": "2026-12-04T15:00:00+00:00",
+      "source_id": "marketwatch_top",
+      "title": "We have $4 million in a traditional 401(k) after 50 years of marriage. Do we face astronomical taxes?",
+      "url": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories"
+    },
+    {
+      "first_seen_at": "2026-12-04T15:50:22+00:00",
+      "id": "26cf1e2e69e0",
+      "lead": "The company has an opportunity to delay the filing under SEC rules, although doing so could increase scrutiny of its accounting, according to an expert.",
+      "outlet": "MarketWatch",
+      "published_at": "2026-12-04T14:59:00+00:00",
+      "source_id": "marketwatch_top",
+      "title": "Nvidia’s stock slides as report says the company may miss its 10-Q filing deadline",
+      "url": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories"
+    },
+    {
+      "first_seen_at": "2026-12-04T15:50:22+00:00",
+      "id": "ffb02ed94a2f",
+      "lead": "Some recommendations to take advantage of the “buy” signals for the S&P 500 and other stocks using options.",
+      "outlet": "MarketWatch",
+      "published_at": "2026-12-04T14:47:00+00:00",
+      "source_id": "marketwatch_top",
+      "title": "There are now enough ‘buy’ signals to bet on a stock market rally — but there’s one problem",
+      "url": "https://www.marketwatch.com/story/there-are-now-enough-buy-signals-to-bet-on-a-stock-market-rally-but-theres-one-problem-f33f1283?mod=mw_rss_topstories"
+    },
+    {
+      "first_seen_at": "2026-12-04T15:50:22+00:00",
+      "id": "a1ce799f4bbf",
+      "lead": "Japan’s Kioxia is targeting a U.S. listing, following in SK Hynix’s footsteps.",
+      "outlet": "MarketWatch",
+      "published_at": "2026-12-04T14:29:00+00:00",
+      "source_id": "marketwatch_top",
+      "title": "A new memory stock could soon be headed to the U.S. market",
+      "url": "https://www.marketwatch.com/story/a-new-memory-stock-could-soon-be-headed-to-the-u-s-market-4d6e875e?mod=mw_rss_topstories"
+    },
+    {
+      "first_seen_at": "2026-12-04T15:50:22+00:00",
+      "id": "21dc56a2905f",
+      "lead": "You could reward yourself. But then make sure you have enough in cash to cover home repairs. Or consider paying down credit card debt.",
+      "outlet": "The New York Times",
+      "published_at": "2026-12-04T14:00:04+00:00",
+      "source_id": "nyt_business",
+      "title": "You’re About to Make Your Last Mortgage Payment. Now What?",
+      "url": "https://www.nytimes.com/2026/12/04/your-money/paying-off-mortgage.html"
+    },
+    {
+      "first_seen_at": "2026-12-04T15:50:22+00:00",
+      "id": "10196f4d5359",
+      "lead": "The OECD raised its global growth forecast Friday, but warned inflation, high debt and financial market risks could test an increasingly thin economic cushion.",
+      "outlet": "CNBC",
+      "published_at": "2026-12-04T13:57:27+00:00",
+      "source_id": "cnbc_economy",
+      "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
+      "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html"
+    },
+    {
+      "first_seen_at": "2026-12-04T15:50:22+00:00",
+      "id": "a052f13c3f76",
+      "lead": "The Federal Reserve is expected to raise interest rates for the second time this year at its final gathering of 2026, taking place next week.",
+      "outlet": "The New York Times",
+      "published_at": "2026-12-04T13:55:06+00:00",
+      "source_id": "nyt_business",
+      "title": "Despite Lackluster Job Gains, Fed Remains Focused on Inflation",
+      "url": "https://www.nytimes.com/2026/12/04/business/economy/jobs-report-fed-inflation.html"
+    },
+    {
+      "first_seen_at": "2026-12-04T15:50:22+00:00",
+      "id": "4b9c1188e5db",
+      "lead": "Banks are concerned that consumers themselves are willingly handing their passwords over to AI agents.",
+      "outlet": "MarketWatch",
+      "published_at": "2026-12-04T13:09:00+00:00",
+      "source_id": "marketwatch_top",
+      "title": "Read this before giving an AI agent access to your bank account. You’ll be on the hook if it misuses your money.",
+      "url": "https://www.marketwatch.com/story/read-this-before-giving-an-ai-agent-access-to-your-bank-account-youll-be-on-the-hook-if-it-misuses-your-money-6150041c?mod=mw_rss_topstories"
+    },
+    {
+      "first_seen_at": "2026-12-04T15:50:22+00:00",
+      "id": "5707ebe510d6",
+      "lead": "Lawmakers may haul Nvidia’s chief executive back for more questions about what he and the company knew about its chips being smuggled into China.",
+      "outlet": "The New York Times",
+      "published_at": "2026-12-04T12:55:00+00:00",
+      "source_id": "nyt_business",
+      "title": "Congress Isn’t Done With Jensen Huang",
+      "url": "https://www.nytimes.com/2026/12/04/business/dealbook/congress-nvidia-huang-testimony.html"
+    },
+    {
+      "first_seen_at": "2026-12-04T12:50:22+00:00",
+      "id": "0d3069d687a1",
+      "lead": "Michael Hartnett wants to see the Fed’s tightening cycle completed and positioning flushed out completely before pivoting to a bullish, pro-cyclical portfolio toward the end of the first half of the 2027.",
+      "outlet": "MarketWatch",
+      "published_at": "2026-12-04T12:48:00+00:00",
+      "source_id": "marketwatch_top",
+      "title": "What the swarm of interest-rate hikes gathering on the horizon means for the stock market right now",
+      "url": "https://www.marketwatch.com/story/what-the-swarm-of-interest-rate-hikes-gathering-on-the-horizon-means-for-the-stock-market-right-now-27d9ca68?mod=mw_rss_topstories"
+    },
+    {
+      "first_seen_at": "2026-12-04T12:50:22+00:00",
+      "id": "c8b9cf02f28a",
+      "lead": "Get ready for the jobs report as another blow may have landed on the AI trade.",
+      "outlet": "MarketWatch",
+      "published_at": "2026-12-04T12:34:00+00:00",
+      "source_id": "marketwatch_top",
+      "title": "Jensen Huang was in the hot seat. Why a strong jobs report could make Wall Street sweat.",
+      "url": "https://www.marketwatch.com/story/jensen-huang-was-in-the-hot-seat-why-a-strong-jobs-report-could-make-wall-street-sweat-61564c0a?mod=mw_rss_topstories"
+    },
+    {
+      "first_seen_at": "2026-12-04T12:50:22+00:00",
+      "id": "76bfa784820c",
+      "lead": "A simple math exercise shows just how resilient Micron shares would be if the boom in memory-chip prices subsided.",
+      "outlet": "MarketWatch",
+      "published_at": "2026-12-04T12:29:00+00:00",
+      "source_id": "marketwatch_top",
+      "title": "Micron’s stock tends to look cheapest right before a bust. Is this time different?",
+      "url": "https://www.marketwatch.com/story/microns-stock-tends-to-look-cheapest-right-before-a-bust-is-this-time-different-7d1e5b85?mod=mw_rss_topstories"
+    },
+    {
+      "first_seen_at": "2026-12-04T12:50:22+00:00",
+      "id": "259bee557d5b",
+      "lead": "A report from the Wall Street Journal says that the ChatGPT creator has fallen behind internal projections on a closely watched financial metric.",
+      "outlet": "MarketWatch",
+      "published_at": "2026-12-04T12:28:00+00:00",
+      "source_id": "marketwatch_top",
+      "title": "Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI’s finances",
+      "url": "https://www.marketwatch.com/story/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances-b83d696a?mod=mw_rss_topstories"
+    },
+    {
+      "first_seen_at": "2026-12-04T12:50:22+00:00",
+      "id": "4dea2566f770",
+      "lead": "Kang Wei spent two decades operating in the gray zone of Chinese finance. He emerged from failed deals and fraud accusations to build the data centers at the heart of the Nvidia spy saga.",
+      "outlet": "The New York Times",
+      "published_at": "2026-12-04T12:12:41+00:00",
+      "source_id": "nyt_business",
+      "title": "Scams, Lawsuits and Data Centers: The Man Married to Alice Huang",
+      "url": "https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html"
+    },
+    {
+      "first_seen_at": "2026-12-04T12:50:22+00:00",
+      "id": "d61cded2962e",
+      "lead": "Most experts expect housing-market conditions to improve in 2027, but buyers and sellers will continue to face some familiar pressures.",
+      "outlet": "MarketWatch",
+      "published_at": "2026-12-04T12:11:00+00:00",
+      "source_id": "marketwatch_top",
+      "title": "Will home prices and mortgage rates fall next year? This is your 2027 real-estate playbook.",
+      "url": "https://www.marketwatch.com/story/will-home-prices-and-mortgage-rates-fall-in-2027-this-is-your-new-real-estate-playbook-046bb04a?mod=mw_rss_topstories"
+    },
+    {
+      "first_seen_at": "2026-12-04T12:50:22+00:00",
+      "id": "345857a59b0d",
+      "lead": "Doing your homework during open enrollment can help you get some of your paycheck back each month. Plus, savvy ways to use your FSA.",
+      "outlet": "MarketWatch",
+      "published_at": "2026-12-04T12:09:00+00:00",
+      "source_id": "marketwatch_top",
+      "title": "How I’m saving $1,300 on my health insurance next year",
+      "url": "https://www.marketwatch.com/story/how-im-saving-1-300-on-my-health-insurance-next-year-6d8016e8?mod=mw_rss_topstories"
+    },
+    {
+      "first_seen_at": "2026-12-04T12:50:22+00:00",
+      "id": "3d981f9ee046",
+      "lead": "Sports gamblers already think they're making more money on average than they are. But a study shows this type of bet is particularly costly.",
+      "outlet": "NPR",
+      "published_at": "2026-12-04T12:00:00+00:00",
+      "source_id": "npr_economy",
+      "title": "How confidence hurts you (in sports betting)",
+      "url": "https://www.npr.org/sections/planet-money/2026/12/04/nx-s1-6064047/how-confidence-hurts-you-in-sports-betting"
+    }
+  ]
+}

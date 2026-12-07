@@ -1,0 +1,225 @@
+{
+  "set": "C_weekend",
+  "version": "v5",
+  "desc": "v4 + 자체 검증 (최종 버전, 웹사이트와 같음)",
+  "model": "sonnet",
+  "started_at": "2026-12-07T17:19:38.057722+00:00",
+  "steps": [
+    {
+      "step": "filter",
+      "attempt": 1,
+      "duration_ms": 4984,
+      "input_tokens": 3042,
+      "output_tokens": 367,
+      "ok": true
+    },
+    {
+      "step": "cluster",
+      "attempt": 1,
+      "duration_ms": 8347,
+      "input_tokens": 2999,
+      "output_tokens": 881,
+      "ok": true
+    },
+    {
+      "step": "mood",
+      "attempt": 1,
+      "duration_ms": 7854,
+      "input_tokens": 2633,
+      "output_tokens": 678,
+      "ok": true
+    },
+    {
+      "step": "briefing",
+      "attempt": 1,
+      "duration_ms": 17958,
+      "input_tokens": 4718,
+      "output_tokens": 2286,
+      "ok": true
+    },
+    {
+      "step": "verify",
+      "attempt": 1,
+      "duration_ms": 8216,
+      "input_tokens": 4281,
+      "output_tokens": 866,
+      "ok": true
+    }
+  ],
+  "status": "ok",
+  "mood_label": "중립",
+  "kept": [
+    "87a74301b4eb",
+    "7752bb1fdd90",
+    "69ed4b5a8b70",
+    "5ba407c4c138",
+    "f34f73fe00f5",
+    "777b15abd9cd",
+    "89a758bd0c0f"
+  ],
+  "issues": [
+    {
+      "issue_id": "i1",
+      "title_ko": "블랙프라이데이 매출 5.8% 증가",
+      "importance": 4,
+      "direction": "positive",
+      "article_ids": [
+        "777b15abd9cd"
+      ]
+    },
+    {
+      "issue_id": "i2",
+      "title_ko": "최근 증시 등락과 향후 전망",
+      "importance": 3,
+      "direction": "mixed",
+      "article_ids": [
+        "87a74301b4eb"
+      ]
+    },
+    {
+      "issue_id": "i3",
+      "title_ko": "United Fidelity 은행 폐쇄, 올해 7번째",
+      "importance": 3,
+      "direction": "negative",
+      "article_ids": [
+        "f34f73fe00f5"
+      ]
+    },
+    {
+      "issue_id": "i4",
+      "title_ko": "미 정부의 민간기업 지분 인수 확대",
+      "importance": 3,
+      "direction": "neutral",
+      "article_ids": [
+        "7752bb1fdd90"
+      ]
+    },
+    {
+      "issue_id": "i5",
+      "title_ko": "AI 기업 수요로 맨해튼 사무실 호황",
+      "importance": 2,
+      "direction": "positive",
+      "article_ids": [
+        "5ba407c4c138"
+      ]
+    },
+    {
+      "issue_id": "i6",
+      "title_ko": "사우디, 비전 2030 지출 방식 전환",
+      "importance": 2,
+      "direction": "neutral",
+      "article_ids": [
+        "89a758bd0c0f"
+      ]
+    },
+    {
+      "issue_id": "i7",
+      "title_ko": "넷플릭스 게임 전략 4개 분야로 압축",
+      "importance": 2,
+      "direction": "neutral",
+      "article_ids": [
+        "69ed4b5a8b70"
+      ]
+    }
+  ],
+  "mood": {
+    "evidence_for": [
+      {
+        "issue_id": "i1",
+        "point": "블랙프라이데이 매출이 5.8% 증가해 빠듯한 예산 속에서도 소비 여력이 유지되고 있음을 보여줌 (중요도 4)"
+      },
+      {
+        "issue_id": "i5",
+        "point": "AI 기업들의 사무실 수요로 맨해튼 부동산 시장이 호황이며 투자와 고용 확대 신호 (중요도 2)"
+      }
+    ],
+    "evidence_against": [
+      {
+        "issue_id": "i3",
+        "point": "United Fidelity 은행이 폐쇄되어 올해 7번째 은행 폐쇄이자 2024년 이후 최대 규모로, 금융 부문 취약성 우려 (중요도 3)"
+      },
+      {
+        "issue_id": "i2",
+        "point": "최근 증시 등락이 이어지며 불확실성이 있으나 방향은 혼재 (중요도 3)"
+      }
+    ],
+    "weighing": "긍정 쪽에서는 중요도 4의 소비 지표(i1)가 가장 무겁고 AI 사무실 수요(i5)가 보조한다. 부정 쪽에서는 은행 폐쇄(i3)가 중요도 3으로 의미 있지만 개별 사례이고, 증시 등락(i2)은 방향이 혼재되어 있다. 정부의 지분 인수(i4), 사우디 지출(i6), 넷플릭스 전략(i7)은 중립적이거나 중요도가 낮아 판단에 큰 영향이 없다. 긍정이 약간 더 무겁지만 격차가 크지 않고 이슈 수도 적어, 낙관으로 보기엔 근거가 부족하다. 따라서 중립에서 다소 낙관 사이이나, 은행 폐쇄와 증시 변동성을 감안해 중립으로 판단한다.",
+    "label": "중립",
+    "score": 0,
+    "confidence": "low",
+    "change_vs_last": "unknown"
+  },
+  "briefing": {
+    "headline": "블랙프라이데이 매출은 늘었지만, 은행 폐쇄와 증시 등락은 지켜봐야 해요",
+    "mood_reasons": [
+      "블랙프라이데이 매출이 5.8% 늘어, 빠듯한 예산 속에서도 소비 지출이 유지되고 있어요.",
+      "AI 기업의 수요로 맨해튼 사무실 시장이 2000년 이후 가장 강한 해를 향해 가고 있어요.",
+      "올해 7번째 은행 폐쇄와 최근 증시 등락은 불확실성으로 작용해서, 전체 분위기는 중립이에요."
+    ],
+    "top_issues": [
+      {
+        "issue_id": "i1",
+        "title": "블랙프라이데이 매출 5.8% 증가",
+        "status": "new",
+        "what": "올해 블랙프라이데이 매출이 5.8% 늘었고, 온라인과 오프라인 매장 모두 증가했어요. 예산이 빠듯한데도 소비자들이 기술 제품에 많이 썼다고 해요.",
+        "why_it_matters": "소비 지출은 미국 경제의 큰 축이라, 연말 쇼핑 시즌의 매출 증가는 소비 여력이 아직 유지되고 있다는 신호예요.",
+        "sources": [
+          "777b15abd9cd"
+        ]
+      },
+      {
+        "issue_id": "i3",
+        "title": "United Fidelity 은행 폐쇄, 올해 7번째",
+        "status": "new",
+        "what": "연방 규제 당국이 United Fidelity Bank를 폐쇄했어요. 연방예금보험공사(Federal Deposit Insurance Corporation, FDIC)에 따르면 올해 문을 닫은 7번째 미국 은행이고, 2024년 이후 가장 큰 규모의 은행 폐쇄예요.",
+        "why_it_matters": "은행 폐쇄가 이어지면 금융 부문이 취약하다는 우려가 커질 수 있어서 눈여겨볼 필요가 있어요.",
+        "sources": [
+          "f34f73fe00f5"
+        ]
+      },
+      {
+        "issue_id": "i2",
+        "title": "최근 증시 등락과 향후 전망",
+        "status": "new",
+        "what": "NPR이 마켓워치(MarketWatch)의 조지프 아디놀피(Joseph Adinolfi)와 함께 최근 주식시장의 오르내림과 앞으로의 전망을 짚었어요.",
+        "why_it_matters": "증시가 오르내리면 투자자의 심리와 자산 가치에 영향을 주기 때문에, 앞으로의 방향에 관심이 쏠려요.",
+        "sources": [
+          "87a74301b4eb"
+        ]
+      },
+      {
+        "issue_id": "i4",
+        "title": "미 정부의 민간기업 지분 인수 확대",
+        "status": "new",
+        "what": "미국 정부가 민간 기업의 지분을 사들이는 거래가 늘고 있어요. NPR은 케이토 연구소(Cato Institute)의 스콧 린시컴(Scott Lincicome)과 이 흐름을 이야기했어요.",
+        "why_it_matters": "정부가 기업의 주주가 되는 사례가 늘면 정부와 민간 기업의 관계가 달라질 수 있어서 주목할 만해요.",
+        "sources": [
+          "7752bb1fdd90"
+        ]
+      },
+      {
+        "issue_id": "i5",
+        "title": "AI 기업 수요로 맨해튼 사무실 호황",
+        "status": "new",
+        "what": "인공지능(AI) 붐 덕분에 맨해튼 사무실 시장이 2000년 이후 가장 강한 해를 보낼 전망이에요. 공간이 빠듯해지자 AI 기업들이 사무실을 구하는 방식도 창의적으로 바뀌고 있어요.",
+        "why_it_matters": "AI 기업의 사무 공간 수요가 부동산 시장을 끌어올리고 있다는 점에서 AI 투자 열기를 보여주는 사례예요.",
+        "sources": [
+          "5ba407c4c138"
+        ]
+      }
+    ],
+    "changes_since_last": "",
+    "alert": {
+      "level": "watch",
+      "reason": "United Fidelity Bank가 올해 7번째로 폐쇄된 은행이자 2024년 이후 최대 규모라서 금융 부문 흐름을 주의해서 볼 필요가 있어요."
+    },
+    "watchlist": [
+      "올해 은행 폐쇄가 추가로 이어지는지 지켜봐요.",
+      "최근 증시 등락 이후 시장이 어느 방향으로 가는지 살펴봐요.",
+      "블랙프라이데이 이후에도 소비 지출 증가세가 이어지는지 확인해요."
+    ]
+  },
+  "verify_rounds": [
+    []
+  ]
+}

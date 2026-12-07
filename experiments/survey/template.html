@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>경제 브리핑 평가</title>
+<meta name="claude:search" content="미국 경제 뉴스를 한국어로 요약한 브리핑 열 개를 읽고 1~5점으로 평가하는 설문 페이지예요. 브리핑마다 읽기 쉬움, 핵심 파악, 신뢰, 재사용 의향을 고르고 의견을 적어요. 다 마치면 결과 코드를 복사해 보내요. 베이지색 종이 같은 차분한 화면이에요.">
+<style>
+/* VOICE: 조용한 설문, 읽는 데 집중
+   IDEA: 신문 스크랩 묶음 — 기사 오린 종이 위에 채점 칸
+   PICTURE: 브리핑 본문 카드 자체가 그림
+   COLOUR and TYPE: 프로젝트 웹사이트와 같은 베이지·갈색, 시스템 한글 고딕
+   LAYOUT: 한 열, 세트별 묶음, 아래쪽에 진행 막대 */
+:root{color-scheme:light dark;
+--bg:light-dark(#f4ede1,#1f1a15);--paper:light-dark(#fbf7f0,#29231c);--paper2:light-dark(#efe5d4,#332b22);
+--ink:light-dark(#2f2a24,#efe6d8);--muted:light-dark(#7a6d5d,#b3a48f);--line:light-dark(#e2d6c2,#41372b);
+--brand:light-dark(#8a5a2b,#dba66e);--brand2:light-dark(#6b4320,#f0c491);--on:light-dark(#fbf7f0,#1f1a15)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;word-break:keep-all;overflow-wrap:break-word;overflow-x:clip}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+header{padding:40px 0 8px}
+h1{font-size:32px;line-height:1.2;margin:0 0 12px;text-wrap:balance}
+.lead{color:var(--muted);margin:0 0 6px}
+.how{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin:20px 0}
+.how ol{margin:0;padding-left:20px}
+label.name{display:block;margin:16px 0 0;font-weight:600}
+input[type=text],textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:10px 12px;width:100%}
+input[type=text]:focus-visible,textarea:focus-visible,button:focus-visible,.scale input:focus-visible+span{outline:3px solid var(--brand);outline-offset:2px}
+.set-head{margin:48px 0 4px;font-size:22px}
+.set-note{color:var(--muted);margin:0 0 16px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;margin:0 0 28px;overflow:hidden}
+.card>.tag{display:flex;justify-content:space-between;align-items:center;padding:12px 20px;background:var(--paper2);font-weight:700;color:var(--brand2)}
+.card>.tag small{font-weight:400;color:var(--muted)}
+.body{padding:8px 20px 12px;max-height:560px;overflow:auto;border-bottom:1px solid var(--line)}
+.body h2{font-size:20px;line-height:1.45;margin:14px 0 8px}.body h3{font-size:17px;margin:18px 0 6px}.body h4,.body h5{font-size:16px;margin:14px 0 4px}
+.body p{margin:6px 0}.body ul{margin:4px 0;padding-left:20px}.body em{color:var(--muted)}
+.body table{border-collapse:collapse;margin:8px 0;font-size:14px}.body th,.body td{border:1px solid var(--line);padding:4px 8px;text-align:left}
+.scroll{overflow-x:auto}
+.qs{padding:14px 20px 18px}
+.q{margin:0 0 14px;border:0;padding:0}
+.q legend{font-weight:600;padding:0}.q legend small{display:block;font-weight:400;color:var(--muted);font-size:14px}
+.scale{display:flex;gap:6px;margin-top:6px;flex-wrap:wrap;align-items:center}
+.scale label{position:relative}
+.scale input{position:absolute;opacity:0;inset:0}
+.scale label span{display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--line);border-radius:10px;background:var(--bg);cursor:pointer;font-weight:600}
+.scale label input:checked+span{background:var(--brand);border-color:var(--brand);color:var(--on)}
+.ends{font-size:13px;color:var(--muted);margin:0 0 10px}
+textarea{min-height:64px;resize:vertical}
+.bar{position:sticky;bottom:0;background:var(--bg);border-top:1px solid var(--line);padding:10px 0}
+.bar .wrap{display:flex;gap:12px;align-items:center}
+.meter{flex:1;height:8px;border-radius:99px;background:var(--paper2);overflow:hidden}.meter i{display:block;height:100%;background:var(--brand);width:0}
+.count{font-size:14px;color:var(--muted);white-space:nowrap}
+button{font:inherit;font-weight:600;border:0;border-radius:999px;padding:10px 20px;min-height:44px;background:var(--brand);color:var(--on);cursor:pointer}
+button.ghost{background:none;color:var(--brand2);border:1px solid var(--line)}
+#done{display:none;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px;margin:8px 0 40px}
+#done textarea{font-size:13px;min-height:110px;word-break:break-all}
+.warn{color:light-dark(#a8442d,#ee9a82);margin:8px 0 0}
+footer{color:var(--muted);font-size:13px;padding:24px 0 48px}
+@media(max-width:600px){h1{font-size:26px}.body{max-height:none}.scale span{width:40px}}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <h1>미국 경제 브리핑 평가</h1>
+  <p class="lead">미국 경제 기사를 모아 한국어로 요약한 브리핑 10개를 읽고 점수를 매겨 주세요. 15분쯤 걸려요.</p>
+  <div class="how">
+    <ol>
+      <li>같은 시간대 기사로 서로 다른 방식이 만든 브리핑이에요. 어느 방식인지는 가려 두었어요.</li>
+      <li>브리핑마다 네 가지를 1점(전혀 아니다)~5점(매우 그렇다)으로 골라 주세요. 의견은 적고 싶을 때만 적어 주세요.</li>
+      <li>사실 여부를 따로 확인하지 않아도 괜찮아요. 읽는 사람으로서 느낀 대로 골라 주세요.</li>
+      <li>다 고르면 맨 아래 <strong>결과 코드</strong>가 나와요. 복사해서 부탁한 사람에게 보내 주세요.</li>
+    </ol>
+  </div>
+  <label class="name" for="who">이름 또는 별명 (선택)</label>
+  <input type="text" id="who" autocomplete="off" placeholder="비워 두면 익명이에요">
+</header>
+<main class="wrap" id="sets"></main>
+<section class="wrap">
+  <div id="done">
+    <p><strong>감사합니다!</strong> 아래 코드를 모두 복사해서 보내 주세요.</p>
+    <textarea id="code" readonly></textarea>
+    <p><button type="button" id="copy">코드 복사</button> <span id="copied" class="count"></span></p>
+  </div>
+</section>
+<div class="bar"><div class="wrap">
+  <div class="meter" aria-hidden="true"><i id="fill"></i></div>
+  <span class="count" id="count"></span>
+  <button type="button" id="finish">결과 코드 만들기</button>
+</div></div>
+<footer class="wrap"><p>답은 이 브라우저에만 임시로 저장돼요. 프롬프트 엔지니어링 기말 프로젝트의 실험용 설문이에요.</p><p class="warn" id="warn" role="status"></p></footer>
+<script>
+{
+const DATA = /*DATA*/null;
+const KEY = "news-survey-v1";
+const LETTERS = ["가", "나", "다", "라", "마", "바", "사"];
+let state = {};
+try { state = JSON.parse(localStorage.getItem(KEY)) || {}; } catch {}
+state.s = state.s || {}; state.c = state.c || {}; state.order = state.order || {};
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch {} };
+
+// 응답자마다 순서를 섞고, 다시 열어도 같은 순서를 유지해요
+for (const set of Object.keys(DATA.sets)) {
+  const keys = DATA.items.filter(i => i.set === set).map(i => i.key);
+  const saved = state.order[set];
+  if (!saved || saved.length !== keys.length || !saved.every(k => keys.includes(k))) {
+    for (let i = keys.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [keys[i], keys[j]] = [keys[j], keys[i]]; }
+    state.order[set] = keys;
+  }
+}
+save();
+
+const byKey = Object.fromEntries(DATA.items.map(i => [i.key, i]));
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const total = DATA.items.length * DATA.questions.length;
+let n = 0;
+const html = Object.entries(DATA.sets).map(([set, note], si) => {
+  const cards = state.order[set].map((key, ci) => {
+    const id = `i${n++}`;
+    const qs = DATA.questions.map(([qk, title, desc], qi) => `
+      <fieldset class="q"><legend>${esc(title)}<small>${esc(desc)}</small></legend>
+        <div class="scale">${[1,2,3,4,5].map(v => `<label><input type="radio" name="${id}-${qk}" value="${v}" data-key="${esc(key)}" data-q="${qi}"><span>${v}</span></label>`).join("")}</div></fieldset>`).join("");
+    return `<article class="card" aria-label="세트 ${si + 1} 브리핑 ${LETTERS[ci]}">
+      <div class="tag">브리핑 ${LETTERS[ci]}<small>세트 ${si + 1} · ${ci + 1}/${state.order[set].length}</small></div>
+      <div class="body">${byKey[key].html}</div>
+      <div class="qs"><p class="ends">1 전혀 아니다 · 2 아니다 · 3 보통 · 4 그렇다 · 5 매우 그렇다</p>${qs}
+        <label class="name" for="${id}-c">의견 (선택)</label>
+        <textarea id="${id}-c" data-key="${esc(key)}" placeholder="좋았던 점, 아쉬운 점"></textarea></div></article>`;
+  }).join("");
+  return `<h2 class="set-head">세트 ${si + 1}</h2><p class="set-note">${esc(note)}</p>${cards}`;
+}).join("");
+const root = document.getElementById("sets");
+root.innerHTML = html;
+
+// 저장한 답을 되살려요
+for (const input of root.querySelectorAll("input[type=radio]")) {
+  if ((state.s[input.dataset.key] || [])[+input.dataset.q] === +input.value) input.checked = true;
+}
+for (const t of root.querySelectorAll("textarea")) t.value = state.c[t.dataset.key] || "";
+const who = document.getElementById("who");
+who.value = state.n || "";
+
+function answered() {
+  return Object.values(state.s).reduce((a, arr) => a + arr.filter(v => Number.isInteger(v)).length, 0);
+}
+function progress() {
+  const a = answered();
+  document.getElementById("fill").style.width = `${(a / total) * 100}%`;
+  document.getElementById("count").textContent = `${a}/${total}`;
+}
+progress();
+
+root.addEventListener("change", e => {
+  const t = e.target;
+  if (t.type !== "radio") return;
+  const arr = state.s[t.dataset.key] || Array(DATA.questions.length).fill(null);
+  arr[+t.dataset.q] = +t.value;
+  state.s[t.dataset.key] = arr;
+  save(); progress();
+});
+root.addEventListener("input", e => {
+  if (e.target.tagName !== "TEXTAREA") return;
+  const v = e.target.value.trim();
+  if (v) state.c[e.target.dataset.key] = v.slice(0, 300); else delete state.c[e.target.dataset.key];
+  save();
+});
+who.addEventListener("input", () => { state.n = who.value.trim().slice(0, 30); save(); });
+
+function encode(obj) {
+  const bytes = new TextEncoder().encode(JSON.stringify(obj));
+  let bin = ""; for (const b of bytes) bin += String.fromCharCode(b);
+  return "NEWS1-" + btoa(bin).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+}
+document.getElementById("finish").addEventListener("click", () => {
+  const warn = document.getElementById("warn");
+  const missing = total - answered();
+  if (missing > 0) {
+    const first = [...root.querySelectorAll(".q")].find(q => !q.querySelector("input:checked"));
+    warn.textContent = `아직 ${missing}개 문항이 비어 있어요. 비어 있는 첫 문항으로 옮겨 갈게요.`;
+    first?.scrollIntoView({ behavior: "smooth", block: "center" });
+    return;
+  }
+  warn.textContent = "";
+  document.getElementById("code").value = encode({ n: state.n || "", s: state.s, c: state.c });
+  const done = document.getElementById("done");
+  done.style.display = "block";
+  done.scrollIntoView({ behavior: "smooth" });
+});
+document.getElementById("copy").addEventListener("click", async () => {
+  const box = document.getElementById("code"), msg = document.getElementById("copied");
+  try { await navigator.clipboard.writeText(box.value); msg.textContent = "복사했어요"; }
+  catch { box.select(); msg.textContent = "선택해 두었어요. 직접 복사해 주세요."; }
+});
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,215 @@
+{
+  "set": "C_weekend",
+  "version": "v4",
+  "desc": "v3 + Few-shot(경계 사례, 중요도 루브릭, 문체 예시) + CoT(분위기 판단) + 용어집",
+  "model": "sonnet",
+  "started_at": "2026-12-07T17:07:30.784870+00:00",
+  "steps": [
+    {
+      "step": "filter",
+      "attempt": 1,
+      "duration_ms": 4591,
+      "input_tokens": 3041,
+      "output_tokens": 351,
+      "ok": true
+    },
+    {
+      "step": "cluster",
+      "attempt": 1,
+      "duration_ms": 8598,
+      "input_tokens": 3002,
+      "output_tokens": 901,
+      "ok": true
+    },
+    {
+      "step": "mood",
+      "attempt": 1,
+      "duration_ms": 8068,
+      "input_tokens": 2633,
+      "output_tokens": 799,
+      "ok": true
+    },
+    {
+      "step": "briefing",
+      "attempt": 1,
+      "duration_ms": 16157,
+      "input_tokens": 4764,
+      "output_tokens": 1991,
+      "ok": true
+    }
+  ],
+  "status": "ok",
+  "mood_label": "중립",
+  "kept": [
+    "87a74301b4eb",
+    "7752bb1fdd90",
+    "69ed4b5a8b70",
+    "5ba407c4c138",
+    "f34f73fe00f5",
+    "777b15abd9cd",
+    "89a758bd0c0f"
+  ],
+  "issues": [
+    {
+      "issue_id": "i1",
+      "title_ko": "미국 증시 최근 변동성 확대",
+      "importance": 4,
+      "direction": "mixed",
+      "article_ids": [
+        "87a74301b4eb"
+      ]
+    },
+    {
+      "issue_id": "i2",
+      "title_ko": "United Fidelity 은행 폐쇄, 올해 7번째",
+      "importance": 4,
+      "direction": "negative",
+      "article_ids": [
+        "f34f73fe00f5"
+      ]
+    },
+    {
+      "issue_id": "i3",
+      "title_ko": "블랙프라이데이 매출 5.8% 증가",
+      "importance": 3,
+      "direction": "positive",
+      "article_ids": [
+        "777b15abd9cd"
+      ]
+    },
+    {
+      "issue_id": "i4",
+      "title_ko": "정부의 민간기업 지분 인수 확대",
+      "importance": 3,
+      "direction": "neutral",
+      "article_ids": [
+        "7752bb1fdd90"
+      ]
+    },
+    {
+      "issue_id": "i5",
+      "title_ko": "AI 기업 몰리며 맨해튼 사무실 호황",
+      "importance": 3,
+      "direction": "positive",
+      "article_ids": [
+        "5ba407c4c138"
+      ]
+    },
+    {
+      "issue_id": "i6",
+      "title_ko": "사우디, 비전 2030 지출 방식 조정",
+      "importance": 2,
+      "direction": "neutral",
+      "article_ids": [
+        "89a758bd0c0f"
+      ]
+    },
+    {
+      "issue_id": "i7",
+      "title_ko": "넷플릭스 게임 전략 4개 분야로 압축",
+      "importance": 2,
+      "direction": "neutral",
+      "article_ids": [
+        "69ed4b5a8b70"
+      ]
+    }
+  ],
+  "mood": {
+    "evidence_for": [
+      {
+        "issue_id": "i3",
+        "point": "블랙프라이데이 매출이 5.8% 증가해 빠듯한 예산 속에서도 소비자들이 기술 제품을 중심으로 지출을 이어가고 있음 (중요도 3)"
+      },
+      {
+        "issue_id": "i5",
+        "point": "AI 기업들이 몰리며 맨해튼 사무실 수요가 호황을 보여 부동산과 고용에 긍정적 신호 (중요도 3)"
+      }
+    ],
+    "evidence_against": [
+      {
+        "issue_id": "i2",
+        "point": "United Fidelity 은행이 폐쇄되어 올해 7번째 은행 폐쇄가 됐고, 2024년 이후 최대 규모여서 금융 부문 불안을 시사함 (중요도 4)"
+      },
+      {
+        "issue_id": "i1",
+        "point": "미국 증시 변동성이 확대되어 불확실성이 커졌음. 다만 방향이 혼재(mixed)라 순수한 부정 신호로 보기는 어려움 (중요도 4)"
+      }
+    ],
+    "weighing": "중요도 4의 이슈 두 개는 은행 폐쇄(부정)와 증시 변동성(혼재)이다. 은행 폐쇄는 분명한 부정 신호이고 증시 변동성은 불확실성을 키우지만 방향이 정해져 있지 않다. 긍정 쪽에는 소비(블랙프라이데이 매출 +5.8%)와 AI 관련 사무실 수요라는 중요도 3의 이슈 두 개가 있다. 중요도 4~5의 뚜렷한 긍정 이슈나 부정 이슈가 여럿 모여 있지 않고 양쪽이 대체로 비슷한 무게다. 정부의 민간기업 지분 인수(i4), 사우디 지출 조정(i6), 넷플릭스 게임 전략(i7)은 방향이 중립이라 판단에 영향을 주지 않는다. 이슈 수가 적고 방향이 엇갈려 있어 무리하게 한쪽으로 기울이지 않고 중립으로 판단한다. 직전 브리핑이 없어 비교는 불가능하다.",
+    "label": "중립",
+    "score": 0,
+    "confidence": "low",
+    "change_vs_last": "unknown"
+  },
+  "briefing": {
+    "headline": "증시 변동성과 은행 폐쇄 우려 속에도 연말 소비는 견조해요",
+    "mood_reasons": [
+      "블랙프라이데이 매출이 5.8% 늘어 빠듯한 예산 속에서도 소비 지출이 이어지고 있어요.",
+      "인공지능(AI) 기업 수요로 맨해튼(Manhattan) 사무실 시장이 2000년 이후 가장 강한 해를 향하고 있어요.",
+      "올해 7번째 은행 폐쇄가 나왔고 증시 변동성도 커져, 긍정 요인과 부정 요인이 균형을 이루고 있어요."
+    ],
+    "top_issues": [
+      {
+        "issue_id": "i2",
+        "title": "United Fidelity 은행 폐쇄, 올해 7번째",
+        "status": "new",
+        "what": "연방예금보험공사(Federal Deposit Insurance Corporation, FDIC)에 따르면 United Fidelity Bank가 올해 미국에서 파산한 7번째 은행이 됐어요. 2024년 이후 미국 최대 규모의 은행 폐쇄예요.",
+        "why_it_matters": "은행 폐쇄가 이어지면 금융 부문의 불안이 커질 수 있어서 주의 깊게 볼 필요가 있어요.",
+        "sources": [
+          "f34f73fe00f5"
+        ]
+      },
+      {
+        "issue_id": "i1",
+        "title": "미국 증시 최근 변동성 확대",
+        "status": "new",
+        "what": "미국 주식시장이 최근 오르내림을 반복하고 있어요. NPR이 마켓워치(Marketwatch)의 조지프 아디놀피(Joseph Adinolfi)와 함께 그 배경과 앞으로의 전망을 짚었어요.",
+        "why_it_matters": "증시 변동이 커지면 투자자들이 느끼는 불확실성도 커져요.",
+        "sources": [
+          "87a74301b4eb"
+        ]
+      },
+      {
+        "issue_id": "i3",
+        "title": "블랙프라이데이 매출 5.8% 증가",
+        "status": "new",
+        "what": "올해 블랙프라이데이 매출이 5.8% 늘었고, 온라인과 매장 모두 증가했어요. 마스터카드(Mastercard)의 수석 이코노미스트는 \"소비자들이 실제로 쇼핑하고 있다\"고 말했어요.",
+        "why_it_matters": "미국 경제에서 비중이 큰 소비 지출이 예산이 빠듯한 가운데도 이어지고 있다는 신호예요.",
+        "sources": [
+          "777b15abd9cd"
+        ]
+      },
+      {
+        "issue_id": "i5",
+        "title": "AI 기업 몰리며 맨해튼 사무실 호황",
+        "status": "new",
+        "what": "AI 붐 덕분에 맨해튼 사무실 시장이 2000년 이후 가장 강한 해를 보낼 전망이에요. 공간이 부족해지자 AI 기업들이 창의적인 방법으로 사무실을 구하고 있어요.",
+        "why_it_matters": "AI 투자가 상업용 부동산 시장까지 끌어올리고 있다는 점을 보여줘요.",
+        "sources": [
+          "5ba407c4c138"
+        ]
+      },
+      {
+        "issue_id": "i4",
+        "title": "정부의 민간기업 지분 인수 확대",
+        "status": "new",
+        "what": "미국 정부가 민간기업의 지분을 사들이는 거래가 늘고 있어요. NPR이 케이토 연구소(Cato Institute)의 스콧 린시콤(Scott Lincicome)과 이 흐름을 이야기했어요.",
+        "why_it_matters": "정부가 기업의 소유주로 나서는 일이 늘면 민간 시장과 정부의 역할에 대한 논의가 커질 수 있어요.",
+        "sources": [
+          "7752bb1fdd90"
+        ]
+      }
+    ],
+    "changes_since_last": "",
+    "alert": {
+      "level": "watch",
+      "reason": "United Fidelity Bank가 올해 7번째 은행 폐쇄이자 2024년 이후 최대 규모여서 주의해서 볼 필요가 있어요."
+    },
+    "watchlist": [
+      "미국 증시 변동성이 앞으로 어떻게 이어지는지",
+      "은행 폐쇄가 추가로 이어지는지",
+      "빠듯한 예산 속에서도 소비 지출이 계속 늘어나는지"
+    ]
+  },
+  "verify_rounds": []
+}

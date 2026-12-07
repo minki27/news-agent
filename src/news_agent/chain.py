@@ -68,7 +68,10 @@ class Chain:
                 return result
             except StepError as e:
                 last_error = str(e)
-                self.log.append({**entry, "ok": False, "error": last_error})
+                # 어떤 응답이 형식을 어겼는지 나중에 볼 수 있게 앞뒤 일부를 남겨요
+                text = res.get("text") or ""
+                self.log.append({**entry, "ok": False, "error": last_error,
+                                 "raw_head": text[:300], "raw_tail": text[-300:] if len(text) > 300 else ""})
                 user = (f"{base}\n\n[형식 오류] 이전 응답에 문제가 있었어요: {last_error}\n"
                         "지시한 형식에 맞는 JSON 하나만 다시 출력해.")
         raise StepError(f"{step} 단계 실패: {last_error}")
