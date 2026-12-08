@@ -1,5 +1,5 @@
 {
-  "next_id": 83,
+  "next_id": 102,
   "issues": {
     "i1": {
       "first_seen_at": "2026-12-02T09:01:35+00:00",
@@ -8,81 +8,11 @@
       "last_seen_at": "2026-12-07T15:59:18+00:00",
       "last_direction": "neutral"
     },
-    "i34": {
-      "first_seen_at": "2026-12-03T15:56:42+00:00",
-      "max_importance": 5,
-      "title_ko": "국채 금리 하락, 연준 긴축 전망 논평",
-      "last_seen_at": "2026-12-04T18:24:35+00:00",
-      "last_direction": "mixed"
-    },
-    "i50": {
-      "first_seen_at": "2026-12-04T15:50:25+00:00",
-      "max_importance": 5,
-      "title_ko": "11월 고용 6,000명 감소, 성장 정체",
-      "last_seen_at": "2026-12-05T00:59:10+00:00",
-      "last_direction": "negative"
-    },
-    "i55": {
-      "first_seen_at": "2026-12-04T18:24:35+00:00",
-      "max_importance": 4,
-      "title_ko": "기술주 부진·고용 부진에 증시 하락",
-      "last_seen_at": "2026-12-04T18:24:35+00:00",
-      "last_direction": "negative"
-    },
-    "i56": {
-      "first_seen_at": "2026-12-04T18:24:35+00:00",
-      "max_importance": 3,
-      "title_ko": "프리덤홀딩 SEC 사기 혐의로 주가 급락",
-      "last_seen_at": "2026-12-04T18:24:35+00:00",
-      "last_direction": "negative"
-    },
-    "i57": {
-      "first_seen_at": "2026-12-04T18:24:35+00:00",
-      "max_importance": 2,
-      "title_ko": "라가르드, 다보스포럼 수장으로 내정",
-      "last_seen_at": "2026-12-04T18:24:35+00:00",
-      "last_direction": "neutral"
-    },
-    "i58": {
-      "first_seen_at": "2026-12-04T18:24:35+00:00",
-      "max_importance": 2,
-      "title_ko": "S&P500 편입 유력 후보 기업들",
-      "last_seen_at": "2026-12-04T18:24:35+00:00",
-      "last_direction": "neutral"
-    },
-    "i59": {
-      "first_seen_at": "2026-12-04T18:24:35+00:00",
-      "max_importance": 2,
-      "title_ko": "엔비디아 스파이 스캔들 앨리스 황 조명",
-      "last_seen_at": "2026-12-04T18:24:35+00:00",
-      "last_direction": "negative"
-    },
     "i60": {
       "first_seen_at": "2026-12-05T00:59:10+00:00",
       "max_importance": 3,
       "title_ko": "5개 거래소 23시간 거래 전환",
       "last_seen_at": "2026-12-07T14:16:10+00:00",
-      "last_direction": "neutral"
-    },
-    "i61": {
-      "first_seen_at": "2026-12-05T00:59:10+00:00",
-      "max_importance": 3,
-      "title_ko": "체니어·로이반트, S&P500 편입",
-      "last_seen_at": "2026-12-05T00:59:10+00:00",
-      "last_direction": "neutral"
-    },
-    "i62": {
-      "first_seen_at": "2026-12-05T00:59:10+00:00",
-      "max_importance": 2,
-      "title_ko": "파키스탄 대형 광산 무장세력 공격",
-      "last_seen_at": "2026-12-05T00:59:10+00:00",
-      "last_direction": "negative"
-    },
-    "i63": {
-      "first_seen_at": "2026-12-05T00:59:10+00:00",
-      "max_importance": 2,
-      "title_ko": "버핏 사후 버크셔 해서웨이 향방",
-      "last_seen_at": "2026-12-05T00:59:10+00:00",
       "last_direction": "neutral"
     },
     "i64": {
@@ -92,54 +22,12 @@
       "last_seen_at": "2026-12-07T15:59:18+00:00",
       "last_direction": "mixed"
     },
-    "i65": {
-      "first_seen_at": "2026-12-05T12:39:27+00:00",
-      "max_importance": 3,
-      "title_ko": "민간 메디케어 플랜 가입 제한으로 고령층 배제",
-      "last_seen_at": "2026-12-05T12:39:27+00:00",
-      "last_direction": "negative"
-    },
-    "i66": {
-      "first_seen_at": "2026-12-05T12:39:27+00:00",
-      "max_importance": 2,
-      "title_ko": "스머커스 언크러스터블 공급 부족 우려",
-      "last_seen_at": "2026-12-05T12:39:27+00:00",
-      "last_direction": "neutral"
-    },
-    "i67": {
-      "first_seen_at": "2026-12-05T18:56:20+00:00",
-      "max_importance": 3,
-      "title_ko": "AI가 바꾸는 미국 노동시장",
-      "last_seen_at": "2026-12-05T18:56:20+00:00",
-      "last_direction": "mixed"
-    },
-    "i68": {
-      "first_seen_at": "2026-12-05T18:56:20+00:00",
-      "max_importance": 2,
-      "title_ko": "스카이댄스 신임 공동 CEO 선임",
-      "last_seen_at": "2026-12-05T18:56:20+00:00",
-      "last_direction": "neutral"
-    },
-    "i69": {
-      "first_seen_at": "2026-12-05T18:56:20+00:00",
-      "max_importance": 2,
-      "title_ko": "사회보장 정년 67세, 기금 고갈 우려",
-      "last_seen_at": "2026-12-05T18:56:20+00:00",
-      "last_direction": "negative"
-    },
-    "i70": {
-      "first_seen_at": "2026-12-05T18:56:20+00:00",
-      "max_importance": 2,
-      "title_ko": "MLB 직장폐쇄와 월가의 개입",
-      "last_seen_at": "2026-12-05T18:56:20+00:00",
-      "last_direction": "negative"
-    },
     "i71": {
       "first_seen_at": "2026-12-07T14:16:10+00:00",
       "max_importance": 4,
       "title_ko": "테슬라·스페이스X 합병 무산",
-      "last_seen_at": "2026-12-07T15:59:18+00:00",
-      "last_direction": "neutral"
+      "last_seen_at": "2026-12-08T19:07:17+00:00",
+      "last_direction": "negative"
     },
     "i72": {
       "first_seen_at": "2026-12-07T14:16:10+00:00",
@@ -217,6 +105,139 @@
       "title_ko": "A24, 4억 달러 유치로 기업가치 50억 달러",
       "last_seen_at": "2026-12-07T15:59:18+00:00",
       "last_direction": "positive"
+    },
+    "i83": {
+      "first_seen_at": "2026-12-08T19:07:17+00:00",
+      "max_importance": 5,
+      "title_ko": "연준 회의 앞두고 증시 불안과 금리 인상 우려",
+      "last_seen_at": "2026-12-08T19:07:17+00:00",
+      "last_direction": "negative"
+    },
+    "i84": {
+      "first_seen_at": "2026-12-08T19:07:17+00:00",
+      "max_importance": 4,
+      "title_ko": "엔비디아 칩 대중국 밀반출 기소",
+      "last_seen_at": "2026-12-08T19:07:17+00:00",
+      "last_direction": "negative"
+    },
+    "i85": {
+      "first_seen_at": "2026-12-08T19:07:17+00:00",
+      "max_importance": 4,
+      "title_ko": "미국 10월 무역적자 급증",
+      "last_seen_at": "2026-12-08T19:07:17+00:00",
+      "last_direction": "negative"
+    },
+    "i86": {
+      "first_seen_at": "2026-12-08T19:07:17+00:00",
+      "max_importance": 4,
+      "title_ko": "카타르 가스 유조선 공격, 걸프 리스크",
+      "last_seen_at": "2026-12-08T19:07:17+00:00",
+      "last_direction": "negative"
+    },
+    "i87": {
+      "first_seen_at": "2026-12-08T19:07:17+00:00",
+      "max_importance": 4,
+      "title_ko": "정부 셧다운 위험 상승",
+      "last_seen_at": "2026-12-08T19:07:17+00:00",
+      "last_direction": "negative"
+    },
+    "i88": {
+      "first_seen_at": "2026-12-08T19:07:17+00:00",
+      "max_importance": 3,
+      "title_ko": "가치주, 성장주 압도하며 기록적 우위",
+      "last_seen_at": "2026-12-08T19:07:17+00:00",
+      "last_direction": "mixed"
+    },
+    "i89": {
+      "first_seen_at": "2026-12-08T19:07:17+00:00",
+      "max_importance": 3,
+      "title_ko": "JP모건, 급락한 AI 관련 증시 목표 하향",
+      "last_seen_at": "2026-12-08T19:07:17+00:00",
+      "last_direction": "negative"
+    },
+    "i90": {
+      "first_seen_at": "2026-12-08T19:07:17+00:00",
+      "max_importance": 3,
+      "title_ko": "AT&T 전망 후 주가 하락",
+      "last_seen_at": "2026-12-08T19:07:17+00:00",
+      "last_direction": "mixed"
+    },
+    "i91": {
+      "first_seen_at": "2026-12-08T19:07:17+00:00",
+      "max_importance": 3,
+      "title_ko": "스페이스X 보호예수 해제 임박",
+      "last_seen_at": "2026-12-08T19:07:17+00:00",
+      "last_direction": "neutral"
+    },
+    "i92": {
+      "first_seen_at": "2026-12-08T19:07:17+00:00",
+      "max_importance": 3,
+      "title_ko": "미국, 구리 제련소 건설 추진",
+      "last_seen_at": "2026-12-08T19:07:17+00:00",
+      "last_direction": "positive"
+    },
+    "i93": {
+      "first_seen_at": "2026-12-08T19:07:17+00:00",
+      "max_importance": 3,
+      "title_ko": "EEOC, 인종·성별 보고 의무 폐지",
+      "last_seen_at": "2026-12-08T19:07:17+00:00",
+      "last_direction": "neutral"
+    },
+    "i94": {
+      "first_seen_at": "2026-12-08T19:07:17+00:00",
+      "max_importance": 3,
+      "title_ko": "미국 인구 감소와 경제 번영 우려",
+      "last_seen_at": "2026-12-08T19:07:17+00:00",
+      "last_direction": "negative"
+    },
+    "i95": {
+      "first_seen_at": "2026-12-08T19:07:17+00:00",
+      "max_importance": 2,
+      "title_ko": "PIMCO, 인플레이션 정점 통과 전망",
+      "last_seen_at": "2026-12-08T19:07:17+00:00",
+      "last_direction": "positive"
+    },
+    "i96": {
+      "first_seen_at": "2026-12-08T19:07:17+00:00",
+      "max_importance": 2,
+      "title_ko": "MS 사장, AI 규제 강화 촉구",
+      "last_seen_at": "2026-12-08T19:07:17+00:00",
+      "last_direction": "neutral"
+    },
+    "i97": {
+      "first_seen_at": "2026-12-08T19:07:17+00:00",
+      "max_importance": 2,
+      "title_ko": "TD카우언, 아마존 주가 40% 상승 전망",
+      "last_seen_at": "2026-12-08T19:07:17+00:00",
+      "last_direction": "positive"
+    },
+    "i98": {
+      "first_seen_at": "2026-12-08T19:07:17+00:00",
+      "max_importance": 2,
+      "title_ko": "IBM, 美 사이버보안 개편 수혜 기대",
+      "last_seen_at": "2026-12-08T19:07:17+00:00",
+      "last_direction": "positive"
+    },
+    "i99": {
+      "first_seen_at": "2026-12-08T19:07:17+00:00",
+      "max_importance": 2,
+      "title_ko": "중국 전기차, 유럽서 인기 확대",
+      "last_seen_at": "2026-12-08T19:07:17+00:00",
+      "last_direction": "mixed"
+    },
+    "i100": {
+      "first_seen_at": "2026-12-08T19:07:17+00:00",
+      "max_importance": 2,
+      "title_ko": "알로 아토믹스, 원전 대량생산 추진",
+      "last_seen_at": "2026-12-08T19:07:17+00:00",
+      "last_direction": "positive"
+    },
+    "i101": {
+      "first_seen_at": "2026-12-08T19:07:17+00:00",
+      "max_importance": 1,
+      "title_ko": "아마존, 카이 세낫과 다년 계약",
+      "last_seen_at": "2026-12-08T19:07:17+00:00",
+      "last_direction": "neutral"
     }
   }
 }
