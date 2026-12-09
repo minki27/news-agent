@@ -1,5 +1,5 @@
 {
-  "next_id": 102,
+  "next_id": 117,
   "issues": {
     "i1": {
       "first_seen_at": "2026-12-02T09:01:35+00:00",
@@ -53,9 +53,9 @@
     "i75": {
       "first_seen_at": "2026-12-07T14:16:10+00:00",
       "max_importance": 3,
-      "title_ko": "마이크론 실적 앞두고 AI 거래 부담",
-      "last_seen_at": "2026-12-07T14:16:10+00:00",
-      "last_direction": "negative"
+      "title_ko": "마이크론, 급락 후 S&P500 상승 주도",
+      "last_seen_at": "2026-12-09T21:45:38+00:00",
+      "last_direction": "positive"
     },
     "i76": {
       "first_seen_at": "2026-12-07T14:16:10+00:00",
@@ -109,15 +109,15 @@
     "i83": {
       "first_seen_at": "2026-12-08T19:07:17+00:00",
       "max_importance": 5,
-      "title_ko": "연준 회의 앞두고 증시 불안과 금리 인상 우려",
-      "last_seen_at": "2026-12-08T19:07:17+00:00",
+      "title_ko": "증시 하락이 연준 금리 계획에 부담",
+      "last_seen_at": "2026-12-09T21:45:38+00:00",
       "last_direction": "negative"
     },
     "i84": {
       "first_seen_at": "2026-12-08T19:07:17+00:00",
       "max_importance": 4,
-      "title_ko": "엔비디아 칩 대중국 밀반출 기소",
-      "last_seen_at": "2026-12-08T19:07:17+00:00",
+      "title_ko": "엔비디아 스캔들, 네덜란드 ASML에 불똥",
+      "last_seen_at": "2026-12-09T21:45:38+00:00",
       "last_direction": "negative"
     },
     "i85": {
@@ -237,6 +237,111 @@
       "max_importance": 1,
       "title_ko": "아마존, 카이 세낫과 다년 계약",
       "last_seen_at": "2026-12-08T19:07:17+00:00",
+      "last_direction": "neutral"
+    },
+    "i102": {
+      "first_seen_at": "2026-12-09T21:45:38+00:00",
+      "max_importance": 5,
+      "title_ko": "연준 기준금리 0.25%p 인상",
+      "last_seen_at": "2026-12-09T21:45:38+00:00",
+      "last_direction": "negative"
+    },
+    "i103": {
+      "first_seen_at": "2026-12-09T21:45:38+00:00",
+      "max_importance": 4,
+      "title_ko": "트럼프의 연준 금리 인하 압박",
+      "last_seen_at": "2026-12-09T21:45:38+00:00",
+      "last_direction": "mixed"
+    },
+    "i104": {
+      "first_seen_at": "2026-12-09T21:45:38+00:00",
+      "max_importance": 4,
+      "title_ko": "11월 주택 판매 2010년 이후 최저",
+      "last_seen_at": "2026-12-09T21:45:38+00:00",
+      "last_direction": "negative"
+    },
+    "i105": {
+      "first_seen_at": "2026-12-09T21:45:38+00:00",
+      "max_importance": 4,
+      "title_ko": "CPI 발표 앞두고 0.1% 하락 예상",
+      "last_seen_at": "2026-12-09T21:45:38+00:00",
+      "last_direction": "neutral"
+    },
+    "i106": {
+      "first_seen_at": "2026-12-09T21:45:38+00:00",
+      "max_importance": 4,
+      "title_ko": "MS 주가 2월 이후 최악의 하락",
+      "last_seen_at": "2026-12-09T21:45:38+00:00",
+      "last_direction": "negative"
+    },
+    "i107": {
+      "first_seen_at": "2026-12-09T21:45:38+00:00",
+      "max_importance": 3,
+      "title_ko": "은행주 하락이 보내는 경기 경고",
+      "last_seen_at": "2026-12-09T21:45:38+00:00",
+      "last_direction": "negative"
+    },
+    "i108": {
+      "first_seen_at": "2026-12-09T21:45:38+00:00",
+      "max_importance": 3,
+      "title_ko": "하원, 중국산 차량 판매 금지법 통과",
+      "last_seen_at": "2026-12-09T21:45:38+00:00",
+      "last_direction": "mixed"
+    },
+    "i109": {
+      "first_seen_at": "2026-12-09T21:45:38+00:00",
+      "max_importance": 3,
+      "title_ko": "펫코, 인플레로 반려동물 진료 감소",
+      "last_seen_at": "2026-12-09T21:45:38+00:00",
+      "last_direction": "negative"
+    },
+    "i110": {
+      "first_seen_at": "2026-12-09T21:45:38+00:00",
+      "max_importance": 3,
+      "title_ko": "펩시코, 미국 경영진 개편·공급망 통합 중단",
+      "last_seen_at": "2026-12-09T21:45:38+00:00",
+      "last_direction": "mixed"
+    },
+    "i111": {
+      "first_seen_at": "2026-12-09T21:45:38+00:00",
+      "max_importance": 2,
+      "title_ko": "연방 대마 금지로 THC 음료 업계 불안",
+      "last_seen_at": "2026-12-09T21:45:38+00:00",
+      "last_direction": "negative"
+    },
+    "i112": {
+      "first_seen_at": "2026-12-09T21:45:38+00:00",
+      "max_importance": 2,
+      "title_ko": "러시아 정유 거점, 인도발 연료 역수출",
+      "last_seen_at": "2026-12-09T21:45:38+00:00",
+      "last_direction": "neutral"
+    },
+    "i113": {
+      "first_seen_at": "2026-12-09T21:45:38+00:00",
+      "max_importance": 2,
+      "title_ko": "방산 스타트업 암카, 9.6억 달러 유치",
+      "last_seen_at": "2026-12-09T21:45:38+00:00",
+      "last_direction": "positive"
+    },
+    "i114": {
+      "first_seen_at": "2026-12-09T21:45:38+00:00",
+      "max_importance": 2,
+      "title_ko": "리비안, 핸즈프리 주행 시스템 공개",
+      "last_seen_at": "2026-12-09T21:45:38+00:00",
+      "last_direction": "positive"
+    },
+    "i115": {
+      "first_seen_at": "2026-12-09T21:45:38+00:00",
+      "max_importance": 2,
+      "title_ko": "마드리갈, 경쟁사 임상 지연에 주가 상승",
+      "last_seen_at": "2026-12-09T21:45:38+00:00",
+      "last_direction": "positive"
+    },
+    "i116": {
+      "first_seen_at": "2026-12-09T21:45:38+00:00",
+      "max_importance": 1,
+      "title_ko": "사우스웨스트, 덴버에 미국 최대 라운지",
+      "last_seen_at": "2026-12-09T21:45:38+00:00",
       "last_direction": "neutral"
     }
   }
