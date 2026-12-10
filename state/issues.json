@@ -1,5 +1,5 @@
 {
-  "next_id": 128,
+  "next_id": 131,
   "issues": {
     "i1": {
       "first_seen_at": "2026-12-02T09:01:35+00:00",
@@ -29,20 +29,6 @@
       "last_seen_at": "2026-12-08T19:07:17+00:00",
       "last_direction": "negative"
     },
-    "i72": {
-      "first_seen_at": "2026-12-07T14:16:10+00:00",
-      "max_importance": 4,
-      "title_ko": "일라이릴리 레타트루타이드 임상 성공",
-      "last_seen_at": "2026-12-07T14:16:10+00:00",
-      "last_direction": "positive"
-    },
-    "i73": {
-      "first_seen_at": "2026-12-07T14:16:10+00:00",
-      "max_importance": 3,
-      "title_ko": "달러 2025년 3월 이후 최고치 돌파",
-      "last_seen_at": "2026-12-07T14:16:10+00:00",
-      "last_direction": "mixed"
-    },
     "i74": {
       "first_seen_at": "2026-12-07T14:16:10+00:00",
       "max_importance": 3,
@@ -55,27 +41,6 @@
       "max_importance": 3,
       "title_ko": "마이크론, 급락 후 S&P500 상승 주도",
       "last_seen_at": "2026-12-09T21:45:38+00:00",
-      "last_direction": "positive"
-    },
-    "i76": {
-      "first_seen_at": "2026-12-07T14:16:10+00:00",
-      "max_importance": 2,
-      "title_ko": "골드만, 자사주 매입 늘 업종 주목",
-      "last_seen_at": "2026-12-07T14:16:10+00:00",
-      "last_direction": "positive"
-    },
-    "i77": {
-      "first_seen_at": "2026-12-07T14:16:10+00:00",
-      "max_importance": 2,
-      "title_ko": "GLP-1 확산에 플러스사이즈 의류 매출 감소",
-      "last_seen_at": "2026-12-07T14:16:10+00:00",
-      "last_direction": "mixed"
-    },
-    "i78": {
-      "first_seen_at": "2026-12-07T14:16:10+00:00",
-      "max_importance": 2,
-      "title_ko": "AI로 주택 건설 인허가 속도 높이기",
-      "last_seen_at": "2026-12-07T14:16:10+00:00",
       "last_direction": "positive"
     },
     "i79": {
@@ -116,9 +81,9 @@
     "i84": {
       "first_seen_at": "2026-12-08T19:07:17+00:00",
       "max_importance": 4,
-      "title_ko": "엔비디아 사태, 미국·중국과 유럽 관계 변수",
-      "last_seen_at": "2026-12-10T12:50:35+00:00",
-      "last_direction": "negative"
+      "title_ko": "의회, 엔비디아 CEO 청문하며 의원 지분 주목",
+      "last_seen_at": "2026-12-10T15:50:39+00:00",
+      "last_direction": "neutral"
     },
     "i85": {
       "first_seen_at": "2026-12-08T19:07:17+00:00",
@@ -242,8 +207,8 @@
     "i102": {
       "first_seen_at": "2026-12-09T21:45:38+00:00",
       "max_importance": 5,
-      "title_ko": "워시 연준 금리 인상, 추가 인상 전망 엇갈려",
-      "last_seen_at": "2026-12-10T12:50:35+00:00",
+      "title_ko": "연준, 인플레 잡기 위해 금리 인상 지속",
+      "last_seen_at": "2026-12-10T15:50:39+00:00",
       "last_direction": "negative"
     },
     "i103": {
@@ -262,10 +227,10 @@
     },
     "i105": {
       "first_seen_at": "2026-12-09T21:45:38+00:00",
-      "max_importance": 4,
-      "title_ko": "CPI 발표, 연준 인상 경로 첫 시험대",
-      "last_seen_at": "2026-12-10T12:50:35+00:00",
-      "last_direction": "neutral"
+      "max_importance": 5,
+      "title_ko": "11월 CPI 연 3.7%, 물가 여전히 높아",
+      "last_seen_at": "2026-12-10T15:50:39+00:00",
+      "last_direction": "negative"
     },
     "i106": {
       "first_seen_at": "2026-12-09T21:45:38+00:00",
@@ -420,6 +385,27 @@
       "title_ko": "경제 통계 측정 도구 개선 추진",
       "last_seen_at": "2026-12-10T12:50:35+00:00",
       "last_direction": "positive"
+    },
+    "i128": {
+      "first_seen_at": "2026-12-10T15:50:39+00:00",
+      "max_importance": 4,
+      "title_ko": "워시 연준 의장, 시장·트럼프 사이 딜레마",
+      "last_seen_at": "2026-12-10T15:50:39+00:00",
+      "last_direction": "mixed"
+    },
+    "i129": {
+      "first_seen_at": "2026-12-10T15:50:39+00:00",
+      "max_importance": 2,
+      "title_ko": "마세라티 회생안, 중국 제휴·신차 포함",
+      "last_seen_at": "2026-12-10T15:50:39+00:00",
+      "last_direction": "neutral"
+    },
+    "i130": {
+      "first_seen_at": "2026-12-10T15:50:39+00:00",
+      "max_importance": 2,
+      "title_ko": "세계 억만장자 3천 명 돌파, 재산 19.7조 달러",
+      "last_seen_at": "2026-12-10T15:50:39+00:00",
+      "last_direction": "neutral"
     }
   }
 }
