@@ -1,0 +1,120 @@
+{
+  "id": "2026-12-10T1250Z",
+  "generated_at": "2026-12-10T12:50:35+00:00",
+  "window": {
+    "start": "2026-12-10T09:58:45+00:00",
+    "end": "2026-12-10T12:50:35+00:00",
+    "article_count": 20
+  },
+  "quiet": false,
+  "headline": "연준이 금리를 올리고 내년 두 차례 추가 인상을 시사한 가운데, 월가 전망이 엇갈리고 CPI 발표를 앞두고 있어요",
+  "mood": {
+    "label": "다소 비관",
+    "score": -1,
+    "confidence": "medium",
+    "change_vs_last": "same",
+    "reasons": [
+      "연방준비제도(Federal Reserve, 연준)가 금리 인상을 단행했고 추가 인상 횟수를 두고 월가 경제학자들의 전망이 갈려 긴축 부담이 이어지고 있어요.",
+      "소비자물가지수(CPI) 발표가 연준 인상 경로의 첫 시험대로 꼽혀 물가와 금리 불확실성이 커요.",
+      "11월 민간 고용은 7만6천 명 늘어 기대치에 근접했고, 소매판매도 증가율은 낮지만 연말 소비는 이어지고 있어요."
+    ]
+  },
+  "top_issues": [
+    {
+      "issue_id": "i102",
+      "title": "워시 연준 금리 인상, 추가 인상 전망 엇갈려",
+      "status": "ongoing",
+      "what": "연준이 금리를 인상하고 내년에 두 차례 더 올릴 수 있다고 시사했어요. 케빈 워시(Kevin Warsh) 의장의 기자회견 뒤 월가 경제학자들은 추가 인상이 한 번일지 두세 번일지를 두고 의견이 갈렸어요.",
+      "why_it_matters": "금리 인상 경로에 따라 대출 비용과 기업·가계의 부담이 달라질 수 있어서 시장이 민감하게 반응해요.",
+      "sources": [
+        {
+          "id": "3338a66be748",
+          "outlet": "MarketWatch",
+          "title": "One more rate hike, two or three? Wall Street economists split after Kevin Warsh’s Fed press conference.",
+          "url": "https://www.marketwatch.com/story/one-more-rate-hike-two-or-three-wall-street-economists-split-after-kevin-warshs-fed-press-conference-516939e6?mod=mw_rss_topstories"
+        },
+        {
+          "id": "6ccac7899306",
+          "outlet": "The New York Times",
+          "title": "Do High Interest Rates Actually Bring Down Prices?",
+          "url": "https://www.nytimes.com/2026/12/10/business/economy/high-interest-rates-lower-prices.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i105",
+      "title": "CPI 발표, 연준 인상 경로 첫 시험대",
+      "status": "ongoing",
+      "what": "소비자물가지수(CPI) 보고서가 나오는 날이에요. MarketWatch는 이번 발표가 연준의 추가 금리 인상 경로를 가늠할 첫 시험대가 될 수 있다고 전했어요.",
+      "why_it_matters": "물가 상승률(인플레이션) 수치에 따라 연준이 추가 인상을 몇 번 할지에 대한 기대가 달라질 수 있어요.",
+      "sources": [
+        {
+          "id": "7e31f57e9487",
+          "outlet": "MarketWatch",
+          "title": "One more Fed rate hike or three? Today’s inflation report could be the first test.",
+          "url": "https://www.marketwatch.com/story/one-more-fed-rate-hike-or-three-todays-inflation-report-could-be-the-first-test-2977eb75?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i119",
+      "title": "11월 민간 고용 7만6천 명 증가",
+      "status": "new",
+      "what": "ADP 보고서에 따르면 11월 민간 기업의 고용이 7만6천 명 늘어 예상에 가까웠어요. 이 보고서는 노동통계국(Bureau of Labor Statistics)이 금요일 발표할 비농업 신규 고용의 사전 지표로 쓰여요.",
+      "why_it_matters": "고용이 크게 꺾이지 않았다는 점은 소비와 연준의 금리 판단을 가늠하는 데 참고가 돼요.",
+      "sources": [
+        {
+          "id": "12fad4706542",
+          "outlet": "CNBC",
+          "title": "Private companies added 76,000 jobs in November, close to expectations",
+          "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i120",
+      "title_ko": "11월 소매판매 18개월 최저 증가율",
+      "title": "11월 소매판매 증가율 18개월 만에 최저",
+      "status": "new",
+      "what": "CNBC/NRF 리테일 모니터에 따르면 11월 미국 소매판매는 전월 대비 0.2%, 1년 전보다 3.4% 늘었어요. 증가율은 18개월 만에 가장 낮았지만 연말 쇼핑은 시작됐어요.",
+      "why_it_matters": "소비 지출(consumer spending)은 미국 경제의 큰 축이라, 증가세 둔화 속에서도 연말 소비가 이어지는지가 중요해요.",
+      "sources": [
+        {
+          "id": "7fdb3f979201",
+          "outlet": "CNBC",
+          "title": "Retail sales growth hits 18-month low, but shoppers are spending for the holidays, CNBC/NRF Retail Monitor shows",
+          "url": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i122",
+      "title": "엔비디아 지원 Nscale, 데이터센터 공사 중단",
+      "status": "new",
+      "what": "엔비디아(Nvidia)가 지원하는 Nscale이 웨스트버지니아의 대형 데이터센터 공사를 미루겠다고 발표했어요. 이 때문에 앤트로픽(Anthropic)과 맺은 446억 달러 규모의 AI 계약이 불투명해졌어요.",
+      "why_it_matters": "AI 인프라 투자가 속도를 늦출 수 있다는 신호로 읽힐 수 있어서 관련 기업과 시장이 주목해요.",
+      "sources": [
+        {
+          "id": "0ffb00a4584e",
+          "outlet": "MarketWatch",
+          "title": "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction",
+          "url": "https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1?mod=mw_rss_topstories"
+        }
+      ]
+    }
+  ],
+  "changes_since_last": "직전 브리핑에 이어 연준의 금리 인상과 추가 인상 전망이 중심이며, 이번에는 월가 전망이 엇갈린 점과 CPI 발표가 새로 부각됐어요.",
+  "alert": {
+    "level": "alert",
+    "reason": "중요도 5의 부정 이슈인 연준 금리 인상과 추가 인상 전망 논란이 이어지고 있어요."
+  },
+  "watchlist": [
+    "CPI 발표 결과가 연준의 추가 금리 인상 경로 전망에 어떤 영향을 주는지 지켜봐야 해요.",
+    "노동통계국이 금요일 발표할 11월 비농업 신규 고용이 ADP 수치와 비슷한지 봐야 해요."
+  ],
+  "stats": {
+    "picked": 20,
+    "kept": 13,
+    "issues": 12
+  }
+}

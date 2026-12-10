@@ -1,5 +1,5 @@
 {
-  "next_id": 119,
+  "next_id": 128,
   "issues": {
     "i1": {
       "first_seen_at": "2026-12-02T09:01:35+00:00",
@@ -116,8 +116,8 @@
     "i84": {
       "first_seen_at": "2026-12-08T19:07:17+00:00",
       "max_importance": 4,
-      "title_ko": "엔비디아 스캔들, 네덜란드 ASML에 불똥",
-      "last_seen_at": "2026-12-09T21:45:38+00:00",
+      "title_ko": "엔비디아 사태, 미국·중국과 유럽 관계 변수",
+      "last_seen_at": "2026-12-10T12:50:35+00:00",
       "last_direction": "negative"
     },
     "i85": {
@@ -242,8 +242,8 @@
     "i102": {
       "first_seen_at": "2026-12-09T21:45:38+00:00",
       "max_importance": 5,
-      "title_ko": "연준 금리 인상, 추가 인상 시사",
-      "last_seen_at": "2026-12-10T01:01:02+00:00",
+      "title_ko": "워시 연준 금리 인상, 추가 인상 전망 엇갈려",
+      "last_seen_at": "2026-12-10T12:50:35+00:00",
       "last_direction": "negative"
     },
     "i103": {
@@ -263,8 +263,8 @@
     "i105": {
       "first_seen_at": "2026-12-09T21:45:38+00:00",
       "max_importance": 4,
-      "title_ko": "CPI 발표 앞두고 0.1% 하락 예상",
-      "last_seen_at": "2026-12-09T21:45:38+00:00",
+      "title_ko": "CPI 발표, 연준 인상 경로 첫 시험대",
+      "last_seen_at": "2026-12-10T12:50:35+00:00",
       "last_direction": "neutral"
     },
     "i106": {
@@ -357,6 +357,69 @@
       "title_ko": "젠슨 황 보수 1달러로 삭감",
       "last_seen_at": "2026-12-10T01:01:02+00:00",
       "last_direction": "neutral"
+    },
+    "i119": {
+      "first_seen_at": "2026-12-10T12:50:35+00:00",
+      "max_importance": 4,
+      "title_ko": "11월 민간 고용 7만6천 명 증가",
+      "last_seen_at": "2026-12-10T12:50:35+00:00",
+      "last_direction": "neutral"
+    },
+    "i120": {
+      "first_seen_at": "2026-12-10T12:50:35+00:00",
+      "max_importance": 3,
+      "title_ko": "11월 소매판매 18개월 최저 증가율",
+      "last_seen_at": "2026-12-10T12:50:35+00:00",
+      "last_direction": "mixed"
+    },
+    "i121": {
+      "first_seen_at": "2026-12-10T12:50:35+00:00",
+      "max_importance": 3,
+      "title_ko": "메이시스 주가 15% 급락",
+      "last_seen_at": "2026-12-10T12:50:35+00:00",
+      "last_direction": "mixed"
+    },
+    "i122": {
+      "first_seen_at": "2026-12-10T12:50:35+00:00",
+      "max_importance": 3,
+      "title_ko": "엔비디아 지원 Nscale, 데이터센터 공사 중단",
+      "last_seen_at": "2026-12-10T12:50:35+00:00",
+      "last_direction": "negative"
+    },
+    "i123": {
+      "first_seen_at": "2026-12-10T12:50:35+00:00",
+      "max_importance": 3,
+      "title_ko": "금, 최고가서 3분의 1 급락 후 반등 전망",
+      "last_seen_at": "2026-12-10T12:50:35+00:00",
+      "last_direction": "mixed"
+    },
+    "i124": {
+      "first_seen_at": "2026-12-10T12:50:35+00:00",
+      "max_importance": 2,
+      "title_ko": "AI로 신입 일자리 감소, GDP 110억 달러 타격",
+      "last_seen_at": "2026-12-10T12:50:35+00:00",
+      "last_direction": "negative"
+    },
+    "i125": {
+      "first_seen_at": "2026-12-10T12:50:35+00:00",
+      "max_importance": 2,
+      "title_ko": "2032년까지 전 세계 일자리 8900만 개 순증",
+      "last_seen_at": "2026-12-10T12:50:35+00:00",
+      "last_direction": "mixed"
+    },
+    "i126": {
+      "first_seen_at": "2026-12-10T12:50:35+00:00",
+      "max_importance": 2,
+      "title_ko": "도어대시·인스타카트 합병에 엇갈린 반응",
+      "last_seen_at": "2026-12-10T12:50:35+00:00",
+      "last_direction": "mixed"
+    },
+    "i127": {
+      "first_seen_at": "2026-12-10T12:50:35+00:00",
+      "max_importance": 1,
+      "title_ko": "경제 통계 측정 도구 개선 추진",
+      "last_seen_at": "2026-12-10T12:50:35+00:00",
+      "last_direction": "positive"
     }
   }
 }
