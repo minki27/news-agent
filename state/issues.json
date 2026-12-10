@@ -1,26 +1,12 @@
 {
-  "next_id": 131,
+  "next_id": 141,
   "issues": {
-    "i1": {
-      "first_seen_at": "2026-12-02T09:01:35+00:00",
-      "max_importance": 4,
-      "title_ko": "젠슨 황, 엔비디아 지분 상속세 회피",
-      "last_seen_at": "2026-12-07T15:59:18+00:00",
-      "last_direction": "neutral"
-    },
     "i60": {
       "first_seen_at": "2026-12-05T00:59:10+00:00",
       "max_importance": 3,
       "title_ko": "23/5 거래가 야간 수익 전략 못 없앤다",
       "last_seen_at": "2026-12-10T01:01:02+00:00",
       "last_direction": "neutral"
-    },
-    "i64": {
-      "first_seen_at": "2026-12-05T12:39:27+00:00",
-      "max_importance": 5,
-      "title_ko": "연준 회의 앞두고 금융여건 긴축",
-      "last_seen_at": "2026-12-07T15:59:18+00:00",
-      "last_direction": "mixed"
     },
     "i71": {
       "first_seen_at": "2026-12-07T14:16:10+00:00",
@@ -43,33 +29,12 @@
       "last_seen_at": "2026-12-09T21:45:38+00:00",
       "last_direction": "positive"
     },
-    "i79": {
-      "first_seen_at": "2026-12-07T14:16:10+00:00",
-      "max_importance": 2,
-      "title_ko": "뉴욕타임스, 레터박스드 3억3천만 달러 인수",
-      "last_seen_at": "2026-12-07T15:59:18+00:00",
-      "last_direction": "neutral"
-    },
     "i80": {
       "first_seen_at": "2026-12-07T15:59:18+00:00",
       "max_importance": 4,
-      "title_ko": "엔비디아 10-Q 제출, 소송 위험 경고",
-      "last_seen_at": "2026-12-10T01:01:02+00:00",
-      "last_direction": "negative"
-    },
-    "i81": {
-      "first_seen_at": "2026-12-07T15:59:18+00:00",
-      "max_importance": 3,
-      "title_ko": "블루오리진, 엔비디아·오픈AI서 100억 달러 유치",
-      "last_seen_at": "2026-12-07T15:59:18+00:00",
-      "last_direction": "positive"
-    },
-    "i82": {
-      "first_seen_at": "2026-12-07T15:59:18+00:00",
-      "max_importance": 2,
-      "title_ko": "A24, 4억 달러 유치로 기업가치 50억 달러",
-      "last_seen_at": "2026-12-07T15:59:18+00:00",
-      "last_direction": "positive"
+      "title_ko": "엔비디아 10-Q 위험 공시에 분석가 엇갈려",
+      "last_seen_at": "2026-12-10T21:54:06+00:00",
+      "last_direction": "mixed"
     },
     "i83": {
       "first_seen_at": "2026-12-08T19:07:17+00:00",
@@ -81,8 +46,8 @@
     "i84": {
       "first_seen_at": "2026-12-08T19:07:17+00:00",
       "max_importance": 4,
-      "title_ko": "의회, 엔비디아 CEO 청문하며 의원 지분 주목",
-      "last_seen_at": "2026-12-10T15:50:39+00:00",
+      "title_ko": "젠슨 황, 의회서 칩 밀반출 방지안 제시",
+      "last_seen_at": "2026-12-10T21:54:06+00:00",
       "last_direction": "neutral"
     },
     "i85": {
@@ -207,8 +172,8 @@
     "i102": {
       "first_seen_at": "2026-12-09T21:45:38+00:00",
       "max_importance": 5,
-      "title_ko": "연준, 인플레 잡기 위해 금리 인상 지속",
-      "last_seen_at": "2026-12-10T15:50:39+00:00",
+      "title_ko": "연준 금리 인상에 S&P500 3% 급락",
+      "last_seen_at": "2026-12-10T21:54:06+00:00",
       "last_direction": "negative"
     },
     "i103": {
@@ -228,9 +193,9 @@
     "i105": {
       "first_seen_at": "2026-12-09T21:45:38+00:00",
       "max_importance": 5,
-      "title_ko": "11월 CPI 연 3.7%, 물가 여전히 높아",
-      "last_seen_at": "2026-12-10T15:50:39+00:00",
-      "last_direction": "negative"
+      "title_ko": "11월 물가 둔화, 상승 압력은 여전",
+      "last_seen_at": "2026-12-10T21:54:06+00:00",
+      "last_direction": "mixed"
     },
     "i106": {
       "first_seen_at": "2026-12-09T21:45:38+00:00",
@@ -405,6 +370,76 @@
       "max_importance": 2,
       "title_ko": "세계 억만장자 3천 명 돌파, 재산 19.7조 달러",
       "last_seen_at": "2026-12-10T15:50:39+00:00",
+      "last_direction": "neutral"
+    },
+    "i131": {
+      "first_seen_at": "2026-12-10T21:54:06+00:00",
+      "max_importance": 4,
+      "title_ko": "연준, 은행 자본 규제 완화 확정",
+      "last_seen_at": "2026-12-10T21:54:06+00:00",
+      "last_direction": "mixed"
+    },
+    "i132": {
+      "first_seen_at": "2026-12-10T21:54:06+00:00",
+      "max_importance": 4,
+      "title_ko": "11월 재정적자 전년 대비 28% 증가",
+      "last_seen_at": "2026-12-10T21:54:06+00:00",
+      "last_direction": "negative"
+    },
+    "i133": {
+      "first_seen_at": "2026-12-10T21:54:06+00:00",
+      "max_importance": 3,
+      "title_ko": "캐터필러 주가 6월 고점 대비 반토막",
+      "last_seen_at": "2026-12-10T21:54:06+00:00",
+      "last_direction": "negative"
+    },
+    "i134": {
+      "first_seen_at": "2026-12-10T21:54:06+00:00",
+      "max_importance": 3,
+      "title_ko": "주 정부 실업수당 시스템 사이버 공격",
+      "last_seen_at": "2026-12-10T21:54:06+00:00",
+      "last_direction": "negative"
+    },
+    "i135": {
+      "first_seen_at": "2026-12-10T21:54:06+00:00",
+      "max_importance": 2,
+      "title_ko": "트럼프미디어 핵융합 합병 표결 앞두고",
+      "last_seen_at": "2026-12-10T21:54:06+00:00",
+      "last_direction": "neutral"
+    },
+    "i136": {
+      "first_seen_at": "2026-12-10T21:54:06+00:00",
+      "max_importance": 2,
+      "title_ko": "에디슨 인터내셔널 CEO 퇴임",
+      "last_seen_at": "2026-12-10T21:54:06+00:00",
+      "last_direction": "neutral"
+    },
+    "i137": {
+      "first_seen_at": "2026-12-10T21:54:06+00:00",
+      "max_importance": 2,
+      "title_ko": "미시간 자동차 산업, 중국·남부에 압박",
+      "last_seen_at": "2026-12-10T21:54:06+00:00",
+      "last_direction": "negative"
+    },
+    "i138": {
+      "first_seen_at": "2026-12-10T21:54:06+00:00",
+      "max_importance": 2,
+      "title_ko": "도요타, 2027년 RAV4 미국 판매 신기록 전망",
+      "last_seen_at": "2026-12-10T21:54:06+00:00",
+      "last_direction": "positive"
+    },
+    "i139": {
+      "first_seen_at": "2026-12-10T21:54:06+00:00",
+      "max_importance": 2,
+      "title_ko": "빅토리아 시크릿, 아도어미 브랜드 정리",
+      "last_seen_at": "2026-12-10T21:54:06+00:00",
+      "last_direction": "neutral"
+    },
+    "i140": {
+      "first_seen_at": "2026-12-10T21:54:06+00:00",
+      "max_importance": 1,
+      "title_ko": "호건러벨스·카힐 로펌 합병",
+      "last_seen_at": "2026-12-10T21:54:06+00:00",
       "last_direction": "neutral"
     }
   }
