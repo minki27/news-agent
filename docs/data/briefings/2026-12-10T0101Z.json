@@ -1,0 +1,105 @@
+{
+  "id": "2026-12-10T0101Z",
+  "generated_at": "2026-12-10T01:01:02+00:00",
+  "window": {
+    "start": "2026-12-09T21:58:50+00:00",
+    "end": "2026-12-10T01:01:02+00:00",
+    "article_count": 11
+  },
+  "quiet": false,
+  "headline": "연준이 금리를 또 올리고 추가 인상까지 시사했지만, 증시는 막판에 반등해 소폭 상승으로 마감했어요",
+  "mood": {
+    "label": "다소 비관",
+    "score": -1,
+    "confidence": "medium",
+    "change_vs_last": "same",
+    "reasons": [
+      "연방준비제도(Federal Reserve, 연준)가 금리를 올리고 추가 인상까지 시사해 긴축 부담이 이어지고 있어요.",
+      "엔비디아(Nvidia)가 10-Q(분기 보고서)에서 주가 변동성과 투자자 소송 위험을 경고했어요.",
+      "농무부가 육가공업체 JBS와 내셔널비프(National Beef) 조사에 착수해 불확실성이 생겼어요.",
+      "연준의 추가 인상 경고에도 S&P 500 지수가 막판에 반등한 점은 완충 요인이에요."
+    ]
+  },
+  "top_issues": [
+    {
+      "issue_id": "i102",
+      "title": "연준 금리 인상, 추가 인상 시사",
+      "status": "ongoing",
+      "what": "연준이 수요일 금리를 올리고, 높은 물가 상승률(인플레이션)을 잡기 위해 할 일이 더 남아 있다는 점을 분명히 했어요. 도널드 트럼프(Donald Trump) 대통령이 금리 인하를 요구했지만 연준 의장은 또 한 번의 금리 인상을 옹호했어요.",
+      "why_it_matters": "금리 인상이 이어질 수 있다는 신호라서 대출 비용과 증시에 부담이 계속될 수 있어요.",
+      "sources": [
+        {
+          "id": "ee088f377130",
+          "outlet": "The New York Times",
+          "title": "Fed Raises Rates as Officials Signal More Increases Ahead",
+          "url": "https://www.nytimes.com/2026/12/09/business/economy/heres-the-latest.html"
+        },
+        {
+          "id": "2a408b34dd4b",
+          "outlet": "CNBC",
+          "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
+          "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i83",
+      "title": "연준 인상 경고에도 증시 막판 반등",
+      "status": "ongoing",
+      "what": "연준이 앞으로 몇 달 동안 금리를 여러 차례 더 올릴 수 있다고 밝혔지만, S&P 500 지수는 수요일 막판에 반등해 소폭 상승으로 마감했어요.",
+      "why_it_matters": "긴축 경고가 나온 날에도 시장이 버텼다는 점에서 투자자 심리의 방향을 가늠해 볼 수 있어요.",
+      "sources": [
+        {
+          "id": "3470569f48a3",
+          "outlet": "MarketWatch",
+          "title": "Why stocks staged a late comeback, even after the Fed warned of more rate hikes",
+          "url": "https://www.marketwatch.com/story/why-stocks-staged-a-late-comeback-even-after-the-fed-warned-of-more-rate-hikes-b440006d?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i80",
+      "title": "엔비디아 10-Q 제출, 소송 위험 경고",
+      "status": "ongoing",
+      "what": "엔비디아가 연장된 기한 안에 10-Q(분기 보고서)를 제출했어요. 보고서에서 주가 변동성과 투자자 소송 가능성을 경고했어요.",
+      "why_it_matters": "시장의 관심이 큰 대형 기업이 법적·주가 위험을 공식 문서에 적은 것이라 투자자가 눈여겨볼 대목이에요.",
+      "sources": [
+        {
+          "id": "40924ce16c00",
+          "outlet": "MarketWatch",
+          "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
+          "url": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i117",
+      "title": "농무부, JBS·내셔널비프 조사 착수",
+      "status": "new",
+      "what": "브룩 롤린스(Brooke Rollins) 농무부 장관이 육가공업체 JBS와 내셔널비프가 포장업자·가축시장법(Packers and Stockyards Act)을 지켰는지 조사한다고 밝혔어요.",
+      "why_it_matters": "대형 육가공업체가 규제 조사를 받게 되어 식품 업종의 불확실성이 커질 수 있어요.",
+      "sources": [
+        {
+          "id": "52b594bb6c28",
+          "outlet": "The New York Times",
+          "title": "Agriculture Department Opens Investigation Into Two Meatpackers",
+          "url": "https://www.nytimes.com/2026/12/09/business/meatpackers-beef-investigation-usda.html"
+        }
+      ]
+    }
+  ],
+  "changes_since_last": "직전 브리핑처럼 연준의 긴축 기조가 중심이지만, 증시가 막판에 반등해 소폭 상승으로 마감했고 농무부의 육가공업체 조사라는 새 이슈가 더해졌어요.",
+  "alert": {
+    "level": "alert",
+    "reason": "중요도 5의 부정 이슈로, 연준이 금리를 인상하고 추가 인상까지 시사했어요."
+  },
+  "watchlist": [
+    "연준이 앞으로 몇 달 동안 금리를 여러 차례 더 올릴 수 있다고 밝힌 만큼, 이후 연준의 움직임을 지켜봐야 해요.",
+    "농무부의 JBS·내셔널비프 조사가 어떻게 진행되는지 지켜봐야 해요."
+  ],
+  "stats": {
+    "picked": 11,
+    "kept": 8,
+    "issues": 7
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "next_id": 117,
+  "next_id": 119,
   "issues": {
     "i1": {
       "first_seen_at": "2026-12-02T09:01:35+00:00",
@@ -11,8 +11,8 @@
     "i60": {
       "first_seen_at": "2026-12-05T00:59:10+00:00",
       "max_importance": 3,
-      "title_ko": "5개 거래소 23시간 거래 전환",
-      "last_seen_at": "2026-12-07T14:16:10+00:00",
+      "title_ko": "23/5 거래가 야간 수익 전략 못 없앤다",
+      "last_seen_at": "2026-12-10T01:01:02+00:00",
       "last_direction": "neutral"
     },
     "i64": {
@@ -46,9 +46,9 @@
     "i74": {
       "first_seen_at": "2026-12-07T14:16:10+00:00",
       "max_importance": 3,
-      "title_ko": "비트코인 사상 최악의 이틀 하락",
-      "last_seen_at": "2026-12-07T14:16:10+00:00",
-      "last_direction": "negative"
+      "title_ko": "코인베이스 CFO, 비트코인 암호화 우려 일축",
+      "last_seen_at": "2026-12-10T01:01:02+00:00",
+      "last_direction": "neutral"
     },
     "i75": {
       "first_seen_at": "2026-12-07T14:16:10+00:00",
@@ -88,8 +88,8 @@
     "i80": {
       "first_seen_at": "2026-12-07T15:59:18+00:00",
       "max_importance": 4,
-      "title_ko": "엔비디아 10-Q 제출 지연에 주가 하락",
-      "last_seen_at": "2026-12-07T15:59:18+00:00",
+      "title_ko": "엔비디아 10-Q 제출, 소송 위험 경고",
+      "last_seen_at": "2026-12-10T01:01:02+00:00",
       "last_direction": "negative"
     },
     "i81": {
@@ -109,9 +109,9 @@
     "i83": {
       "first_seen_at": "2026-12-08T19:07:17+00:00",
       "max_importance": 5,
-      "title_ko": "증시 하락이 연준 금리 계획에 부담",
-      "last_seen_at": "2026-12-09T21:45:38+00:00",
-      "last_direction": "negative"
+      "title_ko": "연준 인상 경고에도 증시 막판 반등",
+      "last_seen_at": "2026-12-10T01:01:02+00:00",
+      "last_direction": "mixed"
     },
     "i84": {
       "first_seen_at": "2026-12-08T19:07:17+00:00",
@@ -242,8 +242,8 @@
     "i102": {
       "first_seen_at": "2026-12-09T21:45:38+00:00",
       "max_importance": 5,
-      "title_ko": "연준 기준금리 0.25%p 인상",
-      "last_seen_at": "2026-12-09T21:45:38+00:00",
+      "title_ko": "연준 금리 인상, 추가 인상 시사",
+      "last_seen_at": "2026-12-10T01:01:02+00:00",
       "last_direction": "negative"
     },
     "i103": {
@@ -342,6 +342,20 @@
       "max_importance": 1,
       "title_ko": "사우스웨스트, 덴버에 미국 최대 라운지",
       "last_seen_at": "2026-12-09T21:45:38+00:00",
+      "last_direction": "neutral"
+    },
+    "i117": {
+      "first_seen_at": "2026-12-10T01:01:02+00:00",
+      "max_importance": 3,
+      "title_ko": "농무부, JBS·내셔널비프 조사 착수",
+      "last_seen_at": "2026-12-10T01:01:02+00:00",
+      "last_direction": "negative"
+    },
+    "i118": {
+      "first_seen_at": "2026-12-10T01:01:02+00:00",
+      "max_importance": 2,
+      "title_ko": "젠슨 황 보수 1달러로 삭감",
+      "last_seen_at": "2026-12-10T01:01:02+00:00",
       "last_direction": "neutral"
     }
   }
