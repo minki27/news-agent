@@ -1,0 +1,120 @@
+{
+  "id": "2026-12-11T0057Z",
+  "generated_at": "2026-12-11T00:57:25+00:00",
+  "window": {
+    "start": "2026-12-10T21:54:06+00:00",
+    "end": "2026-12-11T00:57:25+00:00",
+    "article_count": 11
+  },
+  "quiet": false,
+  "headline": "11월 고용 보고서 발표를 앞둔 가운데 엔비디아 시가총액이 크게 줄며 시장 분위기가 다소 무거워요",
+  "mood": {
+    "label": "다소 비관",
+    "score": -1,
+    "confidence": "low",
+    "change_vs_last": "same",
+    "reasons": [
+      "엔비디아 시가총액이 약 1조 달러 줄어 CEO 젠슨 황(Jensen Huang) 복귀 이후의 상승분을 거의 모두 반납했어요.",
+      "게임스톱(GameStop)이 주식 수를 두 배 이상 늘리겠다고 제안하자 주가가 13% 떨어졌어요.",
+      "코스트코(Costco)가 관세 환급금으로 일부 가격을 내리지만, 이런 혜택이 곧 끝날 수 있다는 단서가 붙었어요."
+    ]
+  },
+  "top_issues": [
+    {
+      "issue_id": "i80",
+      "title": "엔비디아 시총 1조 달러 증발, 황 복귀 이득 반납",
+      "status": "ongoing",
+      "what": "엔비디아(Nvidia)의 시가총액이 젠슨 황 CEO 복귀 이후 약 1조 달러 줄어, 복귀 후 올랐던 주가가 사실상 모두 사라졌어요. 미국 의회(Congress)가 황 CEO와 회사에 대한 감시를 강화했고, 회사가 늦게 낸 재무 보고서에 새롭고 부담스러운 위험 요인이 담긴 점이 주가에 부담이 됐어요.",
+      "why_it_matters": "엔비디아는 대표적인 대형 기술주라서, 주가 약세가 이어지면 시장 전반의 투자 심리에도 부담이 될 수 있어요.",
+      "sources": [
+        {
+          "id": "042cb055165b",
+          "outlet": "MarketWatch",
+          "title": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang’s return",
+          "url": "https://www.marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4?mod=mw_rss_topstories"
+        },
+        {
+          "id": "20492ec5fae9",
+          "outlet": "The New York Times",
+          "title": "Nvidia’s Stock Erases Gains Since Jensen Huang’s Return",
+          "url": "https://www.nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i141",
+      "title": "11월 고용 보고서 금요일 발표 앞두고",
+      "status": "new",
+      "what": "11월 고용 보고서(jobs report)가 금요일에 발표돼요. 비농업 신규 고용은 8만 6,000명 늘었을 것으로 예상되며, 10월에는 16만 5,000명 늘었어요.",
+      "why_it_matters": "고용 흐름은 소비와 연준(Federal Reserve)의 통화정책 판단에 영향을 주는 핵심 지표라서 시장이 주목해요.",
+      "sources": [
+        {
+          "id": "b9dd7efd43a5",
+          "outlet": "CNBC",
+          "title": "The big November jobs report will be released Friday. Here's what to expect",
+          "url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i128",
+      "title": "트럼프, 연준 회의 앞서 워시와 통화",
+      "status": "ongoing",
+      "what": "트럼프 대통령이 연준 회의를 앞두고 워시(Warsh)로부터 전화를 받았다고 밝혔어요. 두 사람은 경제와 노동시장에 대해 이야기했다고 해요.",
+      "why_it_matters": "대통령과 연준 관련 인사의 소통은 통화정책 방향에 대한 시장의 관심을 키워요.",
+      "sources": [
+        {
+          "id": "19a73cd60c57",
+          "outlet": "CNBC",
+          "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+          "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i143",
+      "title": "코스트코, 관세 환급금으로 가격 인하",
+      "status": "new",
+      "what": "코스트코가 트럼프 대통령의 비상권한 관세(tariff)에서 지금까지 4억 8,900만 달러를 환급받았다고 밝혔어요. 이는 예상 환급액의 90%이고, 이 돈으로 스테이크와 커피 가격을 내리고 있어요.",
+      "why_it_matters": "관세 환급이 소비자 가격 인하로 이어지는 사례지만, 기사는 이 혜택이 끝나갈 수 있다고 짚었어요.",
+      "sources": [
+        {
+          "id": "ebe8711c70a5",
+          "outlet": "MarketWatch",
+          "title": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
+          "url": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i142",
+      "title": "게임스톱 주식 수 2배 확대 제안에 13% 급락",
+      "status": "new",
+      "what": "게임스톱이 주식 수를 두 배 이상으로 늘리는 방안을 제안하자 주가가 13% 떨어졌어요. 조달한 자금은 이베이(eBay) 인수 추진 자금 등에 쓰일 수 있다고 해요.",
+      "why_it_matters": "주식 수가 늘면 기존 주주의 지분 가치가 희석될 수 있어서 시장이 민감하게 반응했어요.",
+      "sources": [
+        {
+          "id": "cdafbc4ca8ab",
+          "outlet": "MarketWatch",
+          "title": "GameStop’s stock drops 13% after the company proposes more than doubling its share count",
+          "url": "https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df?mod=mw_rss_topstories"
+        }
+      ]
+    }
+  ],
+  "changes_since_last": "직전 브리핑에서는 연준의 금리 인상 후 지수 급락과 재정적자가 중심이었는데, 이번에는 고용 보고서 발표 대기와 엔비디아 약세로 초점이 옮겨졌고 분위기는 '다소 비관'으로 같아요.",
+  "alert": {
+    "level": "watch",
+    "reason": "엔비디아 시가총액 약 1조 달러 감소와 곧 나올 11월 고용 보고서가 시장에 영향을 줄 수 있어 주의해서 볼 필요가 있어요."
+  },
+  "watchlist": [
+    "금요일 발표될 11월 고용 보고서에서 비농업 신규 고용이 예상치 8만 6,000명에 맞는지 확인해요.",
+    "엔비디아에 대한 미국 의회의 감시 강화와 새로 공개된 위험 요인이 주가에 어떤 영향을 주는지 지켜봐요.",
+    "코스트코의 관세 환급 혜택이 언제까지 가격 인하로 이어질지 살펴봐요."
+  ],
+  "stats": {
+    "picked": 11,
+    "kept": 7,
+    "issues": 6
+  }
+}

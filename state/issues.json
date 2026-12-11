@@ -1,5 +1,5 @@
 {
-  "next_id": 141,
+  "next_id": 145,
   "issues": {
     "i60": {
       "first_seen_at": "2026-12-05T00:59:10+00:00",
@@ -32,9 +32,9 @@
     "i80": {
       "first_seen_at": "2026-12-07T15:59:18+00:00",
       "max_importance": 4,
-      "title_ko": "엔비디아 10-Q 위험 공시에 분석가 엇갈려",
-      "last_seen_at": "2026-12-10T21:54:06+00:00",
-      "last_direction": "mixed"
+      "title_ko": "엔비디아 시총 1조 달러 증발, 황 복귀 이득 반납",
+      "last_seen_at": "2026-12-11T00:57:25+00:00",
+      "last_direction": "negative"
     },
     "i83": {
       "first_seen_at": "2026-12-08T19:07:17+00:00",
@@ -354,9 +354,9 @@
     "i128": {
       "first_seen_at": "2026-12-10T15:50:39+00:00",
       "max_importance": 4,
-      "title_ko": "워시 연준 의장, 시장·트럼프 사이 딜레마",
-      "last_seen_at": "2026-12-10T15:50:39+00:00",
-      "last_direction": "mixed"
+      "title_ko": "트럼프, 연준 회의 앞서 워시와 통화",
+      "last_seen_at": "2026-12-11T00:57:25+00:00",
+      "last_direction": "neutral"
     },
     "i129": {
       "first_seen_at": "2026-12-10T15:50:39+00:00",
@@ -440,6 +440,34 @@
       "max_importance": 1,
       "title_ko": "호건러벨스·카힐 로펌 합병",
       "last_seen_at": "2026-12-10T21:54:06+00:00",
+      "last_direction": "neutral"
+    },
+    "i141": {
+      "first_seen_at": "2026-12-11T00:57:25+00:00",
+      "max_importance": 4,
+      "title_ko": "11월 고용지표 금요일 발표 앞두고",
+      "last_seen_at": "2026-12-11T00:57:25+00:00",
+      "last_direction": "neutral"
+    },
+    "i142": {
+      "first_seen_at": "2026-12-11T00:57:25+00:00",
+      "max_importance": 3,
+      "title_ko": "게임스톱 주식 수 2배 확대 제안에 13% 급락",
+      "last_seen_at": "2026-12-11T00:57:25+00:00",
+      "last_direction": "negative"
+    },
+    "i143": {
+      "first_seen_at": "2026-12-11T00:57:25+00:00",
+      "max_importance": 3,
+      "title_ko": "코스트코, 관세 환급금으로 가격 인하",
+      "last_seen_at": "2026-12-11T00:57:25+00:00",
+      "last_direction": "mixed"
+    },
+    "i144": {
+      "first_seen_at": "2026-12-11T00:57:25+00:00",
+      "max_importance": 2,
+      "title_ko": "유튜브, 4억 1,500만 달러에 오스카 중계",
+      "last_seen_at": "2026-12-11T00:57:25+00:00",
       "last_direction": "neutral"
     }
   }
