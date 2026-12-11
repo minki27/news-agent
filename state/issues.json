@@ -1,5 +1,5 @@
 {
-  "next_id": 145,
+  "next_id": 151,
   "issues": {
     "i60": {
       "first_seen_at": "2026-12-05T00:59:10+00:00",
@@ -172,8 +172,8 @@
     "i102": {
       "first_seen_at": "2026-12-09T21:45:38+00:00",
       "max_importance": 5,
-      "title_ko": "연준 금리 인상에 S&P500 3% 급락",
-      "last_seen_at": "2026-12-10T21:54:06+00:00",
+      "title_ko": "매수 파업 속 S&P500 종목 29개만 상승",
+      "last_seen_at": "2026-12-11T12:59:40+00:00",
       "last_direction": "negative"
     },
     "i103": {
@@ -193,9 +193,9 @@
     "i105": {
       "first_seen_at": "2026-12-09T21:45:38+00:00",
       "max_importance": 5,
-      "title_ko": "11월 물가 둔화, 상승 압력은 여전",
-      "last_seen_at": "2026-12-10T21:54:06+00:00",
-      "last_direction": "mixed"
+      "title_ko": "경제학자가 본 소비자물가지수 보고서",
+      "last_seen_at": "2026-12-11T12:59:40+00:00",
+      "last_direction": "neutral"
     },
     "i106": {
       "first_seen_at": "2026-12-09T21:45:38+00:00",
@@ -234,9 +234,9 @@
     },
     "i111": {
       "first_seen_at": "2026-12-09T21:45:38+00:00",
-      "max_importance": 2,
-      "title_ko": "연방 대마 금지로 THC 음료 업계 불안",
-      "last_seen_at": "2026-12-09T21:45:38+00:00",
+      "max_importance": 3,
+      "title_ko": "연방 THC 금지, 대마 음료·식품 업계 타격",
+      "last_seen_at": "2026-12-11T12:59:40+00:00",
       "last_direction": "negative"
     },
     "i112": {
@@ -468,6 +468,48 @@
       "max_importance": 2,
       "title_ko": "유튜브, 4억 1,500만 달러에 오스카 중계",
       "last_seen_at": "2026-12-11T00:57:25+00:00",
+      "last_direction": "neutral"
+    },
+    "i145": {
+      "first_seen_at": "2026-12-11T12:59:40+00:00",
+      "max_importance": 3,
+      "title_ko": "프린시펄, 사이버 사고로 401(k) 접속 차단",
+      "last_seen_at": "2026-12-11T12:59:40+00:00",
+      "last_direction": "negative"
+    },
+    "i146": {
+      "first_seen_at": "2026-12-11T12:59:40+00:00",
+      "max_importance": 3,
+      "title_ko": "미국의 쿠바 봉쇄, 석유 수입 1년째 차단",
+      "last_seen_at": "2026-12-11T12:59:40+00:00",
+      "last_direction": "negative"
+    },
+    "i147": {
+      "first_seen_at": "2026-12-11T12:59:40+00:00",
+      "max_importance": 2,
+      "title_ko": "인프라 사업 신규 법, 전기요금 인하 가능성",
+      "last_seen_at": "2026-12-11T12:59:40+00:00",
+      "last_direction": "neutral"
+    },
+    "i148": {
+      "first_seen_at": "2026-12-11T12:59:40+00:00",
+      "max_importance": 2,
+      "title_ko": "소매업체 다변화로 라스트마일 배송사 성장",
+      "last_seen_at": "2026-12-11T12:59:40+00:00",
+      "last_direction": "positive"
+    },
+    "i149": {
+      "first_seen_at": "2026-12-11T12:59:40+00:00",
+      "max_importance": 2,
+      "title_ko": "1929년 대공황 교훈과 오늘의 불확실성",
+      "last_seen_at": "2026-12-11T12:59:40+00:00",
+      "last_direction": "neutral"
+    },
+    "i150": {
+      "first_seen_at": "2026-12-11T12:59:40+00:00",
+      "max_importance": 2,
+      "title_ko": "유럽 우주 기업 연합, 우주 경쟁 격차 좁힌다",
+      "last_seen_at": "2026-12-11T12:59:40+00:00",
       "last_direction": "neutral"
     }
   }

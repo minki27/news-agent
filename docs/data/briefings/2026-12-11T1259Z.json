@@ -1,0 +1,120 @@
+{
+  "id": "2026-12-11T1259Z",
+  "generated_at": "2026-12-11T12:59:40+00:00",
+  "window": {
+    "start": "2026-12-11T09:50:26+00:00",
+    "end": "2026-12-11T12:59:40+00:00",
+    "article_count": 14
+  },
+  "quiet": false,
+  "headline": "매수 파업 속에 하락장에서 S&P 500 지수 종목 29개만 올라, 시장 분위기가 계속 무거워요",
+  "mood": {
+    "label": "다소 비관",
+    "score": -1,
+    "confidence": "low",
+    "change_vs_last": "same",
+    "reasons": [
+      "하락장에서 S&P 500 지수 종목 29개만 올라 매수세가 크게 약해진 모습이에요.",
+      "프린시펄 파이낸셜(Principal Financial)의 사이버 사고로 수천 명이 401(k) 계좌에 접속하지 못하고 주가도 떨어졌어요.",
+      "일부 기사는 과거 사례상 반등 가능성을 언급하지만, 인공지능(AI) 자금 조달 우려와 연준의 긴축 기조 우려가 투자 심리를 누르고 있어요."
+    ]
+  },
+  "top_issues": [
+    {
+      "issue_id": "i102",
+      "title": "매수 파업 속 S&P 500 지수 종목 29개만 상승",
+      "status": "ongoing",
+      "what": "목요일 하락장에서 S&P 500 지수 종목 중 29개만 올랐고, 투자자들이 주식 매수를 꺼리는 '매수 파업(buyers' strike)'이 나타났어요. 펀드스트랫(Fundstrat)의 톰 리(Tom Lee)는 AI 자금 조달, 연준(Federal Reserve)의 매파적(금리 인하에 소극적인) 기조, 사이버 공격, 2018년과의 유사성에 대한 우려를 이유로 꼽았어요.",
+      "why_it_matters": "소수 종목만 오르는 약한 시장 흐름은 투자 심리가 얼어붙었다는 신호이고, 기사에서는 과거 사례상 이후 반등 가능성도 언급해요.",
+      "sources": [
+        {
+          "id": "f8de4c814ff0",
+          "outlet": "MarketWatch",
+          "title": "A ‘buyers strike’ has gripped Wall Street. Only 29 S&P 500 stocks rose in Thursday’s selloff.",
+          "url": "https://www.marketwatch.com/story/a-buyers-strike-has-gripped-wall-street-only-29-s-p-500-stocks-rose-in-thursdays-selloff-938b7a5f?mod=mw_rss_topstories"
+        },
+        {
+          "id": "d222a5a1dc5c",
+          "outlet": "MarketWatch",
+          "title": "The stock market is sliding on a ‘buyers’ strike,’ and history says a 95% win rate could follow",
+          "url": "https://www.marketwatch.com/story/the-stock-market-is-sliding-on-a-buyers-strike-and-history-says-a-95-win-rate-could-follow-9ef45e46?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i145",
+      "title": "프린시펄, 사이버 사고로 401(k) 접속 차단",
+      "status": "new",
+      "what": "프린시펄 파이낸셜(Principal Financial)이 보안 사고를 공개했고, 이 때문에 점점 더 많은 기업의 401(k)(미국의 퇴직연금 계좌) 가입자가 접속에 차한을 겪고 있어요. 회사 주가도 크게 떨어졌어요.",
+      "why_it_matters": "퇴직연금 운용 인프라가 사이버 사고로 흔들리면서 금융 시스템의 보안 리스크에 대한 경계가 커질 수 있어요.",
+      "sources": [
+        {
+          "id": "0b633806b802",
+          "outlet": "MarketWatch",
+          "title": "Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident that is locking thousands of employees from their 401(k) plans",
+          "url": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i105",
+      "title": "경제학자가 본 소비자물가지수 보고서",
+      "status": "ongoing",
+      "what": "NPR이 목요일 발표된 소비자물가지수(CPI) 보고서를 두고 경제학자 켄 로고프(Ken Rogoff)와 대담을 나눴어요.",
+      "why_it_matters": "소비자물가지수(CPI)는 물가 상승률(인플레이션)을 보여주는 대표 지표라서 연준의 금리 판단에 영향을 줘요.",
+      "sources": [
+        {
+          "id": "6d75da55df83",
+          "outlet": "NPR",
+          "title": "Economist discusses latest Consumer Price Index report",
+          "url": "https://www.npr.org/2026/12/11/nx-s1-6070992/economist-discusses-latest-consumer-price-index-report"
+        }
+      ]
+    },
+    {
+      "issue_id": "i111",
+      "title": "연방 THC 금지, 대마 음료·식품 업계 타격",
+      "status": "ongoing",
+      "what": "대마(hemp)에서 얻은 THC가 들어간 제품을 금지하는 연방 규제가 시행돼요. 대마 음료와 식품 시장을 키운 허점이 막히게 돼요.",
+      "why_it_matters": "여러 세대가 이용하는 빠르게 큰 시장이 규제를 받게 돼 관련 업체와 소비자 모두 영향을 받아요.",
+      "sources": [
+        {
+          "id": "53a41c914d8d",
+          "outlet": "NPR",
+          "title": "A Federal THC ban is a buzzkill for customers and businesses",
+          "url": "https://www.npr.org/2026/12/11/nx-s1-6065813/federal-thc-ban-north-carolina"
+        }
+      ]
+    },
+    {
+      "issue_id": "i146",
+      "title_ko": "미국의 쿠바 봉쇄, 석유 수입 1년째 차단",
+      "title": "미국의 쿠바 봉쇄, 석유 수입 1년째 차단",
+      "status": "new",
+      "what": "트럼프 행정부가 쿠바로 들어가는 석유 수입을 거의 1년째 막고 있고, 이로 인해 인도주의 위기가 심해지고 있어요.",
+      "why_it_matters": "미국의 대외 제재 정책이 이어지는 흐름을 보여주지만, 미국 경제 전반에 미치는 영향은 제한적이에요.",
+      "sources": [
+        {
+          "id": "cc21ba634247",
+          "outlet": "The New York Times",
+          "title": "What to Know About the U.S. Blockade of Cuba",
+          "url": "https://www.nytimes.com/2026/12/11/world/americas/us-cuba-blockade.html"
+        }
+      ]
+    }
+  ],
+  "changes_since_last": "직전 브리핑의 분위기(다소 비관)는 그대로이고, 초점이 엔비디아 시가총액 감소에서 시장 전반의 매수 위축과 사이버 사고로 옮겨 갔어요.",
+  "alert": {
+    "level": "alert",
+    "reason": "중요도 5의 부정 이슈로, 하락장에서 S&P 500 지수 종목 29개만 오른 '매수 파업'이 나타났어요."
+  },
+  "watchlist": [
+    "매수 파업이 이어질지, 기사에서 언급한 과거 사례처럼 반등이 나올지 지켜봐야 해요.",
+    "프린시펄 파이낸셜의 사이버 사고로 401(k) 접속 차단이 더 많은 기업으로 번지는지 살펴봐야 해요."
+  ],
+  "stats": {
+    "picked": 14,
+    "kept": 10,
+    "issues": 9
+  }
+}
