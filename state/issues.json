@@ -1,5 +1,5 @@
 {
-  "next_id": 156,
+  "next_id": 163,
   "issues": {
     "i60": {
       "first_seen_at": "2026-12-05T00:59:10+00:00",
@@ -67,9 +67,9 @@
     "i87": {
       "first_seen_at": "2026-12-08T19:07:17+00:00",
       "max_importance": 4,
-      "title_ko": "의회, 셧다운 피할 듯…내년 예산전 예고",
-      "last_seen_at": "2026-12-11T16:03:33+00:00",
-      "last_direction": "mixed"
+      "title_ko": "정부 셧다운 시 연말 여행 차질 우려",
+      "last_seen_at": "2026-12-11T18:50:29+00:00",
+      "last_direction": "negative"
     },
     "i88": {
       "first_seen_at": "2026-12-08T19:07:17+00:00",
@@ -235,8 +235,8 @@
     "i111": {
       "first_seen_at": "2026-12-09T21:45:38+00:00",
       "max_importance": 3,
-      "title_ko": "연방 THC 금지, 대마 음료·식품 업계 타격",
-      "last_seen_at": "2026-12-11T12:59:40+00:00",
+      "title_ko": "미국 대마 THC 제한 시행, 사재기 확산",
+      "last_seen_at": "2026-12-11T18:50:29+00:00",
       "last_direction": "negative"
     },
     "i112": {
@@ -546,6 +546,55 @@
       "title_ko": "아일랜드 급성장, 주택·인프라 부족 노출",
       "last_seen_at": "2026-12-11T16:03:33+00:00",
       "last_direction": "mixed"
+    },
+    "i156": {
+      "first_seen_at": "2026-12-11T18:50:29+00:00",
+      "max_importance": 4,
+      "title_ko": "연준, 인플레 우려에 금리 인상 시사",
+      "last_seen_at": "2026-12-11T18:50:29+00:00",
+      "last_direction": "negative"
+    },
+    "i157": {
+      "first_seen_at": "2026-12-11T18:50:29+00:00",
+      "max_importance": 3,
+      "title_ko": "민주당, 트럼프 관세 폐지 방안 모색",
+      "last_seen_at": "2026-12-11T18:50:29+00:00",
+      "last_direction": "mixed"
+    },
+    "i158": {
+      "first_seen_at": "2026-12-11T18:50:29+00:00",
+      "max_importance": 3,
+      "title_ko": "쿡 연준 이사 조사 청문회 우려",
+      "last_seen_at": "2026-12-11T18:50:29+00:00",
+      "last_direction": "negative"
+    },
+    "i159": {
+      "first_seen_at": "2026-12-11T18:50:29+00:00",
+      "max_importance": 3,
+      "title_ko": "캐나다, 스텔란티스 공장 가동 중단 지원",
+      "last_seen_at": "2026-12-11T18:50:29+00:00",
+      "last_direction": "negative"
+    },
+    "i160": {
+      "first_seen_at": "2026-12-11T18:50:29+00:00",
+      "max_importance": 2,
+      "title_ko": "넷플릭스, 월드컵 미국 중계권 35억 달러",
+      "last_seen_at": "2026-12-11T18:50:29+00:00",
+      "last_direction": "neutral"
+    },
+    "i161": {
+      "first_seen_at": "2026-12-11T18:50:29+00:00",
+      "max_importance": 2,
+      "title_ko": "블루멘솔, 구글 학교 AI 독점 조사 촉구",
+      "last_seen_at": "2026-12-11T18:50:29+00:00",
+      "last_direction": "negative"
+    },
+    "i162": {
+      "first_seen_at": "2026-12-11T18:50:29+00:00",
+      "max_importance": 1,
+      "title_ko": "AI 공포 속 버핏식 탐욕 투자 조언",
+      "last_seen_at": "2026-12-11T18:50:29+00:00",
+      "last_direction": "neutral"
     }
   }
 }

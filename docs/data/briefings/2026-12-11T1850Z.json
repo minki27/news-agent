@@ -1,0 +1,99 @@
+{
+  "id": "2026-12-11T1850Z",
+  "generated_at": "2026-12-11T18:50:29+00:00",
+  "window": {
+    "start": "2026-12-11T16:03:33+00:00",
+    "end": "2026-12-11T18:50:29+00:00",
+    "article_count": 15
+  },
+  "quiet": false,
+  "headline": "연준이 물가 우려에 금리 인상까지 거론하며 어조를 강하게 바꿨어요",
+  "mood": {
+    "label": "다소 비관",
+    "score": -1,
+    "confidence": "medium",
+    "change_vs_last": "same",
+    "reasons": [
+      "연방준비제도(연준)가 물가 상승률(인플레이션) 우려로 금리 인상까지 시사하며 강경해진 점이 가장 큰 부담이에요.",
+      "트럼프 대통령이 해임하려 한 쿡 연준 이사를 둘러싼 조사 청문회 논란이 연준 독립성에 대한 불확실성을 키워요.",
+      "민주당의 관세 폐지 모색은 무역 부담을 덜 수 있다는 신호지만 아직 방안을 찾는 단계라 불확실해요."
+    ]
+  },
+  "top_issues": [
+    {
+      "issue_id": "i156",
+      "title": "연준, 인플레 우려에 금리 인상 시사",
+      "status": "new",
+      "what": "1년 넘게 높은 물가 상승률(인플레이션)이 이어진 뒤 연방준비제도(Federal Reserve, 연준) 관계자들이 갑자기 강경하게 말하고 행동하는 이유를 MarketWatch가 짚었어요. 기사는 그 이유를 '파급 효과(spillover effects)'라고 설명해요.",
+      "why_it_matters": "금리 인상이 거론되면 대출 부담이 커지고 성장에 부담이 될 수 있어서 시장이 민감하게 반응해요.",
+      "sources": [
+        {
+          "id": "82db8ab05a08",
+          "outlet": "MarketWatch",
+          "title": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
+          "url": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i158",
+      "title": "쿡 연준 이사 조사 청문회 우려",
+      "status": "new",
+      "what": "트럼프 대통령이 해임하려 한 리사 쿡(Lisa Cook) 연준 이사에 대한 조사를 위해 다음 주 비공개 청문회가 열리고, 해당 부서가 여기서 발표해 달라는 요청을 받았어요. 쿡 이사 측 변호사들은 '매복 공격(ambush)'이 될 수 있다며 우려를 밝혔어요.",
+      "why_it_matters": "연준 이사를 둘러싼 정치적 갈등은 연준의 독립성에 대한 불확실성으로 이어질 수 있어요.",
+      "sources": [
+        {
+          "id": "d5ae1cf7f397",
+          "outlet": "The New York Times",
+          "title": "Lawyers for Lisa Cook, Fed Governor Targeted by Trump, Raise Fears of an ‘Ambush’",
+          "url": "https://www.nytimes.com/2026/12/11/business/justice-department-lisa-cook-hearing.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i157",
+      "title": "민주당, 트럼프 관세 폐지 방안 모색",
+      "status": "new",
+      "what": "민주당이 트럼프 대통령의 관세(tariff)를 폐지하고 무역 전쟁을 제한할 방법을 찾고 있어요. 트럼프 행정부는 핵심 산업을 지키기 위해 일부 관세를 의회가 확정해 주도록 유도하는 중이에요.",
+      "why_it_matters": "관세가 어떻게 정해지느냐에 따라 기업의 비용과 무역 환경이 달라질 수 있어요.",
+      "sources": [
+        {
+          "id": "19816fae50ae",
+          "outlet": "The New York Times",
+          "title": "Democrats Eye Ways to Repeal Trump’s Tariffs and Restrict Trade War",
+          "url": "https://www.nytimes.com/2026/12/11/business/trump-tariffs-democrats.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i159",
+      "title": "캐나다, 스텔란티스 공장 가동 중단 지원",
+      "status": "new",
+      "what": "캐나다 연방정부와 온타리오주 정부가 스텔란티스(Stellantis)에 수억 달러를 줘서, 공장과 근로자를 향후 3년간 가동 없이 유지하도록 했어요.",
+      "why_it_matters": "관세를 둘러싼 갈등이 북미 자동차 생산과 일자리에 실제로 영향을 주고 있다는 사례예요.",
+      "sources": [
+        {
+          "id": "5d1f6e0b4a0e",
+          "outlet": "The New York Times",
+          "title": "Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves",
+          "url": "https://www.nytimes.com/2026/12/11/world/canada/autos-trade-tariffs-stellantis.html"
+        }
+      ]
+    }
+  ],
+  "changes_since_last": "직전에는 고용 감소와 유가 하락이 중심이었다면, 이번에는 연준이 물가 우려로 금리 인상까지 거론하는 쪽으로 무게가 옮겨갔고 분위기는 '다소 비관'으로 그대로예요.",
+  "alert": {
+    "level": "watch",
+    "reason": "연준의 금리 인상 시사(중요도 4)와 쿡 이사 관련 청문회 논란이 맞물려 있어 주의해서 볼 필요가 있어요."
+  },
+  "watchlist": [
+    "다음 주 열리는 쿡 연준 이사 조사 비공개 청문회가 어떻게 진행되는지 지켜봐야 해요.",
+    "연준 관계자들이 금리 인상 발언을 어떻게 이어가는지 살펴봐야 해요.",
+    "민주당의 관세 폐지 시도와 트럼프 행정부의 일부 관세 확정 요청이 의회에서 어떻게 다뤄지는지 지켜봐야 해요."
+  ],
+  "stats": {
+    "picked": 15,
+    "kept": 9,
+    "issues": 9
+  }
+}
