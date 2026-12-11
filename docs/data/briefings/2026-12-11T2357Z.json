@@ -1,0 +1,105 @@
+{
+  "id": "2026-12-11T2357Z",
+  "generated_at": "2026-12-11T23:57:10+00:00",
+  "window": {
+    "start": "2026-12-11T21:53:10+00:00",
+    "end": "2026-12-11T23:57:10+00:00",
+    "article_count": 6
+  },
+  "quiet": false,
+  "headline": "프린시펄 401(k) 접속 장애가 9일째 이어지고, S&P 500 지수는 한 주 동안 하락했어요",
+  "mood": {
+    "label": "중립",
+    "score": 0,
+    "confidence": "low",
+    "change_vs_last": "same",
+    "reasons": [
+      "프린시펄(Principal Financial Group)의 401(k) 접속 장애가 9일째 이어져 수백만 명이 은퇴계좌에 접근하지 못하고 있어요.",
+      "S&P 500 지수가 이번 주 하락했지만, 그 속에서도 메타 플랫폼스(Meta Platforms), 브로드컴(Broadcom), 코인베이스(Coinbase) 등은 5% 넘게 올랐어요.",
+      "넷플릭스(Netflix)의 월드컵 중계권과 엔비디아(Nvidia)의 칩 공급 방식 변경은 호재와 부담이 섞여 있어 분위기를 한쪽으로 기울이지 않아요."
+    ]
+  },
+  "top_issues": [
+    {
+      "issue_id": "i145",
+      "title": "프린시펄 401(k) 9일째 접속 장애",
+      "status": "ongoing",
+      "what": "미국 금융회사 프린시펄 파이낸셜 그룹(Principal Financial Group)의 장애로 수백만 명이 9일째 은퇴계좌(401(k), 미국의 대표적인 퇴직연금 계좌)에 접속하지 못하고 있어요. 회사가 장애의 구체적인 내용을 밝히지 않아 투명성 부족에 대한 비판이 나오고 있어요.",
+      "why_it_matters": "은퇴 자금을 확인하거나 관리하지 못하는 사람이 많아, 금융 서비스에 대한 신뢰 문제로 이어질 수 있어요.",
+      "sources": [
+        {
+          "id": "bdee5ac86707",
+          "outlet": "NPR",
+          "title": "For nine days, millions of Americans have been locked out of their retirement accounts",
+          "url": "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage"
+        },
+        {
+          "id": "281a22f4115d",
+          "outlet": "NPR",
+          "title": "Millions of Americans locked out of their retirement accounts",
+          "url": "https://www.npr.org/2026/12/11/nx-s1-6071905/millions-of-americans-locked-out-of-their-retirement-accounts"
+        }
+      ]
+    },
+    {
+      "issue_id": "i160",
+      "title": "넷플릭스 월드컵 중계권, 대가 의문",
+      "status": "ongoing",
+      "what": "보도에 따르면 넷플릭스(Netflix)는 앞으로 열릴 남자 월드컵 대회의 미국 중계권에 최소 35억 달러(약 $3.5 billion)를 내요. 일부 애널리스트는 지나치게 비싼 것 아니냐고 의문을 제기해요.",
+      "why_it_matters": "넷플릭스가 스포츠 중계에 본격적으로 나서는 신호인 만큼, 큰 비용이 실제 수익으로 이어질지가 쟁점이에요.",
+      "sources": [
+        {
+          "id": "0df65a92b007",
+          "outlet": "MarketWatch",
+          "title": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
+          "url": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i84",
+      "title": "엔비디아 칩 공급 방식 변경, 매출 영향",
+      "status": "ongoing",
+      "what": "엔비디아(Nvidia)가 새 칩의 공급 방식을 바꿔 칩이 의도한 곳이 아닌 다른 곳으로 흘러가는 것(chip diversion)을 단속하려 해요. 한 애널리스트는 2028 회계연도 매출에 \"modest\"(완만한) 타격이 있을 것으로 봐요.",
+      "why_it_matters": "인공지능(AI) 칩 대표 기업의 공급 방식 변화가 매출 전망에 어떤 영향을 줄지 가늠하는 단서가 돼요.",
+      "sources": [
+        {
+          "id": "ada6f0e7b421",
+          "outlet": "MarketWatch",
+          "title": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
+          "url": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i167",
+      "title": "S&P 500 하락 속 5% 넘게 오른 19종목",
+      "status": "new",
+      "what": "이번 주 S&P 500 지수가 하락하는 가운데에도 5% 이상 오른 종목이 19개 있었어요. 메타 플랫폼스, 브로드컴, 코인베이스 등이 포함돼요.",
+      "why_it_matters": "지수가 약해도 종목별로 흐름이 갈렸다는 점을 보여줘요.",
+      "sources": [
+        {
+          "id": "c4229bf51d4b",
+          "outlet": "MarketWatch",
+          "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
+          "url": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories"
+        }
+      ]
+    }
+  ],
+  "changes_since_last": "이번 브리핑은 401(k) 접속 장애와 S&P 500 지수의 주간 하락이 중심이고, 분위기는 직전과 같은 중립이에요.",
+  "alert": {
+    "level": "watch",
+    "reason": "프린시펄 401(k) 접속 장애가 9일째 이어지고 있고, 회사가 원인을 자세히 밝히지 않아 비판을 받고 있어요."
+  },
+  "watchlist": [
+    "프린시펄이 장애의 원인과 복구 일정을 공개하는지 지켜봐요.",
+    "엔비디아의 공급 방식 변경이 2028 회계연도 매출에 실제로 얼마나 영향을 주는지 지켜봐요.",
+    "넷플릭스의 월드컵 중계권 투자가 대가만큼 효과를 내는지에 대한 애널리스트 평가를 지켜봐요."
+  ],
+  "stats": {
+    "picked": 6,
+    "kept": 5,
+    "issues": 4
+  }
+}

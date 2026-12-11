@@ -1,5 +1,5 @@
 {
-  "next_id": 167,
+  "next_id": 168,
   "issues": {
     "i60": {
       "first_seen_at": "2026-12-05T00:59:10+00:00",
@@ -39,9 +39,9 @@
     "i84": {
       "first_seen_at": "2026-12-08T19:07:17+00:00",
       "max_importance": 4,
-      "title_ko": "엔비디아 보안 우려 대책, 고객 영향 불투명",
-      "last_seen_at": "2026-12-11T16:03:33+00:00",
-      "last_direction": "neutral"
+      "title_ko": "엔비디아 칩 공급 방식 변경, 매출 영향",
+      "last_seen_at": "2026-12-11T23:57:10+00:00",
+      "last_direction": "mixed"
     },
     "i87": {
       "first_seen_at": "2026-12-08T19:07:17+00:00",
@@ -353,9 +353,9 @@
     },
     "i145": {
       "first_seen_at": "2026-12-11T12:59:40+00:00",
-      "max_importance": 3,
-      "title_ko": "프린시펄 401(k) 장애, 기업들 직원에 경고",
-      "last_seen_at": "2026-12-11T16:03:33+00:00",
+      "max_importance": 4,
+      "title_ko": "프린시펄 401(k) 9일째 접속 장애",
+      "last_seen_at": "2026-12-11T23:57:10+00:00",
       "last_direction": "negative"
     },
     "i146": {
@@ -458,10 +458,10 @@
     },
     "i160": {
       "first_seen_at": "2026-12-11T18:50:29+00:00",
-      "max_importance": 2,
-      "title_ko": "넷플릭스, 월드컵 미국 중계권 35억 달러",
-      "last_seen_at": "2026-12-11T18:50:29+00:00",
-      "last_direction": "neutral"
+      "max_importance": 3,
+      "title_ko": "넷플릭스 월드컵 중계권, 대가 의문",
+      "last_seen_at": "2026-12-11T23:57:10+00:00",
+      "last_direction": "mixed"
     },
     "i161": {
       "first_seen_at": "2026-12-11T18:50:29+00:00",
@@ -504,6 +504,13 @@
       "title_ko": "연준, 퍼스트 뱅코프 신청 승인",
       "last_seen_at": "2026-12-11T21:53:10+00:00",
       "last_direction": "neutral"
+    },
+    "i167": {
+      "first_seen_at": "2026-12-11T23:57:10+00:00",
+      "max_importance": 2,
+      "title_ko": "S&P500 하락 속 5% 넘게 오른 19종목",
+      "last_seen_at": "2026-12-11T23:57:10+00:00",
+      "last_direction": "mixed"
     }
   }
 }
