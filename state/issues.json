@@ -1,5 +1,5 @@
 {
-  "next_id": 151,
+  "next_id": 156,
   "issues": {
     "i60": {
       "first_seen_at": "2026-12-05T00:59:10+00:00",
@@ -46,8 +46,8 @@
     "i84": {
       "first_seen_at": "2026-12-08T19:07:17+00:00",
       "max_importance": 4,
-      "title_ko": "젠슨 황, 의회서 칩 밀반출 방지안 제시",
-      "last_seen_at": "2026-12-10T21:54:06+00:00",
+      "title_ko": "엔비디아 보안 우려 대책, 고객 영향 불투명",
+      "last_seen_at": "2026-12-11T16:03:33+00:00",
       "last_direction": "neutral"
     },
     "i85": {
@@ -67,9 +67,9 @@
     "i87": {
       "first_seen_at": "2026-12-08T19:07:17+00:00",
       "max_importance": 4,
-      "title_ko": "정부 셧다운 위험 상승",
-      "last_seen_at": "2026-12-08T19:07:17+00:00",
-      "last_direction": "negative"
+      "title_ko": "의회, 셧다운 피할 듯…내년 예산전 예고",
+      "last_seen_at": "2026-12-11T16:03:33+00:00",
+      "last_direction": "mixed"
     },
     "i88": {
       "first_seen_at": "2026-12-08T19:07:17+00:00",
@@ -444,10 +444,10 @@
     },
     "i141": {
       "first_seen_at": "2026-12-11T00:57:25+00:00",
-      "max_importance": 4,
-      "title_ko": "11월 고용지표 금요일 발표 앞두고",
-      "last_seen_at": "2026-12-11T00:57:25+00:00",
-      "last_direction": "neutral"
+      "max_importance": 5,
+      "title_ko": "11월 고용 6천 명 감소, 연준 고민 커져",
+      "last_seen_at": "2026-12-11T16:03:33+00:00",
+      "last_direction": "negative"
     },
     "i142": {
       "first_seen_at": "2026-12-11T00:57:25+00:00",
@@ -473,8 +473,8 @@
     "i145": {
       "first_seen_at": "2026-12-11T12:59:40+00:00",
       "max_importance": 3,
-      "title_ko": "프린시펄, 사이버 사고로 401(k) 접속 차단",
-      "last_seen_at": "2026-12-11T12:59:40+00:00",
+      "title_ko": "프린시펄 401(k) 장애, 기업들 직원에 경고",
+      "last_seen_at": "2026-12-11T16:03:33+00:00",
       "last_direction": "negative"
     },
     "i146": {
@@ -486,10 +486,10 @@
     },
     "i147": {
       "first_seen_at": "2026-12-11T12:59:40+00:00",
-      "max_importance": 2,
-      "title_ko": "인프라 사업 신규 법, 전기요금 인하 가능성",
-      "last_seen_at": "2026-12-11T12:59:40+00:00",
-      "last_direction": "neutral"
+      "max_importance": 3,
+      "title_ko": "인허가 신규 법, 송전선·파이프라인 늘린다",
+      "last_seen_at": "2026-12-11T16:03:33+00:00",
+      "last_direction": "positive"
     },
     "i148": {
       "first_seen_at": "2026-12-11T12:59:40+00:00",
@@ -511,6 +511,41 @@
       "title_ko": "유럽 우주 기업 연합, 우주 경쟁 격차 좁힌다",
       "last_seen_at": "2026-12-11T12:59:40+00:00",
       "last_direction": "neutral"
+    },
+    "i151": {
+      "first_seen_at": "2026-12-11T16:03:33+00:00",
+      "max_importance": 4,
+      "title_ko": "중동 긴장 완화 기대에 유가 급락",
+      "last_seen_at": "2026-12-11T16:03:33+00:00",
+      "last_direction": "mixed"
+    },
+    "i152": {
+      "first_seen_at": "2026-12-11T16:03:33+00:00",
+      "max_importance": 3,
+      "title_ko": "OECD, 성장률 상향하나 AI 매도 경고",
+      "last_seen_at": "2026-12-11T16:03:33+00:00",
+      "last_direction": "mixed"
+    },
+    "i153": {
+      "first_seen_at": "2026-12-11T16:03:33+00:00",
+      "max_importance": 2,
+      "title_ko": "텍사스 AI 데이터센터 286곳, 고객 없어",
+      "last_seen_at": "2026-12-11T16:03:33+00:00",
+      "last_direction": "negative"
+    },
+    "i154": {
+      "first_seen_at": "2026-12-11T16:03:33+00:00",
+      "max_importance": 2,
+      "title_ko": "민주당, KPMG에 베네수엘라 석유자금 질의",
+      "last_seen_at": "2026-12-11T16:03:33+00:00",
+      "last_direction": "neutral"
+    },
+    "i155": {
+      "first_seen_at": "2026-12-11T16:03:33+00:00",
+      "max_importance": 1,
+      "title_ko": "아일랜드 급성장, 주택·인프라 부족 노출",
+      "last_seen_at": "2026-12-11T16:03:33+00:00",
+      "last_direction": "mixed"
     }
   }
 }

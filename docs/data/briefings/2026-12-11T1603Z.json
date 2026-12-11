@@ -1,0 +1,120 @@
+{
+  "id": "2026-12-11T1603Z",
+  "generated_at": "2026-12-11T16:03:33+00:00",
+  "window": {
+    "start": "2026-12-11T12:59:40+00:00",
+    "end": "2026-12-11T16:03:33+00:00",
+    "article_count": 19
+  },
+  "quiet": false,
+  "headline": "11월 고용이 6천 명 줄어 연준의 고민이 커졌고, 유가는 수개월 만의 최저 수준으로 내려왔어요",
+  "mood": {
+    "label": "다소 비관",
+    "score": -1,
+    "confidence": "medium",
+    "change_vs_last": "same",
+    "reasons": [
+      "11월 고용이 6천 명 감소해 노동시장 둔화 신호가 뚜렷하고, 연준(Federal Reserve)의 정책 판단도 어려워졌어요.",
+      "OECD가 세계 경제의 완충력이 얇아지고 있다며 AI 관련 매도가 성장에 부담이 될 수 있다고 경고했어요.",
+      "유가 하락, 셧다운 회피 전망, 인허가 법 등 긍정적 소식도 있지만 고용 악화의 무게를 넘어서지는 못해요."
+    ]
+  },
+  "top_issues": [
+    {
+      "issue_id": "i141",
+      "title": "11월 고용 6천 명 감소, 연준 고민 커져",
+      "status": "ongoing",
+      "what": "미국의 11월 신규 고용이 6,000명 줄었다고 CNBC가 전했어요. 앞서 나온 노동시장 안정 신호와 어긋나는 결과지만, 실업률(unemployment rate)은 소폭 내렸어요.",
+      "why_it_matters": "고용 흐름이 엇갈리면서 연준(Federal Reserve)이 앞으로 금리를 어떻게 정할지 판단하기가 더 어려워졌어요.",
+      "sources": [
+        {
+          "id": "b1dbc236e7ba",
+          "outlet": "CNBC",
+          "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+          "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i151",
+      "title": "중동 긴장 완화 기대에 유가 급락",
+      "status": "new",
+      "what": "중동 긴장이 누그러질 수 있다는 기대에 유가가 10월 말 이후 약 25% 떨어져 수개월 만의 최저 수준이 됐어요. 브렌트유와 서부텍사스산원유(West Texas Intermediate, WTI) 가격은 11월 초 이후 하루 기준 가장 큰 하락폭을 보일 전망이에요.",
+      "why_it_matters": "유가가 내리면 기업과 가계의 에너지 비용 부담이 줄 수 있지만, 이번 하락은 중동 정세 기대에 기댄 것이라 상황이 바뀌면 되돌려질 수 있어요.",
+      "sources": [
+        {
+          "id": "bb0f86a2f577",
+          "outlet": "The New York Times",
+          "title": "Oil Prices Drop to Lowest Level in Months",
+          "url": "https://www.nytimes.com/2026/12/11/business/oil-stocks-iran-israel.html"
+        },
+        {
+          "id": "3229786ef3ba",
+          "outlet": "MarketWatch",
+          "title": "Gadi Eisenkot’s rise to power in Israel is sending oil prices tumbling as traders bet on end to Iran war",
+          "url": "https://www.marketwatch.com/story/gadi-eisenkots-rise-to-power-in-israel-is-sending-oil-prices-tumbling-as-traders-hedge-bets-on-end-to-iran-war-2581a839?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i152",
+      "title": "OECD, 성장률 상향하나 AI 매도 경고",
+      "status": "new",
+      "what": "경제협력개발기구(OECD)가 금요일 세계 경제 성장률 전망을 올렸어요. 다만 물가 상승률(인플레이션), 높은 부채, 금융시장 위험이 얇아진 경제의 완충력을 시험할 수 있다고 경고했어요.",
+      "why_it_matters": "성장 전망은 나아졌지만 AI 관련 매도가 세계 성장에 걸림돌이 될 수 있다는 경고여서, 미국 증시와 투자 심리에도 부담이 될 수 있어요.",
+      "sources": [
+        {
+          "id": "10196f4d5359",
+          "outlet": "CNBC",
+          "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
+          "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i87",
+      "title": "의회, 셧다운 피할 듯…내년 예산전 예고",
+      "status": "ongoing",
+      "what": "의회가 정부 업무 중단(셧다운)을 피할 것으로 보인다고 MarketWatch가 전했어요. 다만 내년에는 민주당이 의회를 넘겨받아 트럼프 대통령과 예산을 두고 다시 맞붙을 전망이에요.",
+      "why_it_matters": "당장의 불확실성은 줄지만, 내년 예산 갈등이 다시 변수가 될 수 있어요.",
+      "sources": [
+        {
+          "id": "61c9c82b991a",
+          "outlet": "MarketWatch",
+          "title": "Congress looks poised to avert a government shutdown — but get ready for more budget battles next year",
+          "url": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i153",
+      "title": "텍사스 AI 데이터센터 286곳, 고객 없어",
+      "status": "new",
+      "what": "텍사스 전력망 운영기관이 검토한 데이터센터 대부분이 아직 고객을 확보하지 못했다고 MarketWatch가 보도했어요. 제목은 286개 사업에 고객이 없다고 전해요.",
+      "why_it_matters": "AI 인프라 투자 열기에 비해 실제 수요가 뒷받침되는지 의문을 던지는 보도예요.",
+      "sources": [
+        {
+          "id": "35628b40b6c0",
+          "outlet": "MarketWatch",
+          "title": "Inside Texas’ AI data center boom: 286 projects and zero customers",
+          "url": "https://www.marketwatch.com/story/inside-texas-ai-data-center-boom-286-projects-and-zero-customers-ecbc7855?mod=mw_rss_topstories"
+        }
+      ]
+    }
+  ],
+  "changes_since_last": "직전 브리핑의 시장 하락 중심 분위기에서, 고용 6천 명 감소와 유가 급락이 새로 부각됐지만 분위기는 '다소 비관'으로 같아요.",
+  "alert": {
+    "level": "alert",
+    "reason": "중요도 5의 부정 이슈인 11월 고용 6천 명 감소가 나왔어요."
+  },
+  "watchlist": [
+    "고용 둔화 속에서 연준(Federal Reserve)이 어떤 정책 판단을 내릴지 지켜볼 필요가 있어요.",
+    "중동 긴장 완화 기대가 이어져 유가가 낮게 유지되는지 지켜봐요.",
+    "내년 민주당이 의회를 넘겨받은 뒤 트럼프 대통령과 벌일 예산 갈등을 지켜봐요."
+  ],
+  "stats": {
+    "picked": 19,
+    "kept": 11,
+    "issues": 10
+  }
+}
