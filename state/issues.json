@@ -1,19 +1,12 @@
 {
-  "next_id": 163,
+  "next_id": 167,
   "issues": {
     "i60": {
       "first_seen_at": "2026-12-05T00:59:10+00:00",
       "max_importance": 3,
-      "title_ko": "23/5 거래가 야간 수익 전략 못 없앤다",
-      "last_seen_at": "2026-12-10T01:01:02+00:00",
+      "title_ko": "23/5 야간 거래, 아시아 투자자 중심",
+      "last_seen_at": "2026-12-11T21:53:10+00:00",
       "last_direction": "neutral"
-    },
-    "i71": {
-      "first_seen_at": "2026-12-07T14:16:10+00:00",
-      "max_importance": 4,
-      "title_ko": "테슬라·스페이스X 합병 무산",
-      "last_seen_at": "2026-12-08T19:07:17+00:00",
-      "last_direction": "negative"
     },
     "i74": {
       "first_seen_at": "2026-12-07T14:16:10+00:00",
@@ -50,124 +43,12 @@
       "last_seen_at": "2026-12-11T16:03:33+00:00",
       "last_direction": "neutral"
     },
-    "i85": {
-      "first_seen_at": "2026-12-08T19:07:17+00:00",
-      "max_importance": 4,
-      "title_ko": "미국 10월 무역적자 급증",
-      "last_seen_at": "2026-12-08T19:07:17+00:00",
-      "last_direction": "negative"
-    },
-    "i86": {
-      "first_seen_at": "2026-12-08T19:07:17+00:00",
-      "max_importance": 4,
-      "title_ko": "카타르 가스 유조선 공격, 걸프 리스크",
-      "last_seen_at": "2026-12-08T19:07:17+00:00",
-      "last_direction": "negative"
-    },
     "i87": {
       "first_seen_at": "2026-12-08T19:07:17+00:00",
       "max_importance": 4,
       "title_ko": "정부 셧다운 시 연말 여행 차질 우려",
       "last_seen_at": "2026-12-11T18:50:29+00:00",
       "last_direction": "negative"
-    },
-    "i88": {
-      "first_seen_at": "2026-12-08T19:07:17+00:00",
-      "max_importance": 3,
-      "title_ko": "가치주, 성장주 압도하며 기록적 우위",
-      "last_seen_at": "2026-12-08T19:07:17+00:00",
-      "last_direction": "mixed"
-    },
-    "i89": {
-      "first_seen_at": "2026-12-08T19:07:17+00:00",
-      "max_importance": 3,
-      "title_ko": "JP모건, 급락한 AI 관련 증시 목표 하향",
-      "last_seen_at": "2026-12-08T19:07:17+00:00",
-      "last_direction": "negative"
-    },
-    "i90": {
-      "first_seen_at": "2026-12-08T19:07:17+00:00",
-      "max_importance": 3,
-      "title_ko": "AT&T 전망 후 주가 하락",
-      "last_seen_at": "2026-12-08T19:07:17+00:00",
-      "last_direction": "mixed"
-    },
-    "i91": {
-      "first_seen_at": "2026-12-08T19:07:17+00:00",
-      "max_importance": 3,
-      "title_ko": "스페이스X 보호예수 해제 임박",
-      "last_seen_at": "2026-12-08T19:07:17+00:00",
-      "last_direction": "neutral"
-    },
-    "i92": {
-      "first_seen_at": "2026-12-08T19:07:17+00:00",
-      "max_importance": 3,
-      "title_ko": "미국, 구리 제련소 건설 추진",
-      "last_seen_at": "2026-12-08T19:07:17+00:00",
-      "last_direction": "positive"
-    },
-    "i93": {
-      "first_seen_at": "2026-12-08T19:07:17+00:00",
-      "max_importance": 3,
-      "title_ko": "EEOC, 인종·성별 보고 의무 폐지",
-      "last_seen_at": "2026-12-08T19:07:17+00:00",
-      "last_direction": "neutral"
-    },
-    "i94": {
-      "first_seen_at": "2026-12-08T19:07:17+00:00",
-      "max_importance": 3,
-      "title_ko": "미국 인구 감소와 경제 번영 우려",
-      "last_seen_at": "2026-12-08T19:07:17+00:00",
-      "last_direction": "negative"
-    },
-    "i95": {
-      "first_seen_at": "2026-12-08T19:07:17+00:00",
-      "max_importance": 2,
-      "title_ko": "PIMCO, 인플레이션 정점 통과 전망",
-      "last_seen_at": "2026-12-08T19:07:17+00:00",
-      "last_direction": "positive"
-    },
-    "i96": {
-      "first_seen_at": "2026-12-08T19:07:17+00:00",
-      "max_importance": 2,
-      "title_ko": "MS 사장, AI 규제 강화 촉구",
-      "last_seen_at": "2026-12-08T19:07:17+00:00",
-      "last_direction": "neutral"
-    },
-    "i97": {
-      "first_seen_at": "2026-12-08T19:07:17+00:00",
-      "max_importance": 2,
-      "title_ko": "TD카우언, 아마존 주가 40% 상승 전망",
-      "last_seen_at": "2026-12-08T19:07:17+00:00",
-      "last_direction": "positive"
-    },
-    "i98": {
-      "first_seen_at": "2026-12-08T19:07:17+00:00",
-      "max_importance": 2,
-      "title_ko": "IBM, 美 사이버보안 개편 수혜 기대",
-      "last_seen_at": "2026-12-08T19:07:17+00:00",
-      "last_direction": "positive"
-    },
-    "i99": {
-      "first_seen_at": "2026-12-08T19:07:17+00:00",
-      "max_importance": 2,
-      "title_ko": "중국 전기차, 유럽서 인기 확대",
-      "last_seen_at": "2026-12-08T19:07:17+00:00",
-      "last_direction": "mixed"
-    },
-    "i100": {
-      "first_seen_at": "2026-12-08T19:07:17+00:00",
-      "max_importance": 2,
-      "title_ko": "알로 아토믹스, 원전 대량생산 추진",
-      "last_seen_at": "2026-12-08T19:07:17+00:00",
-      "last_direction": "positive"
-    },
-    "i101": {
-      "first_seen_at": "2026-12-08T19:07:17+00:00",
-      "max_importance": 1,
-      "title_ko": "아마존, 카이 세낫과 다년 계약",
-      "last_seen_at": "2026-12-08T19:07:17+00:00",
-      "last_direction": "neutral"
     },
     "i102": {
       "first_seen_at": "2026-12-09T21:45:38+00:00",
@@ -395,9 +276,9 @@
     },
     "i134": {
       "first_seen_at": "2026-12-10T21:54:06+00:00",
-      "max_importance": 3,
-      "title_ko": "주 정부 실업수당 시스템 사이버 공격",
-      "last_seen_at": "2026-12-10T21:54:06+00:00",
+      "max_importance": 4,
+      "title_ko": "메릴랜드 실업수당 시스템 사이버 공격",
+      "last_seen_at": "2026-12-11T21:53:10+00:00",
       "last_direction": "negative"
     },
     "i135": {
@@ -594,6 +475,34 @@
       "max_importance": 1,
       "title_ko": "AI 공포 속 버핏식 탐욕 투자 조언",
       "last_seen_at": "2026-12-11T18:50:29+00:00",
+      "last_direction": "neutral"
+    },
+    "i163": {
+      "first_seen_at": "2026-12-11T21:53:10+00:00",
+      "max_importance": 4,
+      "title_ko": "10년물 국채금리 12월 급락",
+      "last_seen_at": "2026-12-11T21:53:10+00:00",
+      "last_direction": "mixed"
+    },
+    "i164": {
+      "first_seen_at": "2026-12-11T21:53:10+00:00",
+      "max_importance": 3,
+      "title_ko": "엔비디아 젠슨 황 CEO 거취 논란",
+      "last_seen_at": "2026-12-11T21:53:10+00:00",
+      "last_direction": "negative"
+    },
+    "i165": {
+      "first_seen_at": "2026-12-11T21:53:10+00:00",
+      "max_importance": 3,
+      "title_ko": "릴리 Foundayo, 2형 당뇨병 승인",
+      "last_seen_at": "2026-12-11T21:53:10+00:00",
+      "last_direction": "positive"
+    },
+    "i166": {
+      "first_seen_at": "2026-12-11T21:53:10+00:00",
+      "max_importance": 1,
+      "title_ko": "연준, 퍼스트 뱅코프 신청 승인",
+      "last_seen_at": "2026-12-11T21:53:10+00:00",
       "last_direction": "neutral"
     }
   }
