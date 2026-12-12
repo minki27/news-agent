@@ -1,0 +1,115 @@
+{
+  "id": "2026-12-12T1506Z",
+  "generated_at": "2026-12-12T15:06:42+00:00",
+  "window": {
+    "start": "2026-12-12T01:03:16+00:00",
+    "end": "2026-12-12T15:06:42+00:00",
+    "article_count": 11
+  },
+  "quiet": false,
+  "headline": "이란 전쟁이 에너지 판을 바꿀 수 있다는 분석이 나오고, 데이터센터 수요로 전력 가격이 오르는 가운데 시장 분위기는 중립이에요",
+  "mood": {
+    "label": "중립",
+    "score": 0,
+    "confidence": "low",
+    "change_vs_last": "same",
+    "reasons": [
+      "미국의 무역·칩 규제가 멕시코에 기회가 될 수 있다는 분석이 나와 일부 긍정 요소가 있어요.",
+      "기술주 매도 속에서도 강세를 보이는 시장 영역 3곳이 나타났어요.",
+      "데이터센터 수요로 PJM 전력망의 가격이 급등하고, 이란 전쟁이 에너지 시장에 불확실성을 더하고 있어요."
+    ]
+  },
+  "top_issues": [
+    {
+      "issue_id": "i168",
+      "title": "이란 전쟁이 에너지 질서를 바꿀 수 있다",
+      "status": "new",
+      "what": "이란과의 전쟁으로 전기차와 태양광 패널 등 높은 석유·가스 가격에서 벗어나게 해주는 기술에 대한 투자가 늘었어요. 다만 기사는 연료 가격이 내려가도 이런 흐름이 이어질지는 불확실하다고 해요.",
+      "why_it_matters": "에너지 가격과 관련 기술 투자의 방향이 달라질 수 있어서 미국 경제의 비용 구조에도 영향을 줄 수 있어요.",
+      "sources": [
+        {
+          "id": "77857bf98a31",
+          "outlet": "The New York Times",
+          "title": "Iran War Could Usher in a New Energy World Order",
+          "url": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i170",
+      "title": "PJM 전력망, 데이터센터 수요에 가격 급등",
+      "status": "new",
+      "what": "미국 최대 전력망인 PJM 인터커넥션(PJM Interconnection)이 데이터센터 수요로 부담을 받고 있고, 새 발전원을 충분히 늘리지 못하고 있어요. 그 결과 전력 가격이 급등하고 있어요.",
+      "why_it_matters": "전력 비용이 오르면 가계와 기업의 부담이 커질 수 있어요.",
+      "sources": [
+        {
+          "id": "4de51fe17542",
+          "outlet": "The New York Times",
+          "title": "The Electrical Grid That Couldn’t Stay Current",
+          "url": "https://www.nytimes.com/2026/12/12/business/the-electrical-grid-that-couldnt-stay-current.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i169",
+      "title_ko": "미국 무역·칩 규제, 멕시코에 기회",
+      "title": "미국 무역·칩 규제, 멕시코에 기회",
+      "status": "new",
+      "what": "미국의 새 반도체(칩) 규제와 관세(tariff)가 중국 관련 우려 때문에 동남아시아를 압박하고 있어요. 멕시코는 이를 기회로 삼기를 기대하고 있어요.",
+      "why_it_matters": "미국의 공급망이 어디로 옮겨 가느냐에 따라 무역 흐름이 달라질 수 있어요.",
+      "sources": [
+        {
+          "id": "39456f75d531",
+          "outlet": "The New York Times",
+          "title": "U.S. Trade and Tech Pressure on Asia Could Be Mexico’s Opening",
+          "url": "https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i162",
+      "title": "기술주 매도 속 강세 보이는 3개 영역",
+      "status": "ongoing",
+      "what": "기술주 매도세가 이어지는 가운데 시장의 세 영역이 예상 밖의 강세를 보이고 있어요.",
+      "why_it_matters": "증시 안에서 자금이 어디로 향하는지 보여주는 신호가 될 수 있어요.",
+      "sources": [
+        {
+          "id": "028c705a9c79",
+          "outlet": "MarketWatch",
+          "title": "The next stock-market winners are already revealing themselves. Here’s where to look.",
+          "url": "https://www.marketwatch.com/story/the-next-stock-market-winners-are-already-revealing-themselves-heres-where-to-look-4246d8f4?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i171",
+      "title": "AI가 노동시장 구조를 바꾸고 있다",
+      "status": "new",
+      "what": "AI가 미국에서 대규모 일자리 감소를 일으키지는 않았지만, 채용과 구직 방식, 직원들이 시간을 쓰는 방식은 바꾸고 있다는 데이터가 나왔어요.",
+      "why_it_matters": "일자리 총량이 아니라 일하는 방식이 바뀌고 있어서 노동시장을 볼 때 함께 살펴볼 필요가 있어요.",
+      "sources": [
+        {
+          "id": "5683151c8f76",
+          "outlet": "CNBC",
+          "title": "AI is changing the labor market — even if it’s not killing jobs",
+          "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html"
+        }
+      ]
+    }
+  ],
+  "changes_since_last": "직전 브리핑의 중립 분위기는 유지됐고, 401(k) 접속 장애와 주간 증시 하락 대신 에너지와 전력 가격 이슈가 부각됐어요.",
+  "alert": {
+    "level": "watch",
+    "reason": "데이터센터 수요로 PJM 전력망의 전력 가격이 급등하고 있어 주의해서 볼 필요가 있어요."
+  },
+  "watchlist": [
+    "연료 가격이 내려가도 전기차와 태양광 등에 대한 투자가 이어질지 지켜봐요.",
+    "PJM 전력망이 새 전력원을 늘려 데이터센터 수요를 감당할 수 있을지 살펴봐요.",
+    "기술주 매도 속에서 강세를 보이는 영역이 계속 이어질지 지켜봐요."
+  ],
+  "stats": {
+    "picked": 11,
+    "kept": 7,
+    "issues": 7
+  }
+}
