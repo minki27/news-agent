@@ -1,0 +1,99 @@
+{
+  "id": "2026-12-13T1550Z",
+  "generated_at": "2026-12-13T15:50:27+00:00",
+  "window": {
+    "start": "2026-12-13T09:50:22+00:00",
+    "end": "2026-12-13T15:50:27+00:00",
+    "article_count": 8
+  },
+  "quiet": false,
+  "headline": "마이크론 실적 발표를 앞두고 반도체 기대가 커지지만, 연준의 긴축이 성장을 누를 수 있다는 우려도 함께 나와요",
+  "mood": {
+    "label": "중립",
+    "score": 0,
+    "confidence": "low",
+    "change_vs_last": "same",
+    "reasons": [
+      "마이크론(Micron)이 올해 S&P 500 지수 이익 성장률 1위 자리를 엔비디아(Nvidia)에게서 넘겨받을 수 있다는 기대가 있어요.",
+      "연준(Federal Reserve)의 긴축 정책이 성장을 짓누를 수 있다는 우려가 있고, 일부 지표에서 이미 경고 신호가 나타나고 있어요.",
+      "노동부의 새 규칙과 엔비디아 AI 칩 밀반출 논란처럼 기회와 위험이 섞인 소식도 함께 나왔어요."
+    ]
+  },
+  "top_issues": [
+    {
+      "issue_id": "i175",
+      "title": "연준 긴축 우려, 성장 둔화 신호",
+      "status": "new",
+      "what": "금융시장이 미국 경제의 버티는 힘에 대해 여러 경고 신호를 보내고 있어요. 연준이 정책을 더 조이면 경제 성장이 막힐 수 있다는 우려가 커지고 있어요.",
+      "why_it_matters": "긴축 정책은 대출 비용을 높여 기업 투자와 소비를 위축시킬 수 있어서 미국 경제 전반의 흐름에 영향을 줘요.",
+      "sources": [
+        {
+          "id": "4e060b779163",
+          "outlet": "MarketWatch",
+          "title": "Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening.",
+          "url": "https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i174",
+      "title": "마이크론 실적 발표 앞두고 기대 고조",
+      "status": "new",
+      "what": "마이크론(Micron)이 목요일에 분기 실적을 발표해요. 메모리 반도체 공급이 빠듯한 상황이 이어지는 가운데, 올해 S&P 500 지수에서 이익 성장률 1위가 엔비디아(Nvidia)에서 마이크론으로 바뀔 수 있다는 전망이 나와요.",
+      "why_it_matters": "이번 실적은 메모리 반도체 업황과 AI 관련 기업의 이익 흐름을 가늠하는 시험대가 될 수 있어요.",
+      "sources": [
+        {
+          "id": "e22dce029719",
+          "outlet": "MarketWatch",
+          "title": "Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week.",
+          "url": "https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i176",
+      "title": "노동부 새 규칙, 401(k)에 암호화폐 허용",
+      "status": "new",
+      "what": "미국 노동부(Department of Labor)가 위험도가 높은 사모 자산이 퇴직연금 계좌에 들어오지 못하게 막던 안전장치를 낮췄어요. 이에 따라 암호화폐와 사모펀드(private equity)가 401(k)에 포함될 수 있어요.",
+      "why_it_matters": "퇴직연금 투자 선택지는 넓어지지만, 그만큼 위험 자산에 노출될 가능성도 커져요.",
+      "sources": [
+        {
+          "id": "aa1619366238",
+          "outlet": "NPR",
+          "title": "Crypto and private equity could come to your 401(k) under new Labor Department rule",
+          "url": "https://www.npr.org/2026/12/13/nx-s1-6069511/crypto-and-private-equity-could-come-to-your-401k-under-new-labor-department-rule"
+        }
+      ]
+    },
+    {
+      "issue_id": "i164",
+      "title": "라이몬도, 엔비디아 AI 칩 밀반출 논란 비판",
+      "status": "ongoing",
+      "what": "바이든 행정부에서 상무장관을 지낸 지나 라이몬도(Gina Raimondo)가 엔비디아 스캔들과 AI 칩 밀반출 문제를 두고 미국이 AI 주도권을 위험에 빠뜨리고 있다고 비판했어요.",
+      "why_it_matters": "AI 칩 관리가 느슨하다는 지적은 미국의 AI 기술 우위와 관련 기업들에 대한 평가에 영향을 줄 수 있어요.",
+      "sources": [
+        {
+          "id": "320752137256",
+          "outlet": "NPR",
+          "title": "Former Commerce Secretary says U.S. is risking its AI lead over Nvidia",
+          "url": "https://www.npr.org/2026/12/13/nx-s1-6071941/former-commerce-secretary-says-u-s-is-risking-its-ai-lead-over-nvidia"
+        }
+      ]
+    }
+  ],
+  "changes_since_last": "직전 브리핑의 이란 전쟁과 전력 가격 이슈 대신, 이번에는 마이크론 실적 기대와 연준 긴축 우려가 부각됐고 분위기는 중립으로 같아요.",
+  "alert": {
+    "level": "watch",
+    "reason": "연준 긴축이 성장을 둔화시킬 수 있다는 경고 신호가 시장에서 나오고 있어 주의해서 볼 필요가 있어요."
+  },
+  "watchlist": [
+    "목요일에 나오는 마이크론의 분기 실적과 메모리 반도체 공급 상황",
+    "연준의 긴축 정책이 성장 지표에 미치는 영향",
+    "노동부 새 규칙에 따라 401(k)에 암호화폐와 사모펀드가 실제로 도입되는 과정"
+  ],
+  "stats": {
+    "picked": 8,
+    "kept": 5,
+    "issues": 5
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "next_id": 174,
+  "next_id": 178,
   "issues": {
     "i60": {
       "first_seen_at": "2026-12-05T00:59:10+00:00",
@@ -8,33 +8,12 @@
       "last_seen_at": "2026-12-11T21:53:10+00:00",
       "last_direction": "neutral"
     },
-    "i74": {
-      "first_seen_at": "2026-12-07T14:16:10+00:00",
-      "max_importance": 3,
-      "title_ko": "코인베이스 CFO, 비트코인 암호화 우려 일축",
-      "last_seen_at": "2026-12-10T01:01:02+00:00",
-      "last_direction": "neutral"
-    },
-    "i75": {
-      "first_seen_at": "2026-12-07T14:16:10+00:00",
-      "max_importance": 3,
-      "title_ko": "마이크론, 급락 후 S&P500 상승 주도",
-      "last_seen_at": "2026-12-09T21:45:38+00:00",
-      "last_direction": "positive"
-    },
     "i80": {
       "first_seen_at": "2026-12-07T15:59:18+00:00",
       "max_importance": 4,
       "title_ko": "엔비디아 시총 1조 달러 증발, 황 복귀 이득 반납",
       "last_seen_at": "2026-12-11T00:57:25+00:00",
       "last_direction": "negative"
-    },
-    "i83": {
-      "first_seen_at": "2026-12-08T19:07:17+00:00",
-      "max_importance": 5,
-      "title_ko": "연준 인상 경고에도 증시 막판 반등",
-      "last_seen_at": "2026-12-10T01:01:02+00:00",
-      "last_direction": "mixed"
     },
     "i84": {
       "first_seen_at": "2026-12-08T19:07:17+00:00",
@@ -57,20 +36,6 @@
       "last_seen_at": "2026-12-11T12:59:40+00:00",
       "last_direction": "negative"
     },
-    "i103": {
-      "first_seen_at": "2026-12-09T21:45:38+00:00",
-      "max_importance": 4,
-      "title_ko": "트럼프의 연준 금리 인하 압박",
-      "last_seen_at": "2026-12-09T21:45:38+00:00",
-      "last_direction": "mixed"
-    },
-    "i104": {
-      "first_seen_at": "2026-12-09T21:45:38+00:00",
-      "max_importance": 4,
-      "title_ko": "11월 주택 판매 2010년 이후 최저",
-      "last_seen_at": "2026-12-09T21:45:38+00:00",
-      "last_direction": "negative"
-    },
     "i105": {
       "first_seen_at": "2026-12-09T21:45:38+00:00",
       "max_importance": 5,
@@ -78,159 +43,12 @@
       "last_seen_at": "2026-12-11T12:59:40+00:00",
       "last_direction": "neutral"
     },
-    "i106": {
-      "first_seen_at": "2026-12-09T21:45:38+00:00",
-      "max_importance": 4,
-      "title_ko": "MS 주가 2월 이후 최악의 하락",
-      "last_seen_at": "2026-12-09T21:45:38+00:00",
-      "last_direction": "negative"
-    },
-    "i107": {
-      "first_seen_at": "2026-12-09T21:45:38+00:00",
-      "max_importance": 3,
-      "title_ko": "은행주 하락이 보내는 경기 경고",
-      "last_seen_at": "2026-12-09T21:45:38+00:00",
-      "last_direction": "negative"
-    },
-    "i108": {
-      "first_seen_at": "2026-12-09T21:45:38+00:00",
-      "max_importance": 3,
-      "title_ko": "하원, 중국산 차량 판매 금지법 통과",
-      "last_seen_at": "2026-12-09T21:45:38+00:00",
-      "last_direction": "mixed"
-    },
-    "i109": {
-      "first_seen_at": "2026-12-09T21:45:38+00:00",
-      "max_importance": 3,
-      "title_ko": "펫코, 인플레로 반려동물 진료 감소",
-      "last_seen_at": "2026-12-09T21:45:38+00:00",
-      "last_direction": "negative"
-    },
-    "i110": {
-      "first_seen_at": "2026-12-09T21:45:38+00:00",
-      "max_importance": 3,
-      "title_ko": "펩시코, 미국 경영진 개편·공급망 통합 중단",
-      "last_seen_at": "2026-12-09T21:45:38+00:00",
-      "last_direction": "mixed"
-    },
     "i111": {
       "first_seen_at": "2026-12-09T21:45:38+00:00",
       "max_importance": 3,
       "title_ko": "미국 대마 THC 제한 시행, 사재기 확산",
       "last_seen_at": "2026-12-11T18:50:29+00:00",
       "last_direction": "negative"
-    },
-    "i112": {
-      "first_seen_at": "2026-12-09T21:45:38+00:00",
-      "max_importance": 2,
-      "title_ko": "러시아 정유 거점, 인도발 연료 역수출",
-      "last_seen_at": "2026-12-09T21:45:38+00:00",
-      "last_direction": "neutral"
-    },
-    "i113": {
-      "first_seen_at": "2026-12-09T21:45:38+00:00",
-      "max_importance": 2,
-      "title_ko": "방산 스타트업 암카, 9.6억 달러 유치",
-      "last_seen_at": "2026-12-09T21:45:38+00:00",
-      "last_direction": "positive"
-    },
-    "i114": {
-      "first_seen_at": "2026-12-09T21:45:38+00:00",
-      "max_importance": 2,
-      "title_ko": "리비안, 핸즈프리 주행 시스템 공개",
-      "last_seen_at": "2026-12-09T21:45:38+00:00",
-      "last_direction": "positive"
-    },
-    "i115": {
-      "first_seen_at": "2026-12-09T21:45:38+00:00",
-      "max_importance": 2,
-      "title_ko": "마드리갈, 경쟁사 임상 지연에 주가 상승",
-      "last_seen_at": "2026-12-09T21:45:38+00:00",
-      "last_direction": "positive"
-    },
-    "i116": {
-      "first_seen_at": "2026-12-09T21:45:38+00:00",
-      "max_importance": 1,
-      "title_ko": "사우스웨스트, 덴버에 미국 최대 라운지",
-      "last_seen_at": "2026-12-09T21:45:38+00:00",
-      "last_direction": "neutral"
-    },
-    "i117": {
-      "first_seen_at": "2026-12-10T01:01:02+00:00",
-      "max_importance": 3,
-      "title_ko": "농무부, JBS·내셔널비프 조사 착수",
-      "last_seen_at": "2026-12-10T01:01:02+00:00",
-      "last_direction": "negative"
-    },
-    "i118": {
-      "first_seen_at": "2026-12-10T01:01:02+00:00",
-      "max_importance": 2,
-      "title_ko": "젠슨 황 보수 1달러로 삭감",
-      "last_seen_at": "2026-12-10T01:01:02+00:00",
-      "last_direction": "neutral"
-    },
-    "i119": {
-      "first_seen_at": "2026-12-10T12:50:35+00:00",
-      "max_importance": 4,
-      "title_ko": "11월 민간 고용 7만6천 명 증가",
-      "last_seen_at": "2026-12-10T12:50:35+00:00",
-      "last_direction": "neutral"
-    },
-    "i120": {
-      "first_seen_at": "2026-12-10T12:50:35+00:00",
-      "max_importance": 3,
-      "title_ko": "11월 소매판매 18개월 최저 증가율",
-      "last_seen_at": "2026-12-10T12:50:35+00:00",
-      "last_direction": "mixed"
-    },
-    "i121": {
-      "first_seen_at": "2026-12-10T12:50:35+00:00",
-      "max_importance": 3,
-      "title_ko": "메이시스 주가 15% 급락",
-      "last_seen_at": "2026-12-10T12:50:35+00:00",
-      "last_direction": "mixed"
-    },
-    "i122": {
-      "first_seen_at": "2026-12-10T12:50:35+00:00",
-      "max_importance": 3,
-      "title_ko": "엔비디아 지원 Nscale, 데이터센터 공사 중단",
-      "last_seen_at": "2026-12-10T12:50:35+00:00",
-      "last_direction": "negative"
-    },
-    "i123": {
-      "first_seen_at": "2026-12-10T12:50:35+00:00",
-      "max_importance": 3,
-      "title_ko": "금, 최고가서 3분의 1 급락 후 반등 전망",
-      "last_seen_at": "2026-12-10T12:50:35+00:00",
-      "last_direction": "mixed"
-    },
-    "i124": {
-      "first_seen_at": "2026-12-10T12:50:35+00:00",
-      "max_importance": 2,
-      "title_ko": "AI로 신입 일자리 감소, GDP 110억 달러 타격",
-      "last_seen_at": "2026-12-10T12:50:35+00:00",
-      "last_direction": "negative"
-    },
-    "i125": {
-      "first_seen_at": "2026-12-10T12:50:35+00:00",
-      "max_importance": 2,
-      "title_ko": "2032년까지 전 세계 일자리 8900만 개 순증",
-      "last_seen_at": "2026-12-10T12:50:35+00:00",
-      "last_direction": "mixed"
-    },
-    "i126": {
-      "first_seen_at": "2026-12-10T12:50:35+00:00",
-      "max_importance": 2,
-      "title_ko": "도어대시·인스타카트 합병에 엇갈린 반응",
-      "last_seen_at": "2026-12-10T12:50:35+00:00",
-      "last_direction": "mixed"
-    },
-    "i127": {
-      "first_seen_at": "2026-12-10T12:50:35+00:00",
-      "max_importance": 1,
-      "title_ko": "경제 통계 측정 도구 개선 추진",
-      "last_seen_at": "2026-12-10T12:50:35+00:00",
-      "last_direction": "positive"
     },
     "i128": {
       "first_seen_at": "2026-12-10T15:50:39+00:00",
@@ -487,8 +305,8 @@
     "i164": {
       "first_seen_at": "2026-12-11T21:53:10+00:00",
       "max_importance": 3,
-      "title_ko": "엔비디아 젠슨 황 CEO 거취 논란",
-      "last_seen_at": "2026-12-11T21:53:10+00:00",
+      "title_ko": "라이몬도, 엔비디아 AI 칩 밀반출 논란 비판",
+      "last_seen_at": "2026-12-13T15:50:27+00:00",
       "last_direction": "negative"
     },
     "i165": {
@@ -553,6 +371,34 @@
       "title_ko": "호화 회사 송년 파티, 다시 부활",
       "last_seen_at": "2026-12-12T15:06:42+00:00",
       "last_direction": "positive"
+    },
+    "i174": {
+      "first_seen_at": "2026-12-13T15:50:27+00:00",
+      "max_importance": 4,
+      "title_ko": "마이크론 실적 발표 앞두고 기대 고조",
+      "last_seen_at": "2026-12-13T15:50:27+00:00",
+      "last_direction": "positive"
+    },
+    "i175": {
+      "first_seen_at": "2026-12-13T15:50:27+00:00",
+      "max_importance": 4,
+      "title_ko": "연준 긴축 우려, 성장 둔화 신호",
+      "last_seen_at": "2026-12-13T15:50:27+00:00",
+      "last_direction": "negative"
+    },
+    "i176": {
+      "first_seen_at": "2026-12-13T15:50:27+00:00",
+      "max_importance": 3,
+      "title_ko": "노동부 새 규칙, 401(k)에 암호화폐 허용",
+      "last_seen_at": "2026-12-13T15:50:27+00:00",
+      "last_direction": "mixed"
+    },
+    "i177": {
+      "first_seen_at": "2026-12-13T15:50:27+00:00",
+      "max_importance": 2,
+      "title_ko": "마그넘 CEO, GLP-1 시대 아이스크림 수요",
+      "last_seen_at": "2026-12-13T15:50:27+00:00",
+      "last_direction": "neutral"
     }
   }
 }
