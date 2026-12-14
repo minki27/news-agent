@@ -1,5 +1,5 @@
 {
-  "next_id": 178,
+  "next_id": 193,
   "issues": {
     "i60": {
       "first_seen_at": "2026-12-05T00:59:10+00:00",
@@ -7,13 +7,6 @@
       "title_ko": "23/5 야간 거래, 아시아 투자자 중심",
       "last_seen_at": "2026-12-11T21:53:10+00:00",
       "last_direction": "neutral"
-    },
-    "i80": {
-      "first_seen_at": "2026-12-07T15:59:18+00:00",
-      "max_importance": 4,
-      "title_ko": "엔비디아 시총 1조 달러 증발, 황 복귀 이득 반납",
-      "last_seen_at": "2026-12-11T00:57:25+00:00",
-      "last_direction": "negative"
     },
     "i84": {
       "first_seen_at": "2026-12-08T19:07:17+00:00",
@@ -29,67 +22,11 @@
       "last_seen_at": "2026-12-11T18:50:29+00:00",
       "last_direction": "negative"
     },
-    "i102": {
-      "first_seen_at": "2026-12-09T21:45:38+00:00",
-      "max_importance": 5,
-      "title_ko": "매수 파업 속 S&P500 종목 29개만 상승",
-      "last_seen_at": "2026-12-11T12:59:40+00:00",
-      "last_direction": "negative"
-    },
-    "i105": {
-      "first_seen_at": "2026-12-09T21:45:38+00:00",
-      "max_importance": 5,
-      "title_ko": "경제학자가 본 소비자물가지수 보고서",
-      "last_seen_at": "2026-12-11T12:59:40+00:00",
-      "last_direction": "neutral"
-    },
     "i111": {
       "first_seen_at": "2026-12-09T21:45:38+00:00",
       "max_importance": 3,
       "title_ko": "미국 대마 THC 제한 시행, 사재기 확산",
       "last_seen_at": "2026-12-11T18:50:29+00:00",
-      "last_direction": "negative"
-    },
-    "i128": {
-      "first_seen_at": "2026-12-10T15:50:39+00:00",
-      "max_importance": 4,
-      "title_ko": "트럼프, 연준 회의 앞서 워시와 통화",
-      "last_seen_at": "2026-12-11T00:57:25+00:00",
-      "last_direction": "neutral"
-    },
-    "i129": {
-      "first_seen_at": "2026-12-10T15:50:39+00:00",
-      "max_importance": 2,
-      "title_ko": "마세라티 회생안, 중국 제휴·신차 포함",
-      "last_seen_at": "2026-12-10T15:50:39+00:00",
-      "last_direction": "neutral"
-    },
-    "i130": {
-      "first_seen_at": "2026-12-10T15:50:39+00:00",
-      "max_importance": 2,
-      "title_ko": "세계 억만장자 3천 명 돌파, 재산 19.7조 달러",
-      "last_seen_at": "2026-12-10T15:50:39+00:00",
-      "last_direction": "neutral"
-    },
-    "i131": {
-      "first_seen_at": "2026-12-10T21:54:06+00:00",
-      "max_importance": 4,
-      "title_ko": "연준, 은행 자본 규제 완화 확정",
-      "last_seen_at": "2026-12-10T21:54:06+00:00",
-      "last_direction": "mixed"
-    },
-    "i132": {
-      "first_seen_at": "2026-12-10T21:54:06+00:00",
-      "max_importance": 4,
-      "title_ko": "11월 재정적자 전년 대비 28% 증가",
-      "last_seen_at": "2026-12-10T21:54:06+00:00",
-      "last_direction": "negative"
-    },
-    "i133": {
-      "first_seen_at": "2026-12-10T21:54:06+00:00",
-      "max_importance": 3,
-      "title_ko": "캐터필러 주가 6월 고점 대비 반토막",
-      "last_seen_at": "2026-12-10T21:54:06+00:00",
       "last_direction": "negative"
     },
     "i134": {
@@ -99,75 +36,12 @@
       "last_seen_at": "2026-12-11T21:53:10+00:00",
       "last_direction": "negative"
     },
-    "i135": {
-      "first_seen_at": "2026-12-10T21:54:06+00:00",
-      "max_importance": 2,
-      "title_ko": "트럼프미디어 핵융합 합병 표결 앞두고",
-      "last_seen_at": "2026-12-10T21:54:06+00:00",
-      "last_direction": "neutral"
-    },
-    "i136": {
-      "first_seen_at": "2026-12-10T21:54:06+00:00",
-      "max_importance": 2,
-      "title_ko": "에디슨 인터내셔널 CEO 퇴임",
-      "last_seen_at": "2026-12-10T21:54:06+00:00",
-      "last_direction": "neutral"
-    },
-    "i137": {
-      "first_seen_at": "2026-12-10T21:54:06+00:00",
-      "max_importance": 2,
-      "title_ko": "미시간 자동차 산업, 중국·남부에 압박",
-      "last_seen_at": "2026-12-10T21:54:06+00:00",
-      "last_direction": "negative"
-    },
-    "i138": {
-      "first_seen_at": "2026-12-10T21:54:06+00:00",
-      "max_importance": 2,
-      "title_ko": "도요타, 2027년 RAV4 미국 판매 신기록 전망",
-      "last_seen_at": "2026-12-10T21:54:06+00:00",
-      "last_direction": "positive"
-    },
-    "i139": {
-      "first_seen_at": "2026-12-10T21:54:06+00:00",
-      "max_importance": 2,
-      "title_ko": "빅토리아 시크릿, 아도어미 브랜드 정리",
-      "last_seen_at": "2026-12-10T21:54:06+00:00",
-      "last_direction": "neutral"
-    },
-    "i140": {
-      "first_seen_at": "2026-12-10T21:54:06+00:00",
-      "max_importance": 1,
-      "title_ko": "호건러벨스·카힐 로펌 합병",
-      "last_seen_at": "2026-12-10T21:54:06+00:00",
-      "last_direction": "neutral"
-    },
     "i141": {
       "first_seen_at": "2026-12-11T00:57:25+00:00",
       "max_importance": 5,
       "title_ko": "11월 고용 6천 명 감소, 연준 고민 커져",
       "last_seen_at": "2026-12-11T16:03:33+00:00",
       "last_direction": "negative"
-    },
-    "i142": {
-      "first_seen_at": "2026-12-11T00:57:25+00:00",
-      "max_importance": 3,
-      "title_ko": "게임스톱 주식 수 2배 확대 제안에 13% 급락",
-      "last_seen_at": "2026-12-11T00:57:25+00:00",
-      "last_direction": "negative"
-    },
-    "i143": {
-      "first_seen_at": "2026-12-11T00:57:25+00:00",
-      "max_importance": 3,
-      "title_ko": "코스트코, 관세 환급금으로 가격 인하",
-      "last_seen_at": "2026-12-11T00:57:25+00:00",
-      "last_direction": "mixed"
-    },
-    "i144": {
-      "first_seen_at": "2026-12-11T00:57:25+00:00",
-      "max_importance": 2,
-      "title_ko": "유튜브, 4억 1,500만 달러에 오스카 중계",
-      "last_seen_at": "2026-12-11T00:57:25+00:00",
-      "last_direction": "neutral"
     },
     "i145": {
       "first_seen_at": "2026-12-11T12:59:40+00:00",
@@ -176,40 +50,12 @@
       "last_seen_at": "2026-12-11T23:57:10+00:00",
       "last_direction": "negative"
     },
-    "i146": {
-      "first_seen_at": "2026-12-11T12:59:40+00:00",
-      "max_importance": 3,
-      "title_ko": "미국의 쿠바 봉쇄, 석유 수입 1년째 차단",
-      "last_seen_at": "2026-12-11T12:59:40+00:00",
-      "last_direction": "negative"
-    },
     "i147": {
       "first_seen_at": "2026-12-11T12:59:40+00:00",
       "max_importance": 3,
       "title_ko": "인허가 신규 법, 송전선·파이프라인 늘린다",
       "last_seen_at": "2026-12-11T16:03:33+00:00",
       "last_direction": "positive"
-    },
-    "i148": {
-      "first_seen_at": "2026-12-11T12:59:40+00:00",
-      "max_importance": 2,
-      "title_ko": "소매업체 다변화로 라스트마일 배송사 성장",
-      "last_seen_at": "2026-12-11T12:59:40+00:00",
-      "last_direction": "positive"
-    },
-    "i149": {
-      "first_seen_at": "2026-12-11T12:59:40+00:00",
-      "max_importance": 2,
-      "title_ko": "1929년 대공황 교훈과 오늘의 불확실성",
-      "last_seen_at": "2026-12-11T12:59:40+00:00",
-      "last_direction": "neutral"
-    },
-    "i150": {
-      "first_seen_at": "2026-12-11T12:59:40+00:00",
-      "max_importance": 2,
-      "title_ko": "유럽 우주 기업 연합, 우주 경쟁 격차 좁힌다",
-      "last_seen_at": "2026-12-11T12:59:40+00:00",
-      "last_direction": "neutral"
     },
     "i151": {
       "first_seen_at": "2026-12-11T16:03:33+00:00",
@@ -262,9 +108,9 @@
     },
     "i158": {
       "first_seen_at": "2026-12-11T18:50:29+00:00",
-      "max_importance": 3,
-      "title_ko": "쿡 연준 이사 조사 청문회 우려",
-      "last_seen_at": "2026-12-11T18:50:29+00:00",
+      "max_importance": 4,
+      "title_ko": "쿡 연준 이사 청문회, DOJ 사건 없음",
+      "last_seen_at": "2026-12-14T14:56:04+00:00",
       "last_direction": "negative"
     },
     "i159": {
@@ -381,9 +227,9 @@
     },
     "i175": {
       "first_seen_at": "2026-12-13T15:50:27+00:00",
-      "max_importance": 4,
-      "title_ko": "연준 긴축 우려, 성장 둔화 신호",
-      "last_seen_at": "2026-12-13T15:50:27+00:00",
+      "max_importance": 5,
+      "title_ko": "연준 금리 인상 앞두고 2027 속도 논쟁",
+      "last_seen_at": "2026-12-14T14:56:04+00:00",
       "last_direction": "negative"
     },
     "i176": {
@@ -399,6 +245,111 @@
       "title_ko": "마그넘 CEO, GLP-1 시대 아이스크림 수요",
       "last_seen_at": "2026-12-13T15:50:27+00:00",
       "last_direction": "neutral"
+    },
+    "i178": {
+      "first_seen_at": "2026-12-14T14:56:04+00:00",
+      "max_importance": 4,
+      "title_ko": "12월 증시 부진, 나스닥 약세 신호",
+      "last_seen_at": "2026-12-14T14:56:04+00:00",
+      "last_direction": "negative"
+    },
+    "i179": {
+      "first_seen_at": "2026-12-14T14:56:04+00:00",
+      "max_importance": 4,
+      "title_ko": "G20 앞두고 관세·미중 회담 관심",
+      "last_seen_at": "2026-12-14T14:56:04+00:00",
+      "last_direction": "negative"
+    },
+    "i180": {
+      "first_seen_at": "2026-12-14T14:56:04+00:00",
+      "max_importance": 3,
+      "title_ko": "AI 인프라 투자 정점·네오클라우드 우려",
+      "last_seen_at": "2026-12-14T14:56:04+00:00",
+      "last_direction": "negative"
+    },
+    "i181": {
+      "first_seen_at": "2026-12-14T14:56:04+00:00",
+      "max_importance": 3,
+      "title_ko": "뇌졸중 예방 신약 실패, 제약주 급락",
+      "last_seen_at": "2026-12-14T14:56:04+00:00",
+      "last_direction": "negative"
+    },
+    "i182": {
+      "first_seen_at": "2026-12-14T14:56:04+00:00",
+      "max_importance": 3,
+      "title_ko": "릴리 차세대 비만약, 젭바운드 능가",
+      "last_seen_at": "2026-12-14T14:56:04+00:00",
+      "last_direction": "positive"
+    },
+    "i183": {
+      "first_seen_at": "2026-12-14T14:56:04+00:00",
+      "max_importance": 3,
+      "title_ko": "앤트로픽 IPO 후 은행들 매수 의견",
+      "last_seen_at": "2026-12-14T14:56:04+00:00",
+      "last_direction": "positive"
+    },
+    "i184": {
+      "first_seen_at": "2026-12-14T14:56:04+00:00",
+      "max_importance": 3,
+      "title_ko": "BP, 북해 사업 36억 달러에 매각",
+      "last_seen_at": "2026-12-14T14:56:04+00:00",
+      "last_direction": "neutral"
+    },
+    "i185": {
+      "first_seen_at": "2026-12-14T14:56:04+00:00",
+      "max_importance": 3,
+      "title_ko": "마이크로소프트 애저 장애 재발",
+      "last_seen_at": "2026-12-14T14:56:04+00:00",
+      "last_direction": "negative"
+    },
+    "i186": {
+      "first_seen_at": "2026-12-14T14:56:04+00:00",
+      "max_importance": 2,
+      "title_ko": "오펜하이머, S&P500 21% 상승 전망",
+      "last_seen_at": "2026-12-14T14:56:04+00:00",
+      "last_direction": "positive"
+    },
+    "i187": {
+      "first_seen_at": "2026-12-14T14:56:04+00:00",
+      "max_importance": 2,
+      "title_ko": "인도 11월 소비자물가 6.17%",
+      "last_seen_at": "2026-12-14T14:56:04+00:00",
+      "last_direction": "neutral"
+    },
+    "i188": {
+      "first_seen_at": "2026-12-14T14:56:04+00:00",
+      "max_importance": 2,
+      "title_ko": "에이크먼, 엔비디아 대신 다른 빅테크 선호",
+      "last_seen_at": "2026-12-14T14:56:04+00:00",
+      "last_direction": "neutral"
+    },
+    "i189": {
+      "first_seen_at": "2026-12-14T14:56:04+00:00",
+      "max_importance": 2,
+      "title_ko": "반도체가 미국의 최대 무기가 된 배경",
+      "last_seen_at": "2026-12-14T14:56:04+00:00",
+      "last_direction": "neutral"
+    },
+    "i190": {
+      "first_seen_at": "2026-12-14T14:56:04+00:00",
+      "max_importance": 2,
+      "title_ko": "비상장 스타트업 투자, 부유층만 접근",
+      "last_seen_at": "2026-12-14T14:56:04+00:00",
+      "last_direction": "neutral"
+    },
+    "i191": {
+      "first_seen_at": "2026-12-14T14:56:04+00:00",
+      "max_importance": 2,
+      "title_ko": "시러큐스 몰 채권 AAA 등급분 전액 손실",
+      "last_seen_at": "2026-12-14T14:56:04+00:00",
+      "last_direction": "negative"
+    },
+    "i192": {
+      "first_seen_at": "2026-12-14T14:56:04+00:00",
+      "max_importance": 1,
+      "title_ko": "AI로 주택 인허가 지연 해소 시도",
+      "last_seen_at": "2026-12-14T14:56:04+00:00",
+      "last_direction": "positive"
     }
   }
 }

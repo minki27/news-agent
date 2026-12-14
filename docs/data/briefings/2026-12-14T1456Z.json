@@ -1,0 +1,150 @@
+{
+  "id": "2026-12-14T1456Z",
+  "generated_at": "2026-12-14T14:56:04+00:00",
+  "window": {
+    "start": "2026-12-14T06:50:27+00:00",
+    "end": "2026-12-14T14:56:04+00:00",
+    "article_count": 26
+  },
+  "quiet": false,
+  "headline": "연준이 금리 인상을 앞두고 12월 증시가 2018년 이후 가장 부진하게 출발해 시장 분위기가 무거워졌어요",
+  "mood": {
+    "label": "다소 비관",
+    "score": -1,
+    "confidence": "medium",
+    "change_vs_last": "worse",
+    "reasons": [
+      "연준(Federal Reserve)이 다시 금리 인상을 준비하는 가운데 2027년 인상 속도를 둘러싼 논쟁이 깊어지고 있어요.",
+      "12월 증시가 2018년 이후 가장 부진하게 출발했고, 나스닥(Nasdaq) 약세 신호와 대형 펀드의 이탈이 보도됐어요.",
+      "G20 정상회의를 앞두고 관세 확대 우려가 커졌고, 릴리 비만약과 앤트로픽 IPO 호평 같은 호재는 이를 상쇄하기에 비중이 작아요."
+    ]
+  },
+  "top_issues": [
+    {
+      "issue_id": "i175",
+      "title": "연준 금리 인상 앞두고 2027년 속도 논쟁",
+      "status": "ongoing",
+      "what": "케빈 워시(Kevin M. Warsh) 연준 의장이 정책 선호를 잘 밝히지 않아 물가를 잡으려는 연준의 전략을 둘러싼 불확실성이 커지고 있어요. 한편 모건스탠리(Morgan Stanley)의 마이크 윌슨(Mike Wilson)은 2년물 금리 하락 등을 근거로 연준의 매파적(긴축을 선호하는) 기대가 정점일 수 있다고 봤어요.",
+      "why_it_matters": "금리 인상 속도에 따라 대출 비용과 주식시장의 방향이 달라질 수 있어서 시장이 연준의 신호에 민감해요.",
+      "sources": [
+        {
+          "id": "c89acc35ac4e",
+          "outlet": "The New York Times",
+          "title": "As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace",
+          "url": "https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html"
+        },
+        {
+          "id": "5e395638996b",
+          "outlet": "MarketWatch",
+          "title": "Morgan Stanley strategist says peak hawkishness is serving up a second ‘fat pitch’ for stocks",
+          "url": "https://www.marketwatch.com/story/morgan-stanley-strategist-says-peak-hawkishness-is-serving-up-a-second-fat-pitch-for-stocks-e6f6bc9e?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i158",
+      "title": "쿡 연준 이사 청문회, DOJ 사건 없음",
+      "status": "ongoing",
+      "what": "트럼프 대통령이 근거가 입증되지 않은 주택담보대출 사기 의혹을 이유로 해임하려는 리사 쿡(Lisa D. Cook) 연준 이사에 대해 비공개 청문회가 열려요. CNBC에 따르면 법무부(Department of Justice, DOJ)는 청문회에 나오지만 쿡 이사에 대한 사건은 진행하고 있지 않아요.",
+      "why_it_matters": "연준 이사 해임 시도가 이어지면 연준이 정치적 압력에서 독립적으로 움직일 수 있는지를 둘러싼 불확실성이 계속돼요.",
+      "sources": [
+        {
+          "id": "a9c5fbdd1a7e",
+          "outlet": "The New York Times",
+          "title": "Lisa Cook, Fed Governor Targeted by Trump, to Face Fresh Scrutiny in Closed-Door Hearing",
+          "url": "https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html"
+        },
+        {
+          "id": "ce9a9e669747",
+          "outlet": "CNBC",
+          "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
+          "url": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i178",
+      "title": "12월 증시 부진, 나스닥 약세 신호",
+      "status": "new",
+      "what": "증시가 2018년 이후 가장 부진한 12월 출발을 보였어요. 나스닥-100 지수에서는 1990년 이후 네 차례의 약세장(bear market, 주가가 고점 대비 크게 떨어지는 시기)에서만 나타난 패턴이 보도됐고, 대형 펀드들이 미국 주식에서 물러나고 있다고 해요.",
+      "why_it_matters": "주식시장의 내부 체력이 약해지고 있다는 신호여서 투자 심리가 더 위축될 수 있어요. 기사에 따르면 곧 7조 7천억 달러 규모의 옵션 만기 이벤트도 앞두고 있어요.",
+      "sources": [
+        {
+          "id": "8d9d1c4f3e22",
+          "outlet": "MarketWatch",
+          "title": "A rare Nasdaq-100 pattern has only flashed in four bear markets since 1990 — and now even Apple is showing signs of breakdown",
+          "url": "https://www.marketwatch.com/story/a-rare-nasdaq-100-pattern-has-only-flashed-in-four-bear-markets-since-1990-and-now-even-apple-is-showing-signs-of-breakdown-f65bc1f4?mod=mw_rss_topstories"
+        },
+        {
+          "id": "881dfc49b701",
+          "outlet": "MarketWatch",
+          "title": "Stocks are off to their worst December start since 2018. Now comes Oracle.",
+          "url": "https://www.marketwatch.com/story/stocks-are-off-to-their-worst-december-start-since-2018-now-comes-oracle-3c234d88?mod=mw_rss_topstories"
+        },
+        {
+          "id": "dea740c758e0",
+          "outlet": "MarketWatch",
+          "title": "Big funds are backing away from U.S. stocks just ahead of a record $7.7 trillion options event",
+          "url": "https://www.marketwatch.com/story/big-funds-are-backing-away-from-u-s-stocks-just-ahead-of-a-record-7-7-trillion-options-event-6f52904e?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i179",
+      "title": "G20 앞두고 관세·미중 회담 관심",
+      "status": "new",
+      "what": "미국 마이애미에서 열리는 이틀간의 G20 정상회의에서는 트럼프 대통령이 중국, 캐나다, 유럽연합(EU)에 관세(tariff)를 더 부과할 수 있다는 우려가 주요 화두가 될 전망이에요. 트럼프 대통령과 시진핑(Xi Jinping) 주석의 회담도 예정돼 있지만 백악관조차 기대치를 낮추고 있어요.",
+      "why_it_matters": "관세가 늘면 무역 상대국과의 갈등이 커지고 기업의 비용 부담도 늘 수 있어요.",
+      "sources": [
+        {
+          "id": "31782c7c68f2",
+          "outlet": "The New York Times",
+          "title": "Economic Tension Between U.S. and Its Allies and Adversaries Hangs Over G20",
+          "url": "https://www.nytimes.com/2026/12/14/business/g20-economy-tariffs-us-china.html"
+        },
+        {
+          "id": "47566208fb05",
+          "outlet": "The New York Times",
+          "title": "What to Expect From Trump and Xi’s Next Meeting",
+          "url": "https://www.nytimes.com/2026/12/14/business/dealbook/g20-trump-xi.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i180",
+      "title": "AI 인프라 투자 정점·네오클라우드 우려",
+      "status": "new",
+      "what": "JP모건 체이스(JPMorgan Chase)의 찰리 부케르트(Charlie Bouckaert)는 AI 인프라 투자가 2027년에 '최대 속도'에 이른 뒤 정체될 것이라고 말했어요. 또 '네오클라우드(neoclouds)'로 불리는 신생 AI 데이터센터 기업들은 자금 조달 우려로 위험이 커지고 있다고 해요.",
+      "why_it_matters": "AI 투자가 최근 시장을 이끌어 온 만큼 투자 둔화 전망은 관련 기업과 증시 전반에 부담이 될 수 있어요.",
+      "sources": [
+        {
+          "id": "5f8717a83e96",
+          "outlet": "CNBC",
+          "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
+          "url": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html"
+        },
+        {
+          "id": "cd4d3d7064c9",
+          "outlet": "The New York Times",
+          "title": "The Deepening Challenges Facing A.I. Data Center Companies",
+          "url": "https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html"
+        }
+      ]
+    }
+  ],
+  "changes_since_last": "직전 브리핑의 '중립'에서 '다소 비관'으로 바뀌었고, 반도체 기대 중심이던 분위기에서 증시 부진과 연준 긴축 우려가 부각됐어요.",
+  "alert": {
+    "level": "alert",
+    "reason": "중요도 5의 부정 이슈인 연준 금리 인상과 2027년 인상 속도 논쟁이 이어지고 있어요."
+  },
+  "watchlist": [
+    "연준의 금리 인상과 2027년 인상 속도에 대한 워시 의장의 신호",
+    "G20 정상회의에서 열릴 트럼프 대통령과 시진핑 주석의 회담 결과와 추가 관세 여부",
+    "7조 7천억 달러 규모의 옵션 만기 이벤트와 오라클(Oracle) 실적 발표 이후 증시 흐름"
+  ],
+  "stats": {
+    "picked": 26,
+    "kept": 23,
+    "issues": 17
+  }
+}
