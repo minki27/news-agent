@@ -1,0 +1,106 @@
+{
+  "id": "2026-12-14T2150Z",
+  "generated_at": "2026-12-14T21:50:27+00:00",
+  "window": {
+    "start": "2026-12-14T18:50:41+00:00",
+    "end": "2026-12-14T21:50:27+00:00",
+    "article_count": 7
+  },
+  "quiet": false,
+  "headline": "보잉이 엔진 문제로 생산 지연을 겪고 워싱턴주에서 800명 넘게 감원하는 가운데, 오라클은 실적 호조로 주가가 올랐어요",
+  "mood": {
+    "label": "다소 비관",
+    "score": -1,
+    "confidence": "low",
+    "change_vs_last": "same",
+    "reasons": [
+      "보잉은 새 기종의 엔진 문제로 생산이 지연돼 현금흐름 개선이 늦어질 수 있다는 우려가 나와요.",
+      "별도로 보잉은 지난 11월 발표한 상업용 항공기 부문 인력 5% 감축 계획에 이어 워싱턴주에서 800명 넘게 감원해요.",
+      "상원의원들이 엔비디아(Nvidia)의 대중국 AI 칩 판매 중단을 촉구해 규제 부담이 커졌지만, 오라클(Oracle)은 실적 호조와 클라우드 계약으로 주가가 올랐어요."
+    ]
+  },
+  "top_issues": [
+    {
+      "issue_id": "i193",
+      "title": "보잉 생산 지연과 워싱턴주 감원",
+      "status": "new",
+      "what": "보잉(Boeing)의 새 기종 하나에서 엔진 문제로 생산 지연이 생겨 현금흐름 개선이 늦어질 수 있다는 분석이 나왔어요. 별도로 보잉은 워싱턴주에서 800명 넘게 감원하는데, 지난 11월 발표한 상업용 항공기 부문 인력 5% 감축 계획에 이어진 소식이에요.",
+      "why_it_matters": "미국을 대표하는 제조업체의 회복이 더뎌지면 관련 일자리와 투자 심리에 부담이 될 수 있어요.",
+      "sources": [
+        {
+          "id": "ab713e226d74",
+          "outlet": "MarketWatch",
+          "title": "Boeing’s turnaround hits turbulence as an engine fix threatens cash-flow ramp",
+          "url": "https://www.marketwatch.com/story/boeings-turnaround-hits-turbulence-as-an-engine-fix-threatens-cash-flow-ramp-30984bb0?mod=mw_rss_topstories"
+        },
+        {
+          "id": "d8e8c8551aa7",
+          "outlet": "CNBC",
+          "title": "Boeing to cut more than 800 workers in Washington state",
+          "url": "https://www.cnbc.com/2026/12/14/boeing-to-cut-more-than-800-workers-in-washington-state.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i164",
+      "title_ko": "상원의원들, 엔비디아 대중국 칩 판매 중단 촉구",
+      "title": "상원의원들, 엔비디아 대중국 칩 판매 중단 촉구",
+      "status": "ongoing",
+      "what": "여야 상원의원 4명이 엔비디아(Nvidia)가 AI 칩과 서버 시스템을 중국과 동남아에 팔 수 있게 한 일부 수출 허가를 즉시 중단하라고 촉구했어요.",
+      "why_it_matters": "수출 규제가 강화되면 AI 반도체 기업의 판매 환경에 불확실성이 커질 수 있어요.",
+      "sources": [
+        {
+          "id": "acafff7be22f",
+          "outlet": "MarketWatch",
+          "title": "Senators push for an immediate halt of Nvidia AI chip sales to China and Southeast Asia",
+          "url": "https://www.marketwatch.com/story/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia-66c2ec36?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i195",
+      "title": "오라클, 실적 호조와 클라우드 계약",
+      "status": "new",
+      "what": "오라클(Oracle)이 시장 예상을 웃도는 실적(earnings)을 내고 구글(Google), 메타(Meta)와 새 클라우드 계약을 맺어 주가가 올랐어요.",
+      "why_it_matters": "AI 관련 클라우드 수요가 이어지고 있다는 신호로 투자자들이 받아들이고 있어요.",
+      "sources": [
+        {
+          "id": "0b4429521711",
+          "outlet": "MarketWatch",
+          "title": "Oracle’s shares jump after earnings beat and new cloud deals",
+          "url": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i194",
+      "title": "미국 인플레이션 둔화 신호 시점",
+      "status": "new",
+      "what": "물가 상승률(인플레이션)이 식기 시작하면 기업이 지불하는 도매 물가에서 먼저 신호가 나타날 것이라는 분석이 나왔어요. 다만 올해 말 이전에는 그런 증거를 기대하기 어렵다고 해요.",
+      "why_it_matters": "물가가 언제 잡히는지에 따라 연준(Federal Reserve)의 정책 판단과 시장 분위기가 달라질 수 있어요.",
+      "sources": [
+        {
+          "id": "2a5d0f9dd63f",
+          "outlet": "MarketWatch",
+          "title": "Here’s how we will know if U.S. inflation is starting to slow",
+          "url": "https://www.marketwatch.com/story/heres-how-we-will-know-if-know-u-s-inflation-is-starting-to-slow-d36c927b?mod=mw_rss_topstories"
+        }
+      ]
+    }
+  ],
+  "changes_since_last": "직전 브리핑의 연준 금리와 증시 부진 중심에서 보잉 생산 지연·감원과 엔비디아 수출 규제 압박이 부각됐고, 분위기는 다소 비관으로 같아요.",
+  "alert": {
+    "level": "watch",
+    "reason": "보잉의 생산 지연과 감원, 엔비디아 대중국 칩 수출 규제 압박 등 주의해서 볼 부정 이슈가 있어요."
+  },
+  "watchlist": [
+    "보잉의 엔진 문제로 인한 생산 지연이 현금흐름에 미치는 영향",
+    "엔비디아 대중국·동남아 AI 칩 수출 허가에 대한 정부 대응",
+    "올해 말 이후 도매 물가에서 인플레이션 둔화 신호가 나타나는지"
+  ],
+  "stats": {
+    "picked": 7,
+    "kept": 5,
+    "issues": 4
+  }
+}

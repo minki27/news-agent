@@ -1,5 +1,5 @@
 {
-  "next_id": 193,
+  "next_id": 196,
   "issues": {
     "i60": {
       "first_seen_at": "2026-12-05T00:59:10+00:00",
@@ -15,32 +15,11 @@
       "last_seen_at": "2026-12-11T23:57:10+00:00",
       "last_direction": "mixed"
     },
-    "i87": {
-      "first_seen_at": "2026-12-08T19:07:17+00:00",
-      "max_importance": 4,
-      "title_ko": "정부 셧다운 시 연말 여행 차질 우려",
-      "last_seen_at": "2026-12-11T18:50:29+00:00",
-      "last_direction": "negative"
-    },
-    "i111": {
-      "first_seen_at": "2026-12-09T21:45:38+00:00",
-      "max_importance": 3,
-      "title_ko": "미국 대마 THC 제한 시행, 사재기 확산",
-      "last_seen_at": "2026-12-11T18:50:29+00:00",
-      "last_direction": "negative"
-    },
     "i134": {
       "first_seen_at": "2026-12-10T21:54:06+00:00",
       "max_importance": 4,
       "title_ko": "메릴랜드 실업수당 시스템 사이버 공격",
       "last_seen_at": "2026-12-11T21:53:10+00:00",
-      "last_direction": "negative"
-    },
-    "i141": {
-      "first_seen_at": "2026-12-11T00:57:25+00:00",
-      "max_importance": 5,
-      "title_ko": "11월 고용 6천 명 감소, 연준 고민 커져",
-      "last_seen_at": "2026-12-11T16:03:33+00:00",
       "last_direction": "negative"
     },
     "i145": {
@@ -50,74 +29,11 @@
       "last_seen_at": "2026-12-11T23:57:10+00:00",
       "last_direction": "negative"
     },
-    "i147": {
-      "first_seen_at": "2026-12-11T12:59:40+00:00",
-      "max_importance": 3,
-      "title_ko": "인허가 신규 법, 송전선·파이프라인 늘린다",
-      "last_seen_at": "2026-12-11T16:03:33+00:00",
-      "last_direction": "positive"
-    },
-    "i151": {
-      "first_seen_at": "2026-12-11T16:03:33+00:00",
-      "max_importance": 4,
-      "title_ko": "중동 긴장 완화 기대에 유가 급락",
-      "last_seen_at": "2026-12-11T16:03:33+00:00",
-      "last_direction": "mixed"
-    },
-    "i152": {
-      "first_seen_at": "2026-12-11T16:03:33+00:00",
-      "max_importance": 3,
-      "title_ko": "OECD, 성장률 상향하나 AI 매도 경고",
-      "last_seen_at": "2026-12-11T16:03:33+00:00",
-      "last_direction": "mixed"
-    },
-    "i153": {
-      "first_seen_at": "2026-12-11T16:03:33+00:00",
-      "max_importance": 2,
-      "title_ko": "텍사스 AI 데이터센터 286곳, 고객 없어",
-      "last_seen_at": "2026-12-11T16:03:33+00:00",
-      "last_direction": "negative"
-    },
-    "i154": {
-      "first_seen_at": "2026-12-11T16:03:33+00:00",
-      "max_importance": 2,
-      "title_ko": "민주당, KPMG에 베네수엘라 석유자금 질의",
-      "last_seen_at": "2026-12-11T16:03:33+00:00",
-      "last_direction": "neutral"
-    },
-    "i155": {
-      "first_seen_at": "2026-12-11T16:03:33+00:00",
-      "max_importance": 1,
-      "title_ko": "아일랜드 급성장, 주택·인프라 부족 노출",
-      "last_seen_at": "2026-12-11T16:03:33+00:00",
-      "last_direction": "mixed"
-    },
-    "i156": {
-      "first_seen_at": "2026-12-11T18:50:29+00:00",
-      "max_importance": 4,
-      "title_ko": "연준, 인플레 우려에 금리 인상 시사",
-      "last_seen_at": "2026-12-11T18:50:29+00:00",
-      "last_direction": "negative"
-    },
-    "i157": {
-      "first_seen_at": "2026-12-11T18:50:29+00:00",
-      "max_importance": 3,
-      "title_ko": "민주당, 트럼프 관세 폐지 방안 모색",
-      "last_seen_at": "2026-12-11T18:50:29+00:00",
-      "last_direction": "mixed"
-    },
     "i158": {
       "first_seen_at": "2026-12-11T18:50:29+00:00",
       "max_importance": 4,
       "title_ko": "쿡 연준 이사 청문회, DOJ 사건 없음",
       "last_seen_at": "2026-12-14T14:56:04+00:00",
-      "last_direction": "negative"
-    },
-    "i159": {
-      "first_seen_at": "2026-12-11T18:50:29+00:00",
-      "max_importance": 3,
-      "title_ko": "캐나다, 스텔란티스 공장 가동 중단 지원",
-      "last_seen_at": "2026-12-11T18:50:29+00:00",
       "last_direction": "negative"
     },
     "i160": {
@@ -126,13 +42,6 @@
       "title_ko": "넷플릭스 월드컵 중계권, 대가 의문",
       "last_seen_at": "2026-12-11T23:57:10+00:00",
       "last_direction": "mixed"
-    },
-    "i161": {
-      "first_seen_at": "2026-12-11T18:50:29+00:00",
-      "max_importance": 2,
-      "title_ko": "블루멘솔, 구글 학교 AI 독점 조사 촉구",
-      "last_seen_at": "2026-12-11T18:50:29+00:00",
-      "last_direction": "negative"
     },
     "i162": {
       "first_seen_at": "2026-12-11T18:50:29+00:00",
@@ -151,8 +60,8 @@
     "i164": {
       "first_seen_at": "2026-12-11T21:53:10+00:00",
       "max_importance": 3,
-      "title_ko": "라이몬도, 엔비디아 AI 칩 밀반출 논란 비판",
-      "last_seen_at": "2026-12-13T15:50:27+00:00",
+      "title_ko": "상원의원들, 엔비디아 대중국 칩 판매 중단 촉구",
+      "last_seen_at": "2026-12-14T21:50:27+00:00",
       "last_direction": "negative"
     },
     "i165": {
@@ -349,6 +258,27 @@
       "max_importance": 1,
       "title_ko": "AI로 주택 인허가 지연 해소 시도",
       "last_seen_at": "2026-12-14T14:56:04+00:00",
+      "last_direction": "positive"
+    },
+    "i193": {
+      "first_seen_at": "2026-12-14T21:50:27+00:00",
+      "max_importance": 4,
+      "title_ko": "보잉 엔진 문제로 생산 지연, 감원",
+      "last_seen_at": "2026-12-14T21:50:27+00:00",
+      "last_direction": "negative"
+    },
+    "i194": {
+      "first_seen_at": "2026-12-14T21:50:27+00:00",
+      "max_importance": 3,
+      "title_ko": "미국 인플레이션 둔화 신호 시점",
+      "last_seen_at": "2026-12-14T21:50:27+00:00",
+      "last_direction": "neutral"
+    },
+    "i195": {
+      "first_seen_at": "2026-12-14T21:50:27+00:00",
+      "max_importance": 3,
+      "title_ko": "오라클, 실적 호조와 클라우드 계약",
+      "last_seen_at": "2026-12-14T21:50:27+00:00",
       "last_direction": "positive"
     }
   }
