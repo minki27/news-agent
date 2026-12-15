@@ -1,0 +1,100 @@
+{
+  "id": "2026-12-15T1213Z",
+  "generated_at": "2026-12-15T12:13:39+00:00",
+  "window": {
+    "start": "2026-12-15T10:03:56+00:00",
+    "end": "2026-12-15T12:13:39+00:00",
+    "article_count": 11
+  },
+  "quiet": false,
+  "headline": "JP모건과 제프리스가 2027년 S&P 500 지수 목표를 낮추며 새 연준 체제의 불확실성이 부각돼요",
+  "mood": {
+    "label": "다소 비관",
+    "score": -1,
+    "confidence": "medium",
+    "change_vs_last": "same",
+    "reasons": [
+      "JP모건(JPMorgan)과 제프리스(Jefferies)가 케빈 워시(Kevin Warsh)의 연방준비제도(Federal Reserve, 연준)가 전망을 흐린다며 2027년 S&P 500 지수 목표를 낮췄어요.",
+      "증시 매도세에도 펀드매니저들은 여전히 낙관적이고, 이 때문에 뱅크오브아메리카(Bank of America)는 계속 비관적이에요.",
+      "화이자(Pfizer)가 주력 의약품의 특허 보호가 끝나는 영향으로 2027년 매출이 기대보다 낮을 것으로 내다봤어요."
+    ]
+  },
+  "top_issues": [
+    {
+      "issue_id": "i200",
+      "title": "JP모건·제프리스, 2027 S&P 500 지수 목표 하향",
+      "status": "new",
+      "what": "JP모건과 제프리스가 2027년 S&P 500 지수 목표치를 낮췄어요. 기사는 케빈 워시의 연준이 전망을 흐리고 있다고 설명하고, 월가 대형 투자은행 가운데 처음 나온 조정이라고 전해요.",
+      "why_it_matters": "대형 투자은행의 목표 조정은 시장이 내년 이후 증시를 어떻게 보는지 보여주는 신호라서, 새 연준 체제에 대한 불확실성이 커졌다는 점이 중요해요.",
+      "sources": [
+        {
+          "id": "feb08959cfb2",
+          "outlet": "MarketWatch",
+          "title": "JPMorgan and Jefferies slash 2027 S&P 500 targets as Kevin Warsh’s Fed clouds the outlook",
+          "url": "https://www.marketwatch.com/story/jpmorgan-and-jefferies-slash-2027-s-p-500-targets-as-kevin-warshs-fed-clouds-the-outlook-1c541160?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i201",
+      "title_ko": "펀드매니저 낙관에 BofA는 오히려 비관",
+      "title": "펀드매니저는 낙관, BofA는 오히려 비관",
+      "status": "new",
+      "what": "펀드매니저의 85%가 상반기 말까지 연준의 긴축이 끝난다고 보고 있어요. 뱅크오브아메리카는 이런 낙관이 오히려 비관적으로 보는 이유라고 해요.",
+      "why_it_matters": "연준이 예상대로 움직이지 않으면 낙관에 기대 있던 시장이 어려움을 겪을 수 있다고 기사가 짚어요.",
+      "sources": [
+        {
+          "id": "50994b842b55",
+          "outlet": "MarketWatch",
+          "title": "Despite the stock-market selloff, fund managers are still bullish. And that’s why Bank of America is still bearish.",
+          "url": "https://www.marketwatch.com/story/despite-the-stock-market-selloff-fund-managers-are-still-bullish-and-thats-why-bank-of-america-is-still-bearish-eba6f920?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i202",
+      "title": "화이자, 2027년 매출 전망 기대 이하",
+      "status": "new",
+      "what": "화이자는 주력 의약품이 특허 보호를 잃으면서 내년 매출이 시장 예상보다 낮을 것으로 내다봤어요. 기사는 화이자가 다음 대형 신약을 찾는 데 800억 달러를 썼다고 전해요.",
+      "why_it_matters": "대규모 투자를 하고도 매출 전망이 기대에 못 미쳐, 대형 제약사의 성장 전략에 의문이 생겨요.",
+      "sources": [
+        {
+          "id": "b3faea687abb",
+          "outlet": "MarketWatch",
+          "title": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
+          "url": "https://www.marketwatch.com/story/pfizer-spent-80-billion-to-find-its-next-blockbuster-its-outlook-for-2027-shows-why-8451bb71?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i203",
+      "title": "EU, 테슬라 보조주행 소프트웨어 승인",
+      "status": "new",
+      "what": "유럽연합(European Union, EU)이 투표로 유럽에서 보조주행을 허용하자 화요일 장 시작 전 거래에서 테슬라(Tesla) 주가가 올랐어요. 다만 몇 가지 조건이 붙었다고 해요.",
+      "why_it_matters": "테슬라의 소프트웨어를 유럽에서 쓸 길이 열렸다는 점에서 이번 소식은 비교적 긍정적이에요.",
+      "sources": [
+        {
+          "id": "87fc8ee53984",
+          "outlet": "MarketWatch",
+          "title": "Europe just cleared Tesla’s assisted-driving software — with a few notable catches",
+          "url": "https://www.marketwatch.com/story/europe-just-cleared-teslas-assisted-driving-software-with-a-few-notable-catches-f5d00c78?mod=mw_rss_topstories"
+        }
+      ]
+    }
+  ],
+  "changes_since_last": "직전 브리핑이 증시 매도세와 오라클 실적에 주목했다면, 이번에는 2027년 전망 하향과 새 연준 체제의 불확실성으로 초점이 옮겨갔고 분위기는 다소 비관으로 같아요.",
+  "alert": {
+    "level": "watch",
+    "reason": "대형 투자은행의 2027년 S&P 500 지수 목표 하향이 중요도 4의 부정 이슈로 나왔어요."
+  },
+  "watchlist": [
+    "다른 대형 투자은행도 2027년 S&P 500 지수 목표를 낮추는지 지켜봐요.",
+    "연준이 상반기 말까지 긴축을 끝낸다는 펀드매니저들의 기대대로 움직일지 지켜봐요.",
+    "화이자의 특허 만료 영향이 2027년 매출에 어떻게 나타나는지 지켜봐요."
+  ],
+  "stats": {
+    "picked": 11,
+    "kept": 6,
+    "issues": 6
+  }
+}

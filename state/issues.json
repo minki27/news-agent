@@ -1,5 +1,5 @@
 {
-  "next_id": 200,
+  "next_id": 205,
   "issues": {
     "i158": {
       "first_seen_at": "2026-12-11T18:50:29+00:00",
@@ -222,7 +222,7 @@
       "first_seen_at": "2026-12-15T00:50:36+00:00",
       "max_importance": 3,
       "title_ko": "트럼프 미디어, 핵융합 기업 TAE와 합병 추진",
-      "last_seen_at": "2026-12-15T00:50:36+00:00",
+      "last_seen_at": "2026-12-15T12:13:39+00:00",
       "last_direction": "neutral"
     },
     "i197": {
@@ -245,6 +245,41 @@
       "title_ko": "트럼프 주니어 연계 기업, 연방 자금 수령",
       "last_seen_at": "2026-12-15T00:50:36+00:00",
       "last_direction": "neutral"
+    },
+    "i200": {
+      "first_seen_at": "2026-12-15T12:13:39+00:00",
+      "max_importance": 4,
+      "title_ko": "JP모건·제프리스, 2027 S&P500 목표 하향",
+      "last_seen_at": "2026-12-15T12:13:39+00:00",
+      "last_direction": "negative"
+    },
+    "i201": {
+      "first_seen_at": "2026-12-15T12:13:39+00:00",
+      "max_importance": 3,
+      "title_ko": "펀드매니저 낙관에 BofA는 오히려 비관",
+      "last_seen_at": "2026-12-15T12:13:39+00:00",
+      "last_direction": "negative"
+    },
+    "i202": {
+      "first_seen_at": "2026-12-15T12:13:39+00:00",
+      "max_importance": 3,
+      "title_ko": "화이자, 2027년 매출 전망 기대 이하",
+      "last_seen_at": "2026-12-15T12:13:39+00:00",
+      "last_direction": "negative"
+    },
+    "i203": {
+      "first_seen_at": "2026-12-15T12:13:39+00:00",
+      "max_importance": 3,
+      "title_ko": "EU, 테슬라 보조주행 소프트웨어 승인",
+      "last_seen_at": "2026-12-15T12:13:39+00:00",
+      "last_direction": "positive"
+    },
+    "i204": {
+      "first_seen_at": "2026-12-15T12:13:39+00:00",
+      "max_importance": 2,
+      "title_ko": "국방부 사이버 인증 의무, 비용 탓에 보류",
+      "last_seen_at": "2026-12-15T12:13:39+00:00",
+      "last_direction": "mixed"
     }
   }
 }
