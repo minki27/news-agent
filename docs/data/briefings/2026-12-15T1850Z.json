@@ -1,0 +1,127 @@
+{
+  "id": "2026-12-15T1850Z",
+  "generated_at": "2026-12-15T18:50:27+00:00",
+  "window": {
+    "start": "2026-12-15T12:50:25+00:00",
+    "end": "2026-12-15T18:50:27+00:00",
+    "article_count": 21
+  },
+  "quiet": false,
+  "headline": "도매물가는 유가 덕에 내렸지만 근원 물가는 올랐고, 연준 설문은 12월 인상 뒤 추가 인상을 점쳐요",
+  "mood": {
+    "label": "다소 비관",
+    "score": -1,
+    "confidence": "medium",
+    "change_vs_last": "same",
+    "reasons": [
+      "11월 도매물가는 0.1% 내렸지만 식품·에너지를 뺀 근원은 0.4% 올라 물가 부담이 이어지고 있어요.",
+      "연준 설문에서 12월 금리 인상 후 봄까지 한 번 더 올릴 것이라는 전망이 나왔어요.",
+      "10월 무역적자가 AI 칩 수입 때문에 크게 늘었지만, 오라클 실적 호조로 AI 관련 기대는 일부 살아났어요."
+    ]
+  },
+  "top_issues": [
+    {
+      "issue_id": "i205",
+      "title": "11월 도매물가 0.1% 하락, 근원은 상승",
+      "status": "new",
+      "what": "미국의 11월 도매물가(생산자 단계의 물가)는 유가 하락으로 0.1% 내렸어요. 하지만 식품과 에너지를 뺀 근원 도매물가는 0.4% 올랐고, 특히 AI 관련 장비에서 가격 압력이 나타났어요.",
+      "why_it_matters": "겉으로 보이는 수치는 안정적이어도 기저의 물가 상승세가 이어지고 있어서 연준의 금리 판단에 부담이 될 수 있어요.",
+      "sources": [
+        {
+          "id": "52bc2d807eaf",
+          "outlet": "CNBC",
+          "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+          "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html"
+        },
+        {
+          "id": "3c70ee213940",
+          "outlet": "MarketWatch",
+          "title": "Wholesale prices fall in November due to cheaper oil, but inflation isn’t getting any better",
+          "url": "https://www.marketwatch.com/story/wholesale-prices-fall-in-november-due-to-cheaper-oil-but-inflation-isnt-getting-any-better-4d0807d8?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i206",
+      "title": "연준 설문, 12월 인상 후 추가 인상 전망",
+      "status": "new",
+      "what": "CNBC가 소개한 연준 관련 설문에서 응답자 대부분은 12월 금리 인상 뒤 봄까지 한 번 더 인상이 있을 것으로 봤어요. 케빈 워시(Kevin Warsh)와 연준 동료들이 마주한 물가 문제가 에너지에만 그치지 않는다고 본 응답자가 많았어요.",
+      "why_it_matters": "금리 인상이 이어지면 대출 부담이 커지고 기업과 가계의 지출에 영향을 줄 수 있어요.",
+      "sources": [
+        {
+          "id": "e1f431bad310",
+          "outlet": "CNBC",
+          "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+          "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i207",
+      "title": "10월 무역적자 급증, AI 칩 수입 영향",
+      "status": "new",
+      "what": "미국의 10월 무역적자가 크게 늘었어요. 데이터센터 붐을 뒷받침하려고 값비싼 AI 칩을 수입한 영향이에요.",
+      "why_it_matters": "무역적자 축소를 목표로 한 트럼프 행정부의 방향과 어긋나는 흐름이라 AI 투자 확대가 무역수지에 부담이 되고 있어요.",
+      "sources": [
+        {
+          "id": "a0b3cb05a607",
+          "outlet": "The New York Times",
+          "title": "U.S. Trade Deficit Spikes in October, Defying Trump’s Goals",
+          "url": "https://www.nytimes.com/2026/12/08/business/economy/us-trade-deficit-ai-chips.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i208",
+      "title_ko": "GM, 앤더슨을 신임 사장으로 임명",
+      "title": "GM, 앤더슨을 신임 사장으로 임명",
+      "status": "new",
+      "what": "제너럴모터스(General Motors, GM)가 전 테슬라 임원 스털링 앤더슨(Sterling Anderson)을 마크 로이스(Mark Reuss)의 후임 사장으로 임명했어요. 로이스는 부회장이 되고, 두 인사는 모두 1월 11일부터 적용돼요.",
+      "why_it_matters": "앤더슨이 메리 바라(Mary Barra)가 퇴임한 뒤 최고경영자(CEO) 자리에 오를 수 있다는 관측이 나와 GM의 경영 승계 구도에 관심이 쏠려요.",
+      "sources": [
+        {
+          "id": "a42d9186ac30",
+          "outlet": "The New York Times",
+          "title": "Former Tesla Executive Sterling Anderson Could Succeed Mary Barra at GM",
+          "url": "https://www.nytimes.com/2026/12/15/business/general-motors-sterling-anderson-mary-barra.html"
+        },
+        {
+          "id": "3295b3865878",
+          "outlet": "CNBC",
+          "title": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
+          "url": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i195",
+      "title": "오라클 실적 호조로 AI 랠리 기대",
+      "status": "ongoing",
+      "what": "오라클(Oracle)이 탄탄한 실적과 강한 매출 전망을 내놓았어요. 이 덕분에 AI 열풍이 꺾일 수 있다는 우려가 다소 누그러졌어요.",
+      "why_it_matters": "AI 관련 투자가 증시를 이끌어 온 만큼, 대표 기업의 실적이 좋으면 시장 분위기를 지탱하는 데 도움이 돼요.",
+      "sources": [
+        {
+          "id": "804a216bc481",
+          "outlet": "The New York Times",
+          "title": "Is Oracle’s Good News Enough to Bolster the A.I. Rally?",
+          "url": "https://www.nytimes.com/2026/12/15/business/dealbook/oracle-ai-stocks.html"
+        }
+      ]
+    }
+  ],
+  "changes_since_last": "직전에는 새 연준 체제의 불확실성이 중심이었는데, 이번에는 도매물가의 근원 상승과 연준 인상 전망 등 물가와 금리 부담이 더 부각돼요.",
+  "alert": {
+    "level": "alert",
+    "reason": "중요도 5인 11월 도매물가에서 근원 물가가 0.4% 올라 인플레이션 압력이 이어지고 있어요."
+  },
+  "watchlist": [
+    "12월 연준 회의에서 금리 인상이 실제로 이뤄지는지, 이후 봄까지 추가 인상이 나오는지 지켜봐야 해요.",
+    "AI 장비 가격과 AI 칩 수입이 물가와 무역적자에 계속 부담을 주는지 볼 필요가 있어요.",
+    "GM의 새 사장 인사가 적용되는 1월 11일 이후 경영 승계 흐름을 살펴봐야 해요."
+  ],
+  "stats": {
+    "picked": 21,
+    "kept": 14,
+    "issues": 12
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "next_id": 205,
+  "next_id": 215,
   "issues": {
     "i158": {
       "first_seen_at": "2026-12-11T18:50:29+00:00",
@@ -8,61 +8,12 @@
       "last_seen_at": "2026-12-14T14:56:04+00:00",
       "last_direction": "negative"
     },
-    "i162": {
-      "first_seen_at": "2026-12-11T18:50:29+00:00",
-      "max_importance": 2,
-      "title_ko": "기술주 매도 속 강세 보이는 3개 영역",
-      "last_seen_at": "2026-12-12T15:06:42+00:00",
-      "last_direction": "mixed"
-    },
     "i164": {
       "first_seen_at": "2026-12-11T21:53:10+00:00",
       "max_importance": 3,
       "title_ko": "상원의원들, 엔비디아 대중국 칩 판매 중단 촉구",
       "last_seen_at": "2026-12-14T21:50:27+00:00",
       "last_direction": "negative"
-    },
-    "i168": {
-      "first_seen_at": "2026-12-12T15:06:42+00:00",
-      "max_importance": 3,
-      "title_ko": "이란 전쟁이 에너지 질서 바꾼다",
-      "last_seen_at": "2026-12-12T15:06:42+00:00",
-      "last_direction": "mixed"
-    },
-    "i169": {
-      "first_seen_at": "2026-12-12T15:06:42+00:00",
-      "max_importance": 3,
-      "title_ko": "미국 무역·칩 규제, 멕시코에 기회",
-      "last_seen_at": "2026-12-12T15:06:42+00:00",
-      "last_direction": "mixed"
-    },
-    "i170": {
-      "first_seen_at": "2026-12-12T15:06:42+00:00",
-      "max_importance": 3,
-      "title_ko": "PJM 전력망, 데이터센터에 가격 급등",
-      "last_seen_at": "2026-12-12T15:06:42+00:00",
-      "last_direction": "negative"
-    },
-    "i171": {
-      "first_seen_at": "2026-12-12T15:06:42+00:00",
-      "max_importance": 2,
-      "title_ko": "AI가 노동시장 구조를 바꾸고 있다",
-      "last_seen_at": "2026-12-12T15:06:42+00:00",
-      "last_direction": "neutral"
-    },
-    "i172": {
-      "first_seen_at": "2026-12-12T15:06:42+00:00",
-      "max_importance": 2,
-      "title_ko": "미국 최대 중고차 경매, 카바나 무풍",
-      "last_seen_at": "2026-12-12T15:06:42+00:00",
-      "last_direction": "neutral"
-    },
-    "i173": {
-      "first_seen_at": "2026-12-12T15:06:42+00:00",
-      "max_importance": 1,
-      "title_ko": "호화 회사 송년 파티, 다시 부활",
-      "last_seen_at": "2026-12-12T15:06:42+00:00",
-      "last_direction": "positive"
     },
     "i174": {
       "first_seen_at": "2026-12-13T15:50:27+00:00",
@@ -214,16 +165,16 @@
     "i195": {
       "first_seen_at": "2026-12-14T21:50:27+00:00",
       "max_importance": 3,
-      "title_ko": "오라클 실적 호조, AI 트레이드에 호재",
-      "last_seen_at": "2026-12-15T00:50:36+00:00",
+      "title_ko": "오라클 실적 호조로 AI 랠리 기대",
+      "last_seen_at": "2026-12-15T18:50:27+00:00",
       "last_direction": "positive"
     },
     "i196": {
       "first_seen_at": "2026-12-15T00:50:36+00:00",
       "max_importance": 3,
-      "title_ko": "트럼프 미디어, 핵융합 기업 TAE와 합병 추진",
-      "last_seen_at": "2026-12-15T12:13:39+00:00",
-      "last_direction": "neutral"
+      "title_ko": "트럼프, 핵융합 잠재력 강조",
+      "last_seen_at": "2026-12-15T18:50:27+00:00",
+      "last_direction": "positive"
     },
     "i197": {
       "first_seen_at": "2026-12-15T00:50:36+00:00",
@@ -280,6 +231,76 @@
       "title_ko": "국방부 사이버 인증 의무, 비용 탓에 보류",
       "last_seen_at": "2026-12-15T12:13:39+00:00",
       "last_direction": "mixed"
+    },
+    "i205": {
+      "first_seen_at": "2026-12-15T18:50:27+00:00",
+      "max_importance": 5,
+      "title_ko": "11월 도매물가 0.1% 하락, 근원은 상승",
+      "last_seen_at": "2026-12-15T18:50:27+00:00",
+      "last_direction": "mixed"
+    },
+    "i206": {
+      "first_seen_at": "2026-12-15T18:50:27+00:00",
+      "max_importance": 4,
+      "title_ko": "연준 설문, 12월 인상 후 추가 인상 전망",
+      "last_seen_at": "2026-12-15T18:50:27+00:00",
+      "last_direction": "negative"
+    },
+    "i207": {
+      "first_seen_at": "2026-12-15T18:50:27+00:00",
+      "max_importance": 4,
+      "title_ko": "10월 무역적자 급증, AI 칩 수입 영향",
+      "last_seen_at": "2026-12-15T18:50:27+00:00",
+      "last_direction": "negative"
+    },
+    "i208": {
+      "first_seen_at": "2026-12-15T18:50:27+00:00",
+      "max_importance": 4,
+      "title_ko": "GM, 앤더슨을 신임 사장으로 임명",
+      "last_seen_at": "2026-12-15T18:50:27+00:00",
+      "last_direction": "neutral"
+    },
+    "i209": {
+      "first_seen_at": "2026-12-15T18:50:27+00:00",
+      "max_importance": 3,
+      "title_ko": "에어버스, 노스캐롤라이나 동체 생산 확대",
+      "last_seen_at": "2026-12-15T18:50:27+00:00",
+      "last_direction": "positive"
+    },
+    "i210": {
+      "first_seen_at": "2026-12-15T18:50:27+00:00",
+      "max_importance": 3,
+      "title_ko": "프린시펄 401(k) 사이버 장애 복구",
+      "last_seen_at": "2026-12-15T18:50:27+00:00",
+      "last_direction": "neutral"
+    },
+    "i211": {
+      "first_seen_at": "2026-12-15T18:50:27+00:00",
+      "max_importance": 2,
+      "title_ko": "미국은 칩, 중국은 로봇을 쥐고 있다",
+      "last_seen_at": "2026-12-15T18:50:27+00:00",
+      "last_direction": "mixed"
+    },
+    "i212": {
+      "first_seen_at": "2026-12-15T18:50:27+00:00",
+      "max_importance": 2,
+      "title_ko": "브로드컴, 앤트로픽·오픈AI 덕에 유망",
+      "last_seen_at": "2026-12-15T18:50:27+00:00",
+      "last_direction": "positive"
+    },
+    "i213": {
+      "first_seen_at": "2026-12-15T18:50:27+00:00",
+      "max_importance": 2,
+      "title_ko": "기업 이익 호조에도 서민은 체감 못 해",
+      "last_seen_at": "2026-12-15T18:50:27+00:00",
+      "last_direction": "mixed"
+    },
+    "i214": {
+      "first_seen_at": "2026-12-15T18:50:27+00:00",
+      "max_importance": 2,
+      "title_ko": "신임 연준 의장, 소통 방식 개편 추진",
+      "last_seen_at": "2026-12-15T18:50:27+00:00",
+      "last_direction": "neutral"
     }
   }
 }
