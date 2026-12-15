@@ -1,0 +1,120 @@
+{
+  "id": "2026-12-15T2152Z",
+  "generated_at": "2026-12-15T21:52:03+00:00",
+  "window": {
+    "start": "2026-12-15T18:50:27+00:00",
+    "end": "2026-12-15T21:52:03+00:00",
+    "article_count": 10
+  },
+  "quiet": false,
+  "headline": "다우 지수와 나스닥 지수가 올해 하락세로 돌아섰고, 나스닥100에 '데스크로스'가 나타났어요",
+  "mood": {
+    "label": "다소 비관",
+    "score": -1,
+    "confidence": "medium",
+    "change_vs_last": "same",
+    "reasons": [
+      "다우 지수와 나스닥 지수가 올해 수익률 기준으로 하락 전환했고, 한 전문가는 '하락 추세에 있다'고 말했어요.",
+      "나스닥100에 '데스크로스'(단기 이동평균선이 장기 이동평균선 아래로 내려가는 약세 신호)가 나타나 기술주 매도세가 커지고 있어요.",
+      "마이크론 실적을 앞두고 메모리 반도체 침체 우려가 커졌고, 유나이티드헬스의 2027 실적 전망도 엇갈렸어요."
+    ]
+  },
+  "top_issues": [
+    {
+      "issue_id": "i178",
+      "title": "다우·나스닥 올해 하락 전환, 매도세",
+      "status": "escalating",
+      "what": "다우 지수와 나스닥 지수가 올해 수익률 기준으로 마이너스로 돌아섰어요. 나스닥100은 2025년 4월 관세(tariff) 충격 이후 처음으로 '데스크로스'가 나타났어요.",
+      "why_it_matters": "주요 지수가 연초 대비 하락하고 기술주 약세 신호까지 겹쳐서, 투자 심리가 더 위축될 수 있어요.",
+      "sources": [
+        {
+          "id": "cec69d8ea583",
+          "outlet": "MarketWatch",
+          "title": "Dow and Nasdaq turn negative for 2026 as sellers seize control of the stock market",
+          "url": "https://www.marketwatch.com/story/dow-and-nasdaq-turn-negative-for-2026-as-sellers-seize-control-of-the-stock-market-841cfe05?mod=mw_rss_topstories"
+        },
+        {
+          "id": "b1ae045e2e0a",
+          "outlet": "MarketWatch",
+          "title": "Nasdaq-100 forms ‘death cross’ in worrying sign for tech stocks",
+          "url": "https://www.marketwatch.com/story/nasdaq-100-forms-death-cross-in-worrying-sign-for-tech-stocks-7309ae68?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i215",
+      "title": "유나이티드헬스 2027 전망, 비용 절감",
+      "status": "new",
+      "what": "유나이티드헬스(UnitedHealth)가 투자자 설명회를 앞두고 엇갈린 내용의 2027년 실적 전망(guidance)을 내놓았어요. 비용 절감에도 나서고 있어요.",
+      "why_it_matters": "대형 건강보험사의 전망은 헬스케어 업종 전반의 분위기를 가늠하는 단서가 돼요.",
+      "sources": [
+        {
+          "id": "bd4216669ea5",
+          "outlet": "CNBC",
+          "title": "UnitedHealth issues mixed 2027 outlook as it cuts costs",
+          "url": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i216",
+      "title": "유나이티드헬스 메디케어 사기 소송 기각",
+      "status": "new",
+      "what": "법원이 유나이티드헬스를 상대로 한 메디케어(Medicare, 미국 노인 공공 건강보험) 사기 소송을 기각했어요. 이 회사는 민간 메디케어 어드밴티지 플랜 지급금과 관련해 정부에 수십억 달러를 과다 청구했다는 의혹을 받았어요.",
+      "why_it_matters": "대형 보험사의 법적 부담이 줄어든다는 점에서 해당 기업에는 긍정적인 소식이에요.",
+      "sources": [
+        {
+          "id": "b1aec12d2e49",
+          "outlet": "The New York Times",
+          "title": "Judge Dismisses Medicare Fraud Lawsuit Against UnitedHealth",
+          "url": "https://www.nytimes.com/2026/12/15/business/united-healthcare-medicare-billing-lawsuit.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i174",
+      "title": "마이크론 실적 앞두고 메모리 침체 우려",
+      "status": "ongoing",
+      "what": "마이크론(Micron)의 실적(earnings) 발표를 앞두고 메모리 반도체 경기 둔화 우려가 커지고 있어요. 모건스탠리(Morgan Stanley)는 낙관을 유지하지만 월가의 시각은 나빠졌어요.",
+      "why_it_matters": "메모리 반도체 업황 우려는 최근 이어지는 기술주 약세와 맞물려 시장 부담을 키울 수 있어요.",
+      "sources": [
+        {
+          "id": "8adc1f6e035f",
+          "outlet": "MarketWatch",
+          "title": "Micron’s earnings will put a new memory-chip debate on display as downturn fears creep in",
+          "url": "https://www.marketwatch.com/story/microns-earnings-will-put-a-new-memory-chip-debate-on-display-as-downturn-fears-creep-in-eae747ff?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i218",
+      "title": "암 다중 검진 혈액검사, 메디케어 적용 가능",
+      "status": "new",
+      "what": "여러 암을 함께 검진하는 갈레리(Galleri) 혈액검사가 미국 식품의약국(FDA)의 승인을 받았고, 곧 메디케어 적용을 받을 수 있어요.",
+      "why_it_matters": "검사 비용 부담이 줄어 의료 접근성이 좋아질 수 있어요.",
+      "sources": [
+        {
+          "id": "a1ded8124fee",
+          "outlet": "MarketWatch",
+          "title": "A blood test that screens for several cancers could soon be covered by Medicare",
+          "url": "https://www.marketwatch.com/story/a-blood-test-that-screens-for-several-cancers-could-soon-be-covered-by-medicare-9d07cf44?mod=mw_rss_topstories"
+        }
+      ]
+    }
+  ],
+  "changes_since_last": "직전 브리핑은 물가와 연준 전망이 중심이었는데, 이번에는 다우 지수·나스닥 지수의 올해 하락 전환과 기술주 약세 신호가 중심이에요.",
+  "alert": {
+    "level": "alert",
+    "reason": "중요도 5의 부정 이슈로, 다우 지수와 나스닥 지수가 올해 하락 전환하고 나스닥100에 데스크로스가 나타났어요."
+  },
+  "watchlist": [
+    "마이크론의 실적 발표에서 메모리 반도체 업황에 대한 언급이 어떻게 나오는지 지켜봐요.",
+    "유나이티드헬스가 수요일 열 투자자 설명회에서 2027년 전망과 비용 절감 계획을 어떻게 설명하는지 지켜봐요.",
+    "다우 지수와 나스닥 지수의 매도세가 이어질지 지켜봐요."
+  ],
+  "stats": {
+    "picked": 10,
+    "kept": 7,
+    "issues": 6
+  }
+}

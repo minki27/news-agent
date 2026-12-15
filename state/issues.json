@@ -1,5 +1,5 @@
 {
-  "next_id": 215,
+  "next_id": 219,
   "issues": {
     "i158": {
       "first_seen_at": "2026-12-11T18:50:29+00:00",
@@ -18,9 +18,9 @@
     "i174": {
       "first_seen_at": "2026-12-13T15:50:27+00:00",
       "max_importance": 4,
-      "title_ko": "마이크론 실적 발표 앞두고 기대 고조",
-      "last_seen_at": "2026-12-13T15:50:27+00:00",
-      "last_direction": "positive"
+      "title_ko": "마이크론 실적 앞두고 메모리 침체 우려",
+      "last_seen_at": "2026-12-15T21:52:03+00:00",
+      "last_direction": "mixed"
     },
     "i175": {
       "first_seen_at": "2026-12-13T15:50:27+00:00",
@@ -46,8 +46,8 @@
     "i178": {
       "first_seen_at": "2026-12-14T14:56:04+00:00",
       "max_importance": 5,
-      "title_ko": "증시 매도세 심화, 주요 지수 저점 우려",
-      "last_seen_at": "2026-12-15T00:50:36+00:00",
+      "title_ko": "다우·나스닥 올해 하락 전환, 매도세",
+      "last_seen_at": "2026-12-15T21:52:03+00:00",
       "last_direction": "negative"
     },
     "i179": {
@@ -301,6 +301,34 @@
       "title_ko": "신임 연준 의장, 소통 방식 개편 추진",
       "last_seen_at": "2026-12-15T18:50:27+00:00",
       "last_direction": "neutral"
+    },
+    "i215": {
+      "first_seen_at": "2026-12-15T21:52:03+00:00",
+      "max_importance": 4,
+      "title_ko": "유나이티드헬스 2027 전망, 비용 절감",
+      "last_seen_at": "2026-12-15T21:52:03+00:00",
+      "last_direction": "mixed"
+    },
+    "i216": {
+      "first_seen_at": "2026-12-15T21:52:03+00:00",
+      "max_importance": 3,
+      "title_ko": "유나이티드헬스 메디케어 사기 소송 기각",
+      "last_seen_at": "2026-12-15T21:52:03+00:00",
+      "last_direction": "positive"
+    },
+    "i217": {
+      "first_seen_at": "2026-12-15T21:52:03+00:00",
+      "max_importance": 2,
+      "title_ko": "랜드 폴, 부유층 자녀 사회보장 제외 제안",
+      "last_seen_at": "2026-12-15T21:52:03+00:00",
+      "last_direction": "neutral"
+    },
+    "i218": {
+      "first_seen_at": "2026-12-15T21:52:03+00:00",
+      "max_importance": 2,
+      "title_ko": "암 다중 검진 혈액검사, 메디케어 적용 가능",
+      "last_seen_at": "2026-12-15T21:52:03+00:00",
+      "last_direction": "positive"
     }
   }
 }
