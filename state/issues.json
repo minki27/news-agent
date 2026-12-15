@@ -1,47 +1,12 @@
 {
-  "next_id": 196,
+  "next_id": 200,
   "issues": {
-    "i60": {
-      "first_seen_at": "2026-12-05T00:59:10+00:00",
-      "max_importance": 3,
-      "title_ko": "23/5 야간 거래, 아시아 투자자 중심",
-      "last_seen_at": "2026-12-11T21:53:10+00:00",
-      "last_direction": "neutral"
-    },
-    "i84": {
-      "first_seen_at": "2026-12-08T19:07:17+00:00",
-      "max_importance": 4,
-      "title_ko": "엔비디아 칩 공급 방식 변경, 매출 영향",
-      "last_seen_at": "2026-12-11T23:57:10+00:00",
-      "last_direction": "mixed"
-    },
-    "i134": {
-      "first_seen_at": "2026-12-10T21:54:06+00:00",
-      "max_importance": 4,
-      "title_ko": "메릴랜드 실업수당 시스템 사이버 공격",
-      "last_seen_at": "2026-12-11T21:53:10+00:00",
-      "last_direction": "negative"
-    },
-    "i145": {
-      "first_seen_at": "2026-12-11T12:59:40+00:00",
-      "max_importance": 4,
-      "title_ko": "프린시펄 401(k) 9일째 접속 장애",
-      "last_seen_at": "2026-12-11T23:57:10+00:00",
-      "last_direction": "negative"
-    },
     "i158": {
       "first_seen_at": "2026-12-11T18:50:29+00:00",
       "max_importance": 4,
       "title_ko": "쿡 연준 이사 청문회, DOJ 사건 없음",
       "last_seen_at": "2026-12-14T14:56:04+00:00",
       "last_direction": "negative"
-    },
-    "i160": {
-      "first_seen_at": "2026-12-11T18:50:29+00:00",
-      "max_importance": 3,
-      "title_ko": "넷플릭스 월드컵 중계권, 대가 의문",
-      "last_seen_at": "2026-12-11T23:57:10+00:00",
-      "last_direction": "mixed"
     },
     "i162": {
       "first_seen_at": "2026-12-11T18:50:29+00:00",
@@ -50,40 +15,12 @@
       "last_seen_at": "2026-12-12T15:06:42+00:00",
       "last_direction": "mixed"
     },
-    "i163": {
-      "first_seen_at": "2026-12-11T21:53:10+00:00",
-      "max_importance": 4,
-      "title_ko": "10년물 국채금리 12월 급락",
-      "last_seen_at": "2026-12-11T21:53:10+00:00",
-      "last_direction": "mixed"
-    },
     "i164": {
       "first_seen_at": "2026-12-11T21:53:10+00:00",
       "max_importance": 3,
       "title_ko": "상원의원들, 엔비디아 대중국 칩 판매 중단 촉구",
       "last_seen_at": "2026-12-14T21:50:27+00:00",
       "last_direction": "negative"
-    },
-    "i165": {
-      "first_seen_at": "2026-12-11T21:53:10+00:00",
-      "max_importance": 3,
-      "title_ko": "릴리 Foundayo, 2형 당뇨병 승인",
-      "last_seen_at": "2026-12-11T21:53:10+00:00",
-      "last_direction": "positive"
-    },
-    "i166": {
-      "first_seen_at": "2026-12-11T21:53:10+00:00",
-      "max_importance": 1,
-      "title_ko": "연준, 퍼스트 뱅코프 신청 승인",
-      "last_seen_at": "2026-12-11T21:53:10+00:00",
-      "last_direction": "neutral"
-    },
-    "i167": {
-      "first_seen_at": "2026-12-11T23:57:10+00:00",
-      "max_importance": 2,
-      "title_ko": "S&P500 하락 속 5% 넘게 오른 19종목",
-      "last_seen_at": "2026-12-11T23:57:10+00:00",
-      "last_direction": "mixed"
     },
     "i168": {
       "first_seen_at": "2026-12-12T15:06:42+00:00",
@@ -157,9 +94,9 @@
     },
     "i178": {
       "first_seen_at": "2026-12-14T14:56:04+00:00",
-      "max_importance": 4,
-      "title_ko": "12월 증시 부진, 나스닥 약세 신호",
-      "last_seen_at": "2026-12-14T14:56:04+00:00",
+      "max_importance": 5,
+      "title_ko": "증시 매도세 심화, 주요 지수 저점 우려",
+      "last_seen_at": "2026-12-15T00:50:36+00:00",
       "last_direction": "negative"
     },
     "i179": {
@@ -277,9 +214,37 @@
     "i195": {
       "first_seen_at": "2026-12-14T21:50:27+00:00",
       "max_importance": 3,
-      "title_ko": "오라클, 실적 호조와 클라우드 계약",
-      "last_seen_at": "2026-12-14T21:50:27+00:00",
+      "title_ko": "오라클 실적 호조, AI 트레이드에 호재",
+      "last_seen_at": "2026-12-15T00:50:36+00:00",
       "last_direction": "positive"
+    },
+    "i196": {
+      "first_seen_at": "2026-12-15T00:50:36+00:00",
+      "max_importance": 3,
+      "title_ko": "트럼프 미디어, 핵융합 기업 TAE와 합병 추진",
+      "last_seen_at": "2026-12-15T00:50:36+00:00",
+      "last_direction": "neutral"
+    },
+    "i197": {
+      "first_seen_at": "2026-12-15T00:50:36+00:00",
+      "max_importance": 2,
+      "title_ko": "사회보장 개편안, 증세와 급여 인상 병행",
+      "last_seen_at": "2026-12-15T00:50:36+00:00",
+      "last_direction": "mixed"
+    },
+    "i198": {
+      "first_seen_at": "2026-12-15T00:50:36+00:00",
+      "max_importance": 2,
+      "title_ko": "주택금융청 예산 삭감, 사기 조사 150건 중단",
+      "last_seen_at": "2026-12-15T00:50:36+00:00",
+      "last_direction": "negative"
+    },
+    "i199": {
+      "first_seen_at": "2026-12-15T00:50:36+00:00",
+      "max_importance": 2,
+      "title_ko": "트럼프 주니어 연계 기업, 연방 자금 수령",
+      "last_seen_at": "2026-12-15T00:50:36+00:00",
+      "last_direction": "neutral"
     }
   }
 }
