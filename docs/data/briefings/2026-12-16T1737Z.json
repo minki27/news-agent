@@ -1,0 +1,125 @@
+{
+  "id": "2026-12-16T1737Z",
+  "generated_at": "2026-12-16T17:37:21+00:00",
+  "window": {
+    "start": "2026-12-16T09:50:37+00:00",
+    "end": "2026-12-16T17:37:21+00:00",
+    "article_count": 51
+  },
+  "quiet": false,
+  "headline": "연준이 금리 인상에 나설 것으로 예상되고 유럽·영국·일본도 올릴 전망이라, 긴축 압력이 커질 수 있어요",
+  "mood": {
+    "label": "다소 비관",
+    "score": -1,
+    "confidence": "medium",
+    "change_vs_last": "same",
+    "reasons": [
+      "연준(Federal Reserve)이 금리 인상을 할 것으로 예상되는데, 인상이 물가 상승률(인플레이션)을 빨리 낮추지 못하고 경기를 해칠 수 있다는 우려도 나왔어요.",
+      "유럽중앙은행(ECB), 영란은행(Bank of England), 일본은행(Bank of Japan)이 이번 주 함께 금리를 올릴 것으로 전망돼 글로벌 긴축 압력이 커질 수 있어요.",
+      "기업 경영진 대상 설문 두 건에서 연말 분위기가 침울한 것으로 나타났고, 마켓워치(MarketWatch)는 미국 경제가 연말에 휘청이는 것으로 보인다고 전했어요."
+    ]
+  },
+  "top_issues": [
+    {
+      "issue_id": "i175",
+      "title": "연준 금리 인상 예상, FOMC 성명 발표",
+      "status": "ongoing",
+      "what": "NPR은 연준이 수요일 금리를 올릴 것으로 예상된다고 전했어요. 별도로 연준은 연방공개시장위원회(FOMC) 성명을 발표했지만, 입력된 기사에는 성명의 구체적인 내용이 담겨 있지 않아요.",
+      "why_it_matters": "금리가 오르면 자동차 대출이나 신용카드 잔액 같은 차입 비용이 늘 수 있고, 마켓워치는 금리 인상이 공급 요인에서 비롯된 물가 압력에는 효과가 제한적이라고 짚었어요.",
+      "sources": [
+        {
+          "id": "7d236629684d",
+          "outlet": "Federal Reserve",
+          "title": "Federal Reserve issues FOMC statement",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+        },
+        {
+          "id": "1da65ad3227c",
+          "outlet": "NPR",
+          "title": "Federal Reserve expected to raise interest rates",
+          "url": "https://www.npr.org/2026/12/09/nx-s1-6069514/federal-reserve-expected-to-raise-interest-rates"
+        },
+        {
+          "id": "b5dae4c44402",
+          "outlet": "MarketWatch",
+          "title": "Fed rate hikes may not quickly bring down inflation — and could damage the economy instead",
+          "url": "https://www.marketwatch.com/story/fed-rate-hikes-may-not-quickly-bring-down-inflation-and-could-damage-the-economy-instead-6c5a892a?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i219",
+      "title": "ECB·영란은행·일본은행 동시 인상 전망",
+      "status": "new",
+      "what": "유럽중앙은행(European Central Bank, ECB), 영란은행(Bank of England), 일본은행(Bank of Japan)이 모두 이번 주 금리를 올릴 것으로 예상돼요.",
+      "why_it_matters": "주요 중앙은행이 함께 금리를 올리면 글로벌 긴축 압력이 커질 수 있어서 미국 시장에도 영향을 줄 수 있어요.",
+      "sources": [
+        {
+          "id": "ae3c34738040",
+          "outlet": "MarketWatch",
+          "title": "Global central banks are poised for a rare wave of synchronized rate hikes. Here is what markets expect.",
+          "url": "https://www.marketwatch.com/story/global-central-banks-are-poised-for-a-rare-wave-of-synchronized-rate-hikes-here-is-what-markets-expect-7bd13d3b?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i220",
+      "title": "12월 경기 설문, 기업 경영진 분위기 침체",
+      "status": "new",
+      "what": "최고경영진을 대상으로 한 새 설문 두 건에서 연말 분위기가 침울한 것으로 나타났어요. 마켓워치는 미국 경제가 연말에 휘청이는 것으로 보인다고 전했어요.",
+      "why_it_matters": "기업 경영진의 심리가 식으면 투자와 고용 결정에 영향을 줄 수 있어요.",
+      "sources": [
+        {
+          "id": "755190c698a7",
+          "outlet": "MarketWatch",
+          "title": "Not-so-merry Christmas? U.S. economy appears to stumble at the end of the year.",
+          "url": "https://www.marketwatch.com/story/not-so-merry-christmas-u-s-economy-appears-to-stumble-at-the-end-of-the-year-db55f113?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i206",
+      "title": "CNBC 설문, 워시 의장 C+ 평가",
+      "status": "ongoing",
+      "what": "CNBC 연준 설문 응답자들이 케빈 워시(Kevin Warsh) 연준 의장의 통화정책 전반에 C+를 줬어요. 트럼프 대통령의 압박이 다시 커졌지만 워시 의장이 금리 문제에서 또 뜻을 굽히지 않을 것으로 보인다고 해요.",
+      "why_it_matters": "연준 의장이 정치적 압박에도 독립적으로 판단하는지가 금리 결정에 대한 시장의 신뢰와 연결돼요.",
+      "sources": [
+        {
+          "id": "cc9e63466ad0",
+          "outlet": "CNBC",
+          "title": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again",
+          "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i174",
+      "title": "마이크론, 애플과 85억 달러 칩 계약",
+      "status": "ongoing",
+      "what": "마이크론(Micron)이 애플(Apple)과 85억 달러 규모의 칩 계약을 공개했고, 마이크론 주가가 급등했어요(zooms).",
+      "why_it_matters": "애플은 메모리 칩 가격 상승이 수익성에 부담을 줬다고 밝혀 온 만큼, 이번 계약은 두 회사 모두에게 의미가 있어요.",
+      "sources": [
+        {
+          "id": "f5b0c9d06bd5",
+          "outlet": "MarketWatch",
+          "title": "Micron’s stock zooms as the company reveals an $8.5 billion chip deal with Apple",
+          "url": "https://www.marketwatch.com/story/microns-stock-zooms-higher-as-the-company-reveals-an-8-5-billion-chip-deal-with-apple-1fe7bc7a?mod=mw_rss_topstories"
+        }
+      ]
+    }
+  ],
+  "changes_since_last": "직전 브리핑은 다우 지수와 나스닥 지수의 하락세 전환이 중심이었고, 이번에는 연준과 주요국 중앙은행의 금리 인상 예상이 중심으로 바뀌었어요.",
+  "alert": {
+    "level": "alert",
+    "reason": "연준의 금리 인상 예상과 FOMC 성명 발표가 중요도 5의 부정 이슈로 분류됐어요."
+  },
+  "watchlist": [
+    "연준이 수요일 실제로 금리를 올리는지와 FOMC 성명의 구체적인 내용",
+    "ECB, 영란은행, 일본은행이 이번 주 예상대로 금리를 올리는지"
+  ],
+  "stats": {
+    "picked": 40,
+    "kept": 26,
+    "issues": 23
+  }
+}
