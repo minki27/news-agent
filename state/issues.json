@@ -1,5 +1,5 @@
 {
-  "next_id": 263,
+  "next_id": 266,
   "issues": {
     "i158": {
       "first_seen_at": "2026-12-11T18:50:29+00:00",
@@ -501,9 +501,9 @@
     "i245": {
       "first_seen_at": "2026-12-17T00:38:16+00:00",
       "max_importance": 4,
-      "title_ko": "러트닉 상원 청문회, 엔비디아 수출통제 추궁",
-      "last_seen_at": "2026-12-17T12:55:31+00:00",
-      "last_direction": "negative"
+      "title_ko": "러트닉 청문회, AI 칩 수출통제 추궁",
+      "last_seen_at": "2026-12-17T13:48:49+00:00",
+      "last_direction": "neutral"
     },
     "i246": {
       "first_seen_at": "2026-12-17T00:38:16+00:00",
@@ -564,9 +564,9 @@
     "i254": {
       "first_seen_at": "2026-12-17T12:55:31+00:00",
       "max_importance": 3,
-      "title_ko": "EU, 틱톡에 역대 최대 20억 달러 과징금",
-      "last_seen_at": "2026-12-17T12:55:31+00:00",
-      "last_direction": "negative"
+      "title_ko": "EU, 틱톡에 20억 달러 과징금",
+      "last_seen_at": "2026-12-17T13:48:49+00:00",
+      "last_direction": "neutral"
     },
     "i255": {
       "first_seen_at": "2026-12-17T12:55:31+00:00",
@@ -622,6 +622,27 @@
       "max_importance": 1,
       "title_ko": "공항 리모델링에도 지연·혼잡 지속",
       "last_seen_at": "2026-12-17T12:55:31+00:00",
+      "last_direction": "neutral"
+    },
+    "i263": {
+      "first_seen_at": "2026-12-17T13:48:49+00:00",
+      "max_importance": 4,
+      "title_ko": "ECB, 올해 세 번째 금리 인상",
+      "last_seen_at": "2026-12-17T13:48:49+00:00",
+      "last_direction": "negative"
+    },
+    "i264": {
+      "first_seen_at": "2026-12-17T13:48:49+00:00",
+      "max_importance": 2,
+      "title_ko": "디즈니·워너, 극장 개봉 맞대결",
+      "last_seen_at": "2026-12-17T13:48:49+00:00",
+      "last_direction": "neutral"
+    },
+    "i265": {
+      "first_seen_at": "2026-12-17T13:48:49+00:00",
+      "max_importance": 2,
+      "title_ko": "식품업계, 단백질 수프로 변신",
+      "last_seen_at": "2026-12-17T13:48:49+00:00",
       "last_direction": "neutral"
     }
   }

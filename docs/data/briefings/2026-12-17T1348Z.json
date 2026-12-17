@@ -1,0 +1,114 @@
+{
+  "id": "2026-12-17T1348Z",
+  "generated_at": "2026-12-17T13:48:49+00:00",
+  "window": {
+    "start": "2026-12-17T12:55:31+00:00",
+    "end": "2026-12-17T13:48:49+00:00",
+    "article_count": 5
+  },
+  "quiet": false,
+  "headline": "유럽중앙은행이 올해 세 번째로 금리를 올리며 에너지 가격발 물가 압력에 대한 경계가 커졌어요",
+  "mood": {
+    "label": "중립",
+    "score": 0,
+    "confidence": "low",
+    "change_vs_last": "better",
+    "reasons": [
+      "유럽중앙은행(European Central Bank, ECB)이 올해 세 번째로 금리 인상을 단행했고, 기사는 주요 중앙은행들이 높은 에너지 가격과 싸우고 있다고 전해요.",
+      "높은 에너지 가격이 더 넓은 물가 상승(인플레이션)으로 번질 수 있다는 우려가 기사에 담겨 있어요.",
+      "그 외 이슈는 청문회, 과징금, 극장가, 식품업계 소식 등으로 시장 방향을 크게 흔드는 내용은 아니어서 전체 분위기는 중립이에요."
+    ]
+  },
+  "top_issues": [
+    {
+      "issue_id": "i263",
+      "title": "ECB, 올해 세 번째 금리 인상",
+      "status": "new",
+      "what": "유럽중앙은행(European Central Bank, ECB)이 올해 세 번째로 금리를 올렸어요. 기사는 주요 중앙은행들이 높은 에너지 가격이 더 넓은 물가 상승으로 번질 수 있다는 위험과 싸우고 있다고 전해요.",
+      "why_it_matters": "주요 중앙은행들이 물가 압력에 맞서고 있다는 신호라서, 글로벌 금융시장과 성장에 부담이 될 수 있어요.",
+      "sources": [
+        {
+          "id": "d7d5260e65f5",
+          "outlet": "The New York Times",
+          "title": "European Central Bank Raises Rates for Third Time This Year",
+          "url": "https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i245",
+      "title": "러트닉 청문회, AI 칩 수출통제 추궁",
+      "status": "ongoing",
+      "what": "하워드 러트닉(Howard Lutnick) 상무장관이 상원 청문회에서 여야 모두의 면밀한 질의를 받을 것으로 예상돼요. 특히 첨단 AI 반도체 수출통제가 쟁점이에요.",
+      "why_it_matters": "수출통제 방향에 따라 AI 반도체 업계의 사업 환경이 달라질 수 있어요.",
+      "sources": [
+        {
+          "id": "1d6d96c204bf",
+          "outlet": "The New York Times",
+          "title": "Howard Lutnick in the Hot Seat",
+          "url": "https://www.nytimes.com/2026/12/17/business/dealbook/lutnick-testimony-congress.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i254",
+      "title": "EU, 틱톡에 20억 달러 과징금",
+      "status": "ongoing",
+      "what": "유럽연합(EU)이 틱톡(TikTok)에 디지털서비스법(Digital Services Act) 위반으로 20억 달러 과징금을 부과했어요. 이 법에 따라 부과된 과징금 중 가장 큰 규모이고, 무한 스크롤 기능을 없애라는 명령도 함께 내렸어요.",
+      "why_it_matters": "대형 플랫폼에 대한 규제가 강해지고 있다는 신호라서, 다른 빅테크 기업의 서비스 설계에도 영향을 줄 수 있어요.",
+      "sources": [
+        {
+          "id": "e67e039fb36b",
+          "outlet": "MarketWatch",
+          "title": "Why the E.U. just fined TikTok $2 billion for acting like a ‘slot machine’ — and ordered it to kill infinite scroll",
+          "url": "https://www.marketwatch.com/story/why-the-e-u-just-fined-tiktok-2-billion-for-acting-like-a-slot-machine-and-ordered-it-to-kill-infinite-scroll-a0166743?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i264",
+      "title": "디즈니·워너, 극장 개봉 맞대결",
+      "status": "new",
+      "what": "디즈니·마블의 '어벤져스: 둠스데이(Avengers: Doomsday)'와 워너브라더스의 '듄: 파트 3(Dune: Part Three)'가 금요일에 나란히 극장에서 개봉해요. 기사는 이를 할리우드가 기대하는 개봉 주말로 소개해요.",
+      "why_it_matters": "두 대작의 흥행 성적이 영화 업계의 극장 수익 흐름을 가늠하는 지표가 될 수 있어요.",
+      "sources": [
+        {
+          "id": "f36032b97bd7",
+          "outlet": "CNBC",
+          "title": "'Dunesday' pits Disney against Warner Bros. on Hollywood's highly anticipated opening weekend",
+          "url": "https://www.cnbc.com/2026/12/17/dunesday-disney-vs-warner-bros-opening-weekend.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i265",
+      "title": "식품업계, 단백질 수프로 변신",
+      "status": "new",
+      "what": "주요 식품 브랜드들이 수프에 더 건강한 재료를 넣어, 단백질을 찾는 소비자를 겨냥한 사계절 제품으로 만들려 하고 있어요.",
+      "why_it_matters": "단백질에 대한 소비자 수요가 식품 제품 전략을 바꾸고 있음을 보여줘요.",
+      "sources": [
+        {
+          "id": "a5a87376bcc6",
+          "outlet": "MarketWatch",
+          "title": "The soup aisle is getting a makeover thanks to America’s unyielding quest for protein",
+          "url": "https://www.marketwatch.com/story/the-soup-aisle-is-getting-a-makeover-thanks-to-americas-unyielding-quest-for-protein-0d2a4f1a?mod=mw_rss_topstories"
+        }
+      ]
+    }
+  ],
+  "changes_since_last": "직전에는 영란은행의 금리 동결과 소비 둔화 신호로 '다소 비관'이었지만, 이번에는 ECB 금리 인상이 부담이면서도 다른 이슈의 충격이 크지 않아 '중립'으로 나아졌어요.",
+  "alert": {
+    "level": "watch",
+    "reason": "ECB의 올해 세 번째 금리 인상과 에너지발 물가 압력 우려는 주의해서 볼 필요가 있어요."
+  },
+  "watchlist": [
+    "높은 에너지 가격이 더 넓은 물가 상승으로 번지는지, 다른 주요 중앙은행들이 어떻게 대응하는지 지켜봐야 해요.",
+    "러트닉 상무장관 청문회에서 AI 반도체 수출통제를 두고 어떤 질의와 답변이 오가는지 지켜봐야 해요.",
+    "금요일 개봉하는 '어벤져스: 둠스데이'와 '듄: 파트 3'의 개봉 주말 흥행 성적을 지켜봐야 해요."
+  ],
+  "stats": {
+    "picked": 5,
+    "kept": 5,
+    "issues": 5
+  }
+}
