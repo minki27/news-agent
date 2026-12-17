@@ -1,0 +1,127 @@
+{
+  "id": "2026-12-17T1851Z",
+  "generated_at": "2026-12-17T18:51:19+00:00",
+  "window": {
+    "start": "2026-12-17T15:58:29+00:00",
+    "end": "2026-12-17T18:51:19+00:00",
+    "article_count": 13
+  },
+  "quiet": false,
+  "headline": "중국산 자동차 금지법이 의회를 통과하고, AI 붐이 수입품 물가를 끌어올리며 물가 부담이 커지고 있어요",
+  "mood": {
+    "label": "다소 비관",
+    "score": -1,
+    "confidence": "low",
+    "change_vs_last": "worse",
+    "reasons": [
+      "AI 투자 붐으로 핵심 수입품 가격이 기록상 가장 빠른 속도로 오르고 있어 물가 부담이 더 커질 수 있어요.",
+      "상원 은행위원회가 상무장관 러트닉(Howard Lutnick)의 엔비디아(Nvidia) 관련 대응을 강하게 따지면서 정책 불확실성이 이어지고 있어요.",
+      "중국산 자동차 금지법과 폭스바겐의 미국 생산 계획은 자국 산업 보호 측면의 긍정 요인이지만, 영향이 엇갈려 분위기를 끌어올리기엔 제한적이에요."
+    ]
+  },
+  "top_issues": [
+    {
+      "issue_id": "i241",
+      "title": "의회, 중국산 자동차 금지법 통과",
+      "status": "ongoing",
+      "what": "미국 의회가 중국 기업의 자동차를 최소 2042년까지 미국에 들이지 못하게 하는 법안을 통과시켜 트럼프 대통령에게 보냈어요. 법안 이름은 커넥티드 차량 보안법(Connected Vehicle Security Act of 2026)이고 여야 양당이 함께 처리했어요.",
+      "why_it_matters": "미국 자동차 산업을 보호하는 강한 보호무역 조치라서 미국 자동차 시장과 대중국 무역 관계에 영향을 줄 수 있어요.",
+      "sources": [
+        {
+          "id": "abe583889b70",
+          "outlet": "The New York Times",
+          "title": "Congress Sends Bill Banning Chinese Cars to Trump",
+          "url": "https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html"
+        },
+        {
+          "id": "f21be80d1aeb",
+          "outlet": "CNBC",
+          "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+          "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i245",
+      "title": "러트닉, 엔비디아 관련 상원 청문회",
+      "status": "ongoing",
+      "what": "상무장관 하워드 러트닉(Howard Lutnick)이 상원 은행위원회(Senate Banking Committee) 청문회에서 엔비디아(Nvidia)와의 관계, 엔비디아 칩이 수출 통제를 우회한다는 의혹에 대해 날카로운 질문을 받았어요. 위원회는 엔비디아 이사회 관계자와 상무부 관계자 등에게도 증언을 요청했어요.",
+      "why_it_matters": "반도체 수출 통제와 관련한 정책 불확실성이 커질 수 있어서 반도체·AI 업종에 부담이 될 수 있어요.",
+      "sources": [
+        {
+          "id": "3f07ba8b85f5",
+          "outlet": "NPR",
+          "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia"
+        },
+        {
+          "id": "3ff809fcd5a6",
+          "outlet": "The New York Times",
+          "title": "Senators Ask Nvidia’s Board and Others to Testify",
+          "url": "https://www.nytimes.com/2026/12/17/technology/nvidia-board-testify-senate.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i269",
+      "title_ko": "AI 붐에 핵심 수입품 물가 최고 상승",
+      "title": "AI 붐에 핵심 수입품 물가 최고 상승",
+      "status": "new",
+      "what": "인공지능(AI) 분야의 역사적인 투자 붐 때문에 미국의 핵심 수입품 가격이 기록상 가장 빠른 속도로 오르고 있어요. 기사는 현재 물가 상승의 뿌리가 2025년 트럼프 행정부의 관세와 지난봄 이란과의 전쟁 이후 유가 급등에 있다고 설명해요.",
+      "why_it_matters": "이미 높은 물가 상승률(인플레이션)에 AI 투자가 부담을 더하고 있어서 물가 부담이 더 길어질 수 있어요.",
+      "sources": [
+        {
+          "id": "f0da7f5c4111",
+          "outlet": "MarketWatch",
+          "title": "AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
+          "url": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i270",
+      "title": "스텔란티스, 증자설 강력 부인",
+      "status": "new",
+      "what": "자동차 업체 스텔란티스(Stellantis)가 증자(새 주식을 발행해 자금을 모으는 일) 소문을 강하게 부인하며 증자를 검토하고 있지 않다고 밝혔어요. 이후 주가는 반등했어요.",
+      "why_it_matters": "자동차 업계에 자금 압박 우려가 퍼질 수 있던 소문이 일단 진정되었다는 점에서 의미가 있어요.",
+      "sources": [
+        {
+          "id": "5a920970822d",
+          "outlet": "CNBC",
+          "title": "Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise",
+          "url": "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i272",
+      "title": "FTC, 구글 어린이용 AI 출시 문제 제기",
+      "status": "new",
+      "what": "연방거래위원회(Federal Trade Commission, FTC)가 49쪽 분량의 고소장에서 구글(Google)이 어린이용으로 제미나이(Gemini) 챗봇을 홍보한 과정을 내부 문서로 제시했어요.",
+      "why_it_matters": "빅테크의 AI 서비스에 대한 규제 부담이 커질 수 있다는 신호예요.",
+      "sources": [
+        {
+          "id": "f39f9165b09b",
+          "outlet": "The New York Times",
+          "title": "Inside Google’s Decision to Roll Out A.I. for Kids",
+          "url": "https://www.nytimes.com/2026/12/17/technology/google-ai-search-schools.html"
+        }
+      ]
+    }
+  ],
+  "changes_since_last": "직전 브리핑의 '중립'에서 '다소 비관'으로 바뀌었고, 금리 중심이던 관심이 AI발 수입 물가 상승과 규제·정책 이슈로 넓어졌어요.",
+  "alert": {
+    "level": "watch",
+    "reason": "AI 붐에 따른 수입품 물가 상승과 러트닉 장관의 엔비디아 관련 청문회가 이어지고 있어 주의해서 볼 필요가 있어요."
+  },
+  "watchlist": [
+    "트럼프 대통령이 중국산 자동차 금지법에 서명하는지 지켜봐야 해요.",
+    "상원 은행위원회가 요청한 엔비디아 관계자와 상무부 관계자의 증언이 이뤄지는지 봐야 해요.",
+    "AI 투자 붐이 수입품 물가와 전반적인 물가 상승률에 어떻게 이어지는지 살펴봐야 해요."
+  ],
+  "stats": {
+    "picked": 13,
+    "kept": 9,
+    "issues": 7
+  }
+}

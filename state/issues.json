@@ -1,5 +1,5 @@
 {
-  "next_id": 269,
+  "next_id": 274,
   "issues": {
     "i164": {
       "first_seen_at": "2026-12-11T21:53:10+00:00",
@@ -374,9 +374,9 @@
     },
     "i241": {
       "first_seen_at": "2026-12-17T00:38:16+00:00",
-      "max_importance": 3,
-      "title_ko": "의회, 중국 자동차 미국 내 금지법 통과",
-      "last_seen_at": "2026-12-17T00:38:16+00:00",
+      "max_importance": 4,
+      "title_ko": "의회, 중국산 자동차 금지법 통과",
+      "last_seen_at": "2026-12-17T18:51:19+00:00",
       "last_direction": "mixed"
     },
     "i242": {
@@ -403,8 +403,8 @@
     "i245": {
       "first_seen_at": "2026-12-17T00:38:16+00:00",
       "max_importance": 4,
-      "title_ko": "러트닉, 엔비디아 칩 관리로 초당적 비판",
-      "last_seen_at": "2026-12-17T15:58:29+00:00",
+      "title_ko": "러트닉, 엔비디아 관련 상원 청문회",
+      "last_seen_at": "2026-12-17T18:51:19+00:00",
       "last_direction": "negative"
     },
     "i246": {
@@ -566,6 +566,41 @@
       "max_importance": 2,
       "title_ko": "마세라티, 중국 제휴 포함 부활 계획 공개",
       "last_seen_at": "2026-12-17T15:58:29+00:00",
+      "last_direction": "neutral"
+    },
+    "i269": {
+      "first_seen_at": "2026-12-17T18:51:19+00:00",
+      "max_importance": 3,
+      "title_ko": "AI 붐에 핵심 수입품 물가 최고 상승",
+      "last_seen_at": "2026-12-17T18:51:19+00:00",
+      "last_direction": "negative"
+    },
+    "i270": {
+      "first_seen_at": "2026-12-17T18:51:19+00:00",
+      "max_importance": 3,
+      "title_ko": "스텔란티스, 증자설 강력 부인",
+      "last_seen_at": "2026-12-17T18:51:19+00:00",
+      "last_direction": "neutral"
+    },
+    "i271": {
+      "first_seen_at": "2026-12-17T18:51:19+00:00",
+      "max_importance": 2,
+      "title_ko": "폭스바겐, 스카우트 공장서 아우디 생산",
+      "last_seen_at": "2026-12-17T18:51:19+00:00",
+      "last_direction": "positive"
+    },
+    "i272": {
+      "first_seen_at": "2026-12-17T18:51:19+00:00",
+      "max_importance": 2,
+      "title_ko": "FTC, 구글 어린이용 AI 출시 문제 제기",
+      "last_seen_at": "2026-12-17T18:51:19+00:00",
+      "last_direction": "negative"
+    },
+    "i273": {
+      "first_seen_at": "2026-12-17T18:51:19+00:00",
+      "max_importance": 2,
+      "title_ko": "웰스파고, 내년 AMD·브로드컴 선호",
+      "last_seen_at": "2026-12-17T18:51:19+00:00",
       "last_direction": "neutral"
     }
   }
