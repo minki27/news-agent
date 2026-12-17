@@ -1,5 +1,5 @@
 {
-  "next_id": 249,
+  "next_id": 263,
   "issues": {
     "i158": {
       "first_seen_at": "2026-12-11T18:50:29+00:00",
@@ -500,9 +500,9 @@
     },
     "i245": {
       "first_seen_at": "2026-12-17T00:38:16+00:00",
-      "max_importance": 2,
-      "title_ko": "러트닉 상무장관 희토류 거래 의혹",
-      "last_seen_at": "2026-12-17T00:38:16+00:00",
+      "max_importance": 4,
+      "title_ko": "러트닉 상원 청문회, 엔비디아 수출통제 추궁",
+      "last_seen_at": "2026-12-17T12:55:31+00:00",
       "last_direction": "negative"
     },
     "i246": {
@@ -524,6 +524,104 @@
       "max_importance": 2,
       "title_ko": "JP모건, 트럼프 계좌 폐쇄 관련 기록 공개",
       "last_seen_at": "2026-12-17T00:38:16+00:00",
+      "last_direction": "neutral"
+    },
+    "i249": {
+      "first_seen_at": "2026-12-17T12:55:31+00:00",
+      "max_importance": 4,
+      "title_ko": "영란은행, 예상 깨고 금리 4% 동결",
+      "last_seen_at": "2026-12-17T12:55:31+00:00",
+      "last_direction": "neutral"
+    },
+    "i250": {
+      "first_seen_at": "2026-12-17T12:55:31+00:00",
+      "max_importance": 3,
+      "title_ko": "증시, 시장 경기침체 위험 이중 반영",
+      "last_seen_at": "2026-12-17T12:55:31+00:00",
+      "last_direction": "negative"
+    },
+    "i251": {
+      "first_seen_at": "2026-12-17T12:55:31+00:00",
+      "max_importance": 3,
+      "title_ko": "헤지펀드 창업자, 채권 위험 보상 부족 경고",
+      "last_seen_at": "2026-12-17T12:55:31+00:00",
+      "last_direction": "negative"
+    },
+    "i252": {
+      "first_seen_at": "2026-12-17T12:55:31+00:00",
+      "max_importance": 3,
+      "title_ko": "모더나·머크 방광암 백신 임상 호조",
+      "last_seen_at": "2026-12-17T12:55:31+00:00",
+      "last_direction": "positive"
+    },
+    "i253": {
+      "first_seen_at": "2026-12-17T12:55:31+00:00",
+      "max_importance": 3,
+      "title_ko": "11월 소매판매 18개월 만에 최저 증가율",
+      "last_seen_at": "2026-12-17T12:55:31+00:00",
+      "last_direction": "mixed"
+    },
+    "i254": {
+      "first_seen_at": "2026-12-17T12:55:31+00:00",
+      "max_importance": 3,
+      "title_ko": "EU, 틱톡에 역대 최대 20억 달러 과징금",
+      "last_seen_at": "2026-12-17T12:55:31+00:00",
+      "last_direction": "negative"
+    },
+    "i255": {
+      "first_seen_at": "2026-12-17T12:55:31+00:00",
+      "max_importance": 2,
+      "title_ko": "제시 AWS 1조 달러 가능, 2,200억 달러 선투자",
+      "last_seen_at": "2026-12-17T12:55:31+00:00",
+      "last_direction": "mixed"
+    },
+    "i256": {
+      "first_seen_at": "2026-12-17T12:55:31+00:00",
+      "max_importance": 2,
+      "title_ko": "AI發 신입 일자리 감소, GDP 110억 달러 타격",
+      "last_seen_at": "2026-12-17T12:55:31+00:00",
+      "last_direction": "negative"
+    },
+    "i257": {
+      "first_seen_at": "2026-12-17T12:55:31+00:00",
+      "max_importance": 2,
+      "title_ko": "뉴욕시 의회, 아마존 배송 규제 법안 표결",
+      "last_seen_at": "2026-12-17T12:55:31+00:00",
+      "last_direction": "neutral"
+    },
+    "i258": {
+      "first_seen_at": "2026-12-17T12:55:31+00:00",
+      "max_importance": 2,
+      "title_ko": "고금리가 물가를 낮추는지 따져보다",
+      "last_seen_at": "2026-12-17T12:55:31+00:00",
+      "last_direction": "neutral"
+    },
+    "i259": {
+      "first_seen_at": "2026-12-17T12:55:31+00:00",
+      "max_importance": 2,
+      "title_ko": "경제 통계 측정 도구, 새 방식으로 개선",
+      "last_seen_at": "2026-12-17T12:55:31+00:00",
+      "last_direction": "positive"
+    },
+    "i260": {
+      "first_seen_at": "2026-12-17T12:55:31+00:00",
+      "max_importance": 2,
+      "title_ko": "AI로 공장 부지 탐색 속도 높인다",
+      "last_seen_at": "2026-12-17T12:55:31+00:00",
+      "last_direction": "positive"
+    },
+    "i261": {
+      "first_seen_at": "2026-12-17T12:55:31+00:00",
+      "max_importance": 1,
+      "title_ko": "라가르드 퇴임 앞둔 ECB의 성비 불균형",
+      "last_seen_at": "2026-12-17T12:55:31+00:00",
+      "last_direction": "neutral"
+    },
+    "i262": {
+      "first_seen_at": "2026-12-17T12:55:31+00:00",
+      "max_importance": 1,
+      "title_ko": "공항 리모델링에도 지연·혼잡 지속",
+      "last_seen_at": "2026-12-17T12:55:31+00:00",
       "last_direction": "neutral"
     }
   }
