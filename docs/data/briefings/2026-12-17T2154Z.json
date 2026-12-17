@@ -1,0 +1,120 @@
+{
+  "id": "2026-12-17T2154Z",
+  "generated_at": "2026-12-17T21:54:19+00:00",
+  "window": {
+    "start": "2026-12-17T19:59:54+00:00",
+    "end": "2026-12-17T21:54:19+00:00",
+    "article_count": 11
+  },
+  "quiet": false,
+  "headline": "증시는 큰 하락 뒤 반등하고 물가는 둔화됐지만, 재정적자 확대와 은행 규제 완화를 둘러싼 우려가 남아 있어요",
+  "mood": {
+    "label": "중립",
+    "score": 0,
+    "confidence": "low",
+    "change_vs_last": "better",
+    "reasons": [
+      "증시가 몇 주간의 큰 하락 뒤 반등해 투자심리가 일부 회복됐어요.",
+      "11월 소비자물가지수(CPI)가 소폭 내렸지만 가격 상승은 여전히 넓게 퍼져 있어요.",
+      "11월 재정적자가 전년보다 28% 늘었고, 주 실업급여 시스템 사이버공격 같은 부정 요인도 함께 있어요."
+    ]
+  },
+  "top_issues": [
+    {
+      "issue_id": "i274",
+      "title": "연준, 은행 자본규제 완화안 확정",
+      "status": "new",
+      "what": "연방준비제도(Federal Reserve, 연준)가 은행 자본규제를 완화하는 최종 규칙을 확정했어요. 연준 내부 의견은 갈렸어요.",
+      "why_it_matters": "은행들은 대출이 늘 것이라고 말하지만, 비판하는 쪽은 완충 자본이 줄어 시스템 위험이 커질 수 있다고 우려해요.",
+      "sources": [
+        {
+          "id": "fe369e32476c",
+          "outlet": "The New York Times",
+          "title": "Divided Fed Finalizes Looser Capital Rules for Banks",
+          "url": "https://www.nytimes.com/2026/12/10/business/banking-capital-rules-federal-reserve.html"
+        },
+        {
+          "id": "9e93363e538c",
+          "outlet": "Federal Reserve",
+          "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm"
+        }
+      ]
+    },
+    {
+      "issue_id": "i238",
+      "title": "11월 물가 둔화, 확산된 가격 상승",
+      "status": "ongoing",
+      "what": "11월 소비자물가지수(CPI)가 유가 하락에 힘입어 소폭 내렸어요. 하지만 에너지 비용이 다른 분야에도 영향을 주었고 가격 상승은 여전히 넓게 퍼져 있어요.",
+      "why_it_matters": "소비자들이 계속 지출하는 가운데 물가 부담이 완전히 가라앉지 않아 체감 물가가 이어질 수 있어요.",
+      "sources": [
+        {
+          "id": "c181786caaca",
+          "outlet": "The New York Times",
+          "title": "Inflation Eased in November, but Price Increases Remain Widespread",
+          "url": "https://www.nytimes.com/2026/12/10/business/economy/cpi-inflation-report-november.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i275",
+      "title": "증시, 큰 하락 뒤 반등",
+      "status": "new",
+      "what": "몇 주간 큰 하락이 이어진 뒤 증시가 반등했어요. S&P 500 지수는 2026년 상승분을 모두 잃을 위기에 있었어요.",
+      "why_it_matters": "증시 흐름은 투자심리와 가계 자산 인식에 영향을 줄 수 있어요.",
+      "sources": [
+        {
+          "id": "b7d3eb2415c6",
+          "outlet": "The New York Times",
+          "title": "Stocks Rally After Weeks of Steep Losses",
+          "url": "https://www.nytimes.com/2026/12/17/business/stock-market-tech-ai.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i276",
+      "title": "11월 재정적자 전년比 28% 증가",
+      "status": "new",
+      "what": "11월 미국 재정적자가 전년보다 28% 늘었어요. 회계연도가 시작된 지 두 달 만에 적자가 5000억 달러를 넘었어요.",
+      "why_it_matters": "기사에 따르면 부채 조달 부담이 적자 확대의 배경이어서, 정부 재정 부담이 커지고 있다는 신호예요.",
+      "sources": [
+        {
+          "id": "7311d3c47043",
+          "outlet": "CNBC",
+          "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
+          "url": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i277",
+      "title": "주 실업급여 시스템 사이버공격",
+      "status": "new",
+      "what": "여러 주의 실업급여 시스템이 사이버공격을 받아 목요일까지 일부 주에서 장애가 이어졌어요. 연방정부가 조사에 나섰어요.",
+      "why_it_matters": "실업급여가 필요한 사람들이 제때 지급받는 데 혼선이 생길 수 있어요.",
+      "sources": [
+        {
+          "id": "90beb9370ac2",
+          "outlet": "The New York Times",
+          "title": "State Unemployment Benefits Systems Are Hit in Cyberattack",
+          "url": "https://www.nytimes.com/2026/12/10/business/economy/ai-attack-unemployment-states.html"
+        }
+      ]
+    }
+  ],
+  "changes_since_last": "직전 브리핑의 '다소 비관'에서 증시 반등과 물가 둔화가 더해져 분위기가 '중립'으로 나아졌어요.",
+  "alert": {
+    "level": "watch",
+    "reason": "은행 자본규제 완화가 확정돼 금융 안정성 영향을 지켜봐야 하고, 재정적자도 크게 늘었어요."
+  },
+  "watchlist": [
+    "완화된 자본규제 이후 은행 대출이 실제로 늘어나는지 지켜봐요.",
+    "주 실업급여 시스템 장애와 연방정부 조사 결과를 지켜봐요.",
+    "트리플 위칭(옵션·선물 만기일이 겹치는 날) 이후 증시 흐름이 연말 랠리 기대대로 이어지는지 지켜봐요."
+  ],
+  "stats": {
+    "picked": 11,
+    "kept": 10,
+    "issues": 9
+  }
+}

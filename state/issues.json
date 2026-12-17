@@ -1,5 +1,5 @@
 {
-  "next_id": 274,
+  "next_id": 282,
   "issues": {
     "i164": {
       "first_seen_at": "2026-12-11T21:53:10+00:00",
@@ -34,20 +34,6 @@
       "max_importance": 4,
       "title_ko": "시진핑, G20서 중국 저가 수출 비판 일축",
       "last_seen_at": "2026-12-16T17:37:21+00:00",
-      "last_direction": "neutral"
-    },
-    "i193": {
-      "first_seen_at": "2026-12-14T21:50:27+00:00",
-      "max_importance": 4,
-      "title_ko": "보잉 엔진 문제로 생산 지연, 감원",
-      "last_seen_at": "2026-12-14T21:50:27+00:00",
-      "last_direction": "negative"
-    },
-    "i194": {
-      "first_seen_at": "2026-12-14T21:50:27+00:00",
-      "max_importance": 3,
-      "title_ko": "미국 인플레이션 둔화 신호 시점",
-      "last_seen_at": "2026-12-14T21:50:27+00:00",
       "last_direction": "neutral"
     },
     "i195": {
@@ -354,8 +340,8 @@
     "i238": {
       "first_seen_at": "2026-12-17T00:38:16+00:00",
       "max_importance": 5,
-      "title_ko": "11월 CPI 전년比 3.7%, 월간 0.1% 하락",
-      "last_seen_at": "2026-12-17T15:58:29+00:00",
+      "title_ko": "11월 물가 둔화, 확산된 가격 상승",
+      "last_seen_at": "2026-12-17T21:54:19+00:00",
       "last_direction": "mixed"
     },
     "i239": {
@@ -602,6 +588,62 @@
       "title_ko": "웰스파고, 내년 AMD·브로드컴 선호",
       "last_seen_at": "2026-12-17T18:51:19+00:00",
       "last_direction": "neutral"
+    },
+    "i274": {
+      "first_seen_at": "2026-12-17T21:54:19+00:00",
+      "max_importance": 5,
+      "title_ko": "연준, 은행 자본규제 완화안 확정",
+      "last_seen_at": "2026-12-17T21:54:19+00:00",
+      "last_direction": "mixed"
+    },
+    "i275": {
+      "first_seen_at": "2026-12-17T21:54:19+00:00",
+      "max_importance": 4,
+      "title_ko": "증시, 큰 하락 뒤 반등",
+      "last_seen_at": "2026-12-17T21:54:19+00:00",
+      "last_direction": "positive"
+    },
+    "i276": {
+      "first_seen_at": "2026-12-17T21:54:19+00:00",
+      "max_importance": 4,
+      "title_ko": "11월 재정적자 전년比 28% 증가",
+      "last_seen_at": "2026-12-17T21:54:19+00:00",
+      "last_direction": "negative"
+    },
+    "i277": {
+      "first_seen_at": "2026-12-17T21:54:19+00:00",
+      "max_importance": 3,
+      "title_ko": "주 실업급여 시스템 사이버공격",
+      "last_seen_at": "2026-12-17T21:54:19+00:00",
+      "last_direction": "negative"
+    },
+    "i278": {
+      "first_seen_at": "2026-12-17T21:54:19+00:00",
+      "max_importance": 3,
+      "title_ko": "순이민 감소가 연금·의료에 위협",
+      "last_seen_at": "2026-12-17T21:54:19+00:00",
+      "last_direction": "negative"
+    },
+    "i279": {
+      "first_seen_at": "2026-12-17T21:54:19+00:00",
+      "max_importance": 2,
+      "title_ko": "연준, 규제 금액 기준 20여 개 개정 제안",
+      "last_seen_at": "2026-12-17T21:54:19+00:00",
+      "last_direction": "neutral"
+    },
+    "i280": {
+      "first_seen_at": "2026-12-17T21:54:19+00:00",
+      "max_importance": 2,
+      "title_ko": "트리플 위칭, 연말 랠리 기대",
+      "last_seen_at": "2026-12-17T21:54:19+00:00",
+      "last_direction": "positive"
+    },
+    "i281": {
+      "first_seen_at": "2026-12-17T21:54:19+00:00",
+      "max_importance": 2,
+      "title_ko": "미시간 자동차업계, 중국·남부 압박",
+      "last_seen_at": "2026-12-17T21:54:19+00:00",
+      "last_direction": "negative"
     }
   }
 }
