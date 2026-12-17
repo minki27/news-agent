@@ -1,13 +1,6 @@
 {
-  "next_id": 266,
+  "next_id": 269,
   "issues": {
-    "i158": {
-      "first_seen_at": "2026-12-11T18:50:29+00:00",
-      "max_importance": 4,
-      "title_ko": "쿡 연준 이사 청문회, DOJ 사건 없음",
-      "last_seen_at": "2026-12-14T14:56:04+00:00",
-      "last_direction": "negative"
-    },
     "i164": {
       "first_seen_at": "2026-12-11T21:53:10+00:00",
       "max_importance": 3,
@@ -42,97 +35,6 @@
       "title_ko": "시진핑, G20서 중국 저가 수출 비판 일축",
       "last_seen_at": "2026-12-16T17:37:21+00:00",
       "last_direction": "neutral"
-    },
-    "i180": {
-      "first_seen_at": "2026-12-14T14:56:04+00:00",
-      "max_importance": 3,
-      "title_ko": "AI 인프라 투자 정점·네오클라우드 우려",
-      "last_seen_at": "2026-12-14T14:56:04+00:00",
-      "last_direction": "negative"
-    },
-    "i181": {
-      "first_seen_at": "2026-12-14T14:56:04+00:00",
-      "max_importance": 3,
-      "title_ko": "뇌졸중 예방 신약 실패, 제약주 급락",
-      "last_seen_at": "2026-12-14T14:56:04+00:00",
-      "last_direction": "negative"
-    },
-    "i182": {
-      "first_seen_at": "2026-12-14T14:56:04+00:00",
-      "max_importance": 3,
-      "title_ko": "릴리 차세대 비만약, 젭바운드 능가",
-      "last_seen_at": "2026-12-14T14:56:04+00:00",
-      "last_direction": "positive"
-    },
-    "i183": {
-      "first_seen_at": "2026-12-14T14:56:04+00:00",
-      "max_importance": 3,
-      "title_ko": "앤트로픽 IPO 후 은행들 매수 의견",
-      "last_seen_at": "2026-12-14T14:56:04+00:00",
-      "last_direction": "positive"
-    },
-    "i184": {
-      "first_seen_at": "2026-12-14T14:56:04+00:00",
-      "max_importance": 3,
-      "title_ko": "BP, 북해 사업 36억 달러에 매각",
-      "last_seen_at": "2026-12-14T14:56:04+00:00",
-      "last_direction": "neutral"
-    },
-    "i185": {
-      "first_seen_at": "2026-12-14T14:56:04+00:00",
-      "max_importance": 3,
-      "title_ko": "마이크로소프트 애저 장애 재발",
-      "last_seen_at": "2026-12-14T14:56:04+00:00",
-      "last_direction": "negative"
-    },
-    "i186": {
-      "first_seen_at": "2026-12-14T14:56:04+00:00",
-      "max_importance": 2,
-      "title_ko": "오펜하이머, S&P500 21% 상승 전망",
-      "last_seen_at": "2026-12-14T14:56:04+00:00",
-      "last_direction": "positive"
-    },
-    "i187": {
-      "first_seen_at": "2026-12-14T14:56:04+00:00",
-      "max_importance": 2,
-      "title_ko": "인도 11월 소비자물가 6.17%",
-      "last_seen_at": "2026-12-14T14:56:04+00:00",
-      "last_direction": "neutral"
-    },
-    "i188": {
-      "first_seen_at": "2026-12-14T14:56:04+00:00",
-      "max_importance": 2,
-      "title_ko": "에이크먼, 엔비디아 대신 다른 빅테크 선호",
-      "last_seen_at": "2026-12-14T14:56:04+00:00",
-      "last_direction": "neutral"
-    },
-    "i189": {
-      "first_seen_at": "2026-12-14T14:56:04+00:00",
-      "max_importance": 2,
-      "title_ko": "반도체가 미국의 최대 무기가 된 배경",
-      "last_seen_at": "2026-12-14T14:56:04+00:00",
-      "last_direction": "neutral"
-    },
-    "i190": {
-      "first_seen_at": "2026-12-14T14:56:04+00:00",
-      "max_importance": 2,
-      "title_ko": "비상장 스타트업 투자, 부유층만 접근",
-      "last_seen_at": "2026-12-14T14:56:04+00:00",
-      "last_direction": "neutral"
-    },
-    "i191": {
-      "first_seen_at": "2026-12-14T14:56:04+00:00",
-      "max_importance": 2,
-      "title_ko": "시러큐스 몰 채권 AAA 등급분 전액 손실",
-      "last_seen_at": "2026-12-14T14:56:04+00:00",
-      "last_direction": "negative"
-    },
-    "i192": {
-      "first_seen_at": "2026-12-14T14:56:04+00:00",
-      "max_importance": 1,
-      "title_ko": "AI로 주택 인허가 지연 해소 시도",
-      "last_seen_at": "2026-12-14T14:56:04+00:00",
-      "last_direction": "positive"
     },
     "i193": {
       "first_seen_at": "2026-12-14T21:50:27+00:00",
@@ -451,10 +353,10 @@
     },
     "i238": {
       "first_seen_at": "2026-12-17T00:38:16+00:00",
-      "max_importance": 4,
-      "title_ko": "목요일 CPI 발표 앞두고 전망 공개",
-      "last_seen_at": "2026-12-17T00:38:16+00:00",
-      "last_direction": "neutral"
+      "max_importance": 5,
+      "title_ko": "11월 CPI 전년比 3.7%, 월간 0.1% 하락",
+      "last_seen_at": "2026-12-17T15:58:29+00:00",
+      "last_direction": "mixed"
     },
     "i239": {
       "first_seen_at": "2026-12-17T00:38:16+00:00",
@@ -501,9 +403,9 @@
     "i245": {
       "first_seen_at": "2026-12-17T00:38:16+00:00",
       "max_importance": 4,
-      "title_ko": "러트닉 청문회, AI 칩 수출통제 추궁",
-      "last_seen_at": "2026-12-17T13:48:49+00:00",
-      "last_direction": "neutral"
+      "title_ko": "러트닉, 엔비디아 칩 관리로 초당적 비판",
+      "last_seen_at": "2026-12-17T15:58:29+00:00",
+      "last_direction": "negative"
     },
     "i246": {
       "first_seen_at": "2026-12-17T00:38:16+00:00",
@@ -643,6 +545,27 @@
       "max_importance": 2,
       "title_ko": "식품업계, 단백질 수프로 변신",
       "last_seen_at": "2026-12-17T13:48:49+00:00",
+      "last_direction": "neutral"
+    },
+    "i266": {
+      "first_seen_at": "2026-12-17T15:58:29+00:00",
+      "max_importance": 3,
+      "title_ko": "엔비디아 주가, 앤트로픽 칩 계약 보도에 급등",
+      "last_seen_at": "2026-12-17T15:58:29+00:00",
+      "last_direction": "positive"
+    },
+    "i267": {
+      "first_seen_at": "2026-12-17T15:58:29+00:00",
+      "max_importance": 2,
+      "title_ko": "JP모건, 자산관리 직원에 AI 에이전트 지급",
+      "last_seen_at": "2026-12-17T15:58:29+00:00",
+      "last_direction": "positive"
+    },
+    "i268": {
+      "first_seen_at": "2026-12-17T15:58:29+00:00",
+      "max_importance": 2,
+      "title_ko": "마세라티, 중국 제휴 포함 부활 계획 공개",
+      "last_seen_at": "2026-12-17T15:58:29+00:00",
       "last_direction": "neutral"
     }
   }

@@ -1,0 +1,112 @@
+{
+  "id": "2026-12-17T1558Z",
+  "generated_at": "2026-12-17T15:58:29+00:00",
+  "window": {
+    "start": "2026-12-17T13:48:49+00:00",
+    "end": "2026-12-17T15:58:29+00:00",
+    "article_count": 9
+  },
+  "quiet": false,
+  "headline": "11월 물가는 전월보다 내렸지만 전년 대비 3.7%로 여전히 높고, 연준은 금리를 다시 올리고 있어요",
+  "mood": {
+    "label": "중립",
+    "score": 0,
+    "confidence": "low",
+    "change_vs_last": "same",
+    "reasons": [
+      "11월 소비자물가지수(CPI)가 전월보다 소폭 내렸고 휘발유 가격 하락이 운전자들에게 일부 부담을 덜어줬어요.",
+      "다만 물가 상승률(인플레이션)이 전년 대비 3.7%로 여전히 높고, 연준이 다시 금리를 올리고 있어요.",
+      "엔비디아 주가 상승과 JP모건의 AI 도입은 긍정적이지만, 러트닉 장관이 칩 관리 문제로 초당적 비판을 받는 점은 부담이에요."
+    ]
+  },
+  "top_issues": [
+    {
+      "issue_id": "i238",
+      "title": "11월 CPI 전년 대비 3.7%, 전월 대비 소폭 하락",
+      "status": "ongoing",
+      "what": "미국 노동부는 11월 소비자물가지수(CPI)가 1년 전보다 3.7% 올랐다고 발표했어요. 휘발유 가격이 내려 전월 대비로는 소폭 하락했고, 시장 예상치(다우존스 집계)는 전월 대비 0.1% 하락이었어요.",
+      "why_it_matters": "생활비 부담이 여전히 커지고 있고, 연방준비제도(Federal Reserve, 연준)가 다시 금리 인상에 나서고 있어서 가계와 기업의 이자 부담에 영향을 줄 수 있어요.",
+      "sources": [
+        {
+          "id": "f94fc7fd65e6",
+          "outlet": "CNBC",
+          "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+          "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
+        },
+        {
+          "id": "2beb31d7113e",
+          "outlet": "NPR",
+          "title": "Inflation stays high at 3.7% in November even as gas prices fall",
+          "url": "https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve"
+        },
+        {
+          "id": "5772380a8d81",
+          "outlet": "NPR",
+          "title": "Labor Department releases cost-of-living report",
+          "url": "https://www.npr.org/2026/12/10/nx-s1-6070646/labor-department-releases-cost-of-living-report"
+        }
+      ]
+    },
+    {
+      "issue_id": "i266",
+      "title_ko": "엔비디아 주가, 앤트로픽 칩 계약 보도에 급등",
+      "title": "엔비디아 주가, 앤트로픽 칩 계약 보도에 급등",
+      "status": "new",
+      "what": "엔비디아(Nvidia) 주가가 앤트로픽(Anthropic)과의 새 칩 계약 보도와 반도체 업종 전반의 열기에 힘입어 올랐어요. 젠슨 황(Jensen Huang)이 복귀한 날 이후 가장 큰 상승폭으로 전해졌어요.",
+      "why_it_matters": "AI 반도체 수요에 대한 기대가 시장 분위기를 끌어올리는 흐름을 보여줘요.",
+      "sources": [
+        {
+          "id": "7fe837a04b96",
+          "outlet": "MarketWatch",
+          "title": "Nvidia’s stock heads for its biggest gain since the day of Jensen Huang’s return",
+          "url": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i245",
+      "title": "러트닉 장관, 엔비디아 칩 관리로 초당적 비판",
+      "status": "ongoing",
+      "what": "러트닉(Lutnick) 상무장관이 상원 청문회에서 엔비디아 첨단 칩 관리 방식을 해명했지만 여야 모두에게서 비판을 받았어요. 그는 메가스피드(Megaspeed) 전 임원 앨리스 황(Alice Huang)에 대한 기소가 곧 이뤄질 것이라고 밝혔어요.",
+      "why_it_matters": "첨단 칩 관리를 둘러싼 정책 불확실성이 반도체 업계에 부담이 될 수 있어요.",
+      "sources": [
+        {
+          "id": "ce53d9561926",
+          "outlet": "MarketWatch",
+          "title": "Lutnick hit with bipartisan backlash as he defends his handling of Nvidia’s advanced chips at Senate hearing",
+          "url": "https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i267",
+      "title": "JP모건, 자산관리 직원에 AI 에이전트 지급",
+      "status": "new",
+      "what": "JP모건(JPMorgan)이 자산관리 어드바이저 약 11,000명 각각에게 25개 넘는 AI 에이전트를 제공해요. 이 시스템은 최고 수준 은행원의 행동을 흉내 내도록 설계됐어요.",
+      "why_it_matters": "대형 금융사가 AI를 업무에 본격적으로 쓰기 시작했다는 신호예요.",
+      "sources": [
+        {
+          "id": "92f448c477cd",
+          "outlet": "CNBC",
+          "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
+          "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html"
+        }
+      ]
+    }
+  ],
+  "changes_since_last": "직전 브리핑은 유럽중앙은행의 금리 인상이 중심이었고, 이번에는 미국 11월 물가와 엔비디아 관련 소식이 중심이며 분위기는 중립으로 같아요.",
+  "alert": {
+    "level": "watch",
+    "reason": "물가 상승률이 전년 대비 3.7%로 높은 가운데 연준이 다시 금리를 올리고 있어 주의해서 볼 필요가 있어요."
+  },
+  "watchlist": [
+    "연준의 금리 인상이 이어지는지, 물가 상승률이 3.7%에서 더 내려오는지 지켜봐요.",
+    "러트닉 장관이 언급한 앨리스 황 전 메가스피드 임원의 기소가 실제로 이뤄지는지 지켜봐요.",
+    "엔비디아와 앤트로픽의 칩 계약 보도가 어떻게 이어지는지 지켜봐요."
+  ],
+  "stats": {
+    "picked": 9,
+    "kept": 7,
+    "issues": 5
+  }
+}
