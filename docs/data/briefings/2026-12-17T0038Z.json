@@ -1,0 +1,133 @@
+{
+  "id": "2026-12-17T0038Z",
+  "generated_at": "2026-12-17T00:38:16+00:00",
+  "window": {
+    "start": "2026-12-16T18:50:23+00:00",
+    "end": "2026-12-17T00:38:16+00:00",
+    "article_count": 24
+  },
+  "quiet": false,
+  "headline": "연준이 금리를 올리고 증시 부진과 주택 판매 급감이 겹치며, 긴축 부담이 실물 경제로 번지고 있어요",
+  "mood": {
+    "label": "다소 비관",
+    "score": -1,
+    "confidence": "medium",
+    "change_vs_last": "same",
+    "reasons": [
+      "연방준비제도(Federal Reserve, 연준)가 금리 인상을 결정하고 성명과 경제 전망을 내놓아 긴축 부담이 커졌어요.",
+      "S&P 500 지수가 1941년 이후 처음으로 연말 4개월 연속 하락세를 보일 속도라서 증시 분위기가 무거워요.",
+      "11월 주택 판매가 2010년 이후 최저 수준으로 떨어져 높은 물가와 모기지 금리의 부담이 드러났어요."
+    ]
+  },
+  "top_issues": [
+    {
+      "issue_id": "i175",
+      "title": "연준 금리 인상 결정, 성명·전망 발표",
+      "status": "ongoing",
+      "what": "연방공개시장위원회(FOMC)가 12월 8~9일 회의에서 금리 인상을 결정했고, 새 성명과 경제 전망을 공개했어요. CNBC는 10월 회의 때 성명과 달라진 부분을 비교해 정리했어요.",
+      "why_it_matters": "금리 인상은 대출과 투자 비용을 키워 소비와 기업 활동에 부담이 될 수 있어서 시장이 성명과 전망의 변화를 주목해요.",
+      "sources": [
+        {
+          "id": "acfe24c65ecd",
+          "outlet": "The New York Times",
+          "title": "Takeaways from the Fed’s meeting and decision to raise rates.",
+          "url": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/takeaways-from-the-feds-meeting-and-decision-to-raise-rates"
+        },
+        {
+          "id": "afbd815b8d68",
+          "outlet": "CNBC",
+          "title": "Here is what changed in the new Fed statement",
+          "url": "https://www.cnbc.com/2026/12/09/fed-decision-redline.html"
+        },
+        {
+          "id": "df5e436ca74d",
+          "outlet": "Federal Reserve",
+          "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"
+        }
+      ]
+    },
+    {
+      "issue_id": "i237",
+      "title": "증시 하락이 연준 금리 계획에 부담",
+      "status": "new",
+      "what": "S&P 500 지수가 이번 달 약 5% 내렸고, 1941년 이후 처음으로 한 해의 마지막 4개월 연속 손실을 낼 속도예요. 뉴욕타임스는 이런 증시 하락이 연준의 금리 계획을 복잡하게 만든다고 전했어요.",
+      "why_it_matters": "증시 부진은 가계의 자산 심리와 소비에 영향을 줄 수 있어서 연준이 금리를 정할 때 고려할 변수가 늘어나요.",
+      "sources": [
+        {
+          "id": "e7014f0231fa",
+          "outlet": "The New York Times",
+          "title": "The recent stock market slide complicates the Fed’s interest rate plan.",
+          "url": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/the-recent-stock-market-slide-complicates-the-feds-interest-rate-plan"
+        },
+        {
+          "id": "8762c5eddc66",
+          "outlet": "MarketWatch",
+          "title": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year",
+          "url": "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i239",
+      "title_ko": "11월 주택 판매 2010년 이후 최저",
+      "title": "11월 주택 판매 2010년 이후 최저",
+      "status": "new",
+      "what": "11월 주택 판매가 2010년 이후 가장 낮은 수준으로 떨어졌어요. 높은 물가와 모기지(주택담보대출) 금리 때문에 구매자들이 구매를 미뤘다고 해요.",
+      "why_it_matters": "주택 시장은 가계 소비와 연결돼 있어서 판매 부진이 이어지면 경기 전반에 부담이 될 수 있어요.",
+      "sources": [
+        {
+          "id": "a6c2a6de02cb",
+          "outlet": "The New York Times",
+          "title": "November Home Sales Plunge to Lowest Point Since 2010 Amid Inflation and High Mortgage Rates",
+          "url": "https://www.nytimes.com/2026/12/09/business/economy/home-sales-interest-rates.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i238",
+      "title": "목요일 CPI 발표 앞두고 전망 공개",
+      "status": "new",
+      "what": "소비자물가지수(CPI)가 목요일에 발표돼요. CNBC는 전월 대비 0.1% 하락이 예상된다고 전했어요.",
+      "why_it_matters": "물가 상승률(인플레이션) 흐름은 연준의 다음 금리 판단에 영향을 주는 핵심 지표예요.",
+      "sources": [
+        {
+          "id": "cb7d80155ed4",
+          "outlet": "CNBC",
+          "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+          "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i219",
+      "title": "영란은행·ECB도 연말 금리 인상 전망",
+      "status": "ongoing",
+      "what": "시장은 영란은행(Bank of England)과 유럽중앙은행(ECB)이 목요일에 각각 0.25%포인트씩 금리를 올려 4.25%와 2.75%가 될 것으로 보고 있어요.",
+      "why_it_matters": "주요국이 함께 금리를 올리면 글로벌 긴축 분위기가 이어져 미국 시장에도 영향을 줄 수 있어요.",
+      "sources": [
+        {
+          "id": "ee3c01f30cd3",
+          "outlet": "CNBC",
+          "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+          "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html"
+        }
+      ]
+    }
+  ],
+  "changes_since_last": "직전에는 연준의 금리 인상이 예상 단계였지만 이번에는 실제 결정과 함께 증시 하락과 주택 판매 부진이 새로 부각됐어요.",
+  "alert": {
+    "level": "alert",
+    "reason": "중요도 5의 부정 이슈인 연준 금리 인상 결정이 있었어요."
+  },
+  "watchlist": [
+    "목요일에 나올 소비자물가지수(CPI)가 예상대로 0.1% 하락으로 나오는지 볼 필요가 있어요.",
+    "목요일 영란은행과 ECB가 기사 예상대로 0.25%포인트씩 금리를 올리는지 지켜봐야 해요.",
+    "S&P 500 지수가 연말까지 4개월 연속 하락으로 마무리될지 확인해야 해요."
+  ],
+  "stats": {
+    "picked": 24,
+    "kept": 20,
+    "issues": 16
+  }
+}

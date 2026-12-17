@@ -1,5 +1,5 @@
 {
-  "next_id": 237,
+  "next_id": 249,
   "issues": {
     "i158": {
       "first_seen_at": "2026-12-11T18:50:29+00:00",
@@ -18,15 +18,15 @@
     "i174": {
       "first_seen_at": "2026-12-13T15:50:27+00:00",
       "max_importance": 4,
-      "title_ko": "마이크론, 애플과 85억 달러 칩 계약",
-      "last_seen_at": "2026-12-16T17:37:21+00:00",
-      "last_direction": "positive"
+      "title_ko": "마이크론 실적 앞두고 월가 긴장",
+      "last_seen_at": "2026-12-17T00:38:16+00:00",
+      "last_direction": "mixed"
     },
     "i175": {
       "first_seen_at": "2026-12-13T15:50:27+00:00",
       "max_importance": 5,
-      "title_ko": "연준 FOMC 성명 발표, 금리 인상 예상",
-      "last_seen_at": "2026-12-16T17:37:21+00:00",
+      "title_ko": "연준 금리 인상 결정, 성명·전망 발표",
+      "last_seen_at": "2026-12-17T00:38:16+00:00",
       "last_direction": "negative"
     },
     "i178": {
@@ -158,9 +158,9 @@
     "i196": {
       "first_seen_at": "2026-12-15T00:50:36+00:00",
       "max_importance": 3,
-      "title_ko": "트럼프, 핵융합 잠재력 강조",
-      "last_seen_at": "2026-12-15T18:50:27+00:00",
-      "last_direction": "positive"
+      "title_ko": "트럼프미디어, 핵융합 합병 후 분사 검토",
+      "last_seen_at": "2026-12-17T00:38:16+00:00",
+      "last_direction": "neutral"
     },
     "i197": {
       "first_seen_at": "2026-12-15T00:50:36+00:00",
@@ -319,9 +319,9 @@
     "i219": {
       "first_seen_at": "2026-12-16T17:37:21+00:00",
       "max_importance": 4,
-      "title_ko": "ECB·영란은행·일본은행 동시 인상 전망",
-      "last_seen_at": "2026-12-16T17:37:21+00:00",
-      "last_direction": "negative"
+      "title_ko": "영란은행·ECB도 연말 금리 인상 전망",
+      "last_seen_at": "2026-12-17T00:38:16+00:00",
+      "last_direction": "mixed"
     },
     "i220": {
       "first_seen_at": "2026-12-16T17:37:21+00:00",
@@ -440,6 +440,90 @@
       "max_importance": 1,
       "title_ko": "연준 재할인율 회의록 공개",
       "last_seen_at": "2026-12-16T17:37:21+00:00",
+      "last_direction": "neutral"
+    },
+    "i237": {
+      "first_seen_at": "2026-12-17T00:38:16+00:00",
+      "max_importance": 4,
+      "title_ko": "증시 하락이 연준 금리 계획에 부담",
+      "last_seen_at": "2026-12-17T00:38:16+00:00",
+      "last_direction": "negative"
+    },
+    "i238": {
+      "first_seen_at": "2026-12-17T00:38:16+00:00",
+      "max_importance": 4,
+      "title_ko": "목요일 CPI 발표 앞두고 전망 공개",
+      "last_seen_at": "2026-12-17T00:38:16+00:00",
+      "last_direction": "neutral"
+    },
+    "i239": {
+      "first_seen_at": "2026-12-17T00:38:16+00:00",
+      "max_importance": 4,
+      "title_ko": "11월 주택 판매 2010년 이후 최저",
+      "last_seen_at": "2026-12-17T00:38:16+00:00",
+      "last_direction": "negative"
+    },
+    "i240": {
+      "first_seen_at": "2026-12-17T00:38:16+00:00",
+      "max_importance": 3,
+      "title_ko": "트럼프 저금리 요구에 경제학자들 반박",
+      "last_seen_at": "2026-12-17T00:38:16+00:00",
+      "last_direction": "negative"
+    },
+    "i241": {
+      "first_seen_at": "2026-12-17T00:38:16+00:00",
+      "max_importance": 3,
+      "title_ko": "의회, 중국 자동차 미국 내 금지법 통과",
+      "last_seen_at": "2026-12-17T00:38:16+00:00",
+      "last_direction": "mixed"
+    },
+    "i242": {
+      "first_seen_at": "2026-12-17T00:38:16+00:00",
+      "max_importance": 3,
+      "title_ko": "펩시코 미국 경영진 개편, 공급망 통합 중단",
+      "last_seen_at": "2026-12-17T00:38:16+00:00",
+      "last_direction": "mixed"
+    },
+    "i243": {
+      "first_seen_at": "2026-12-17T00:38:16+00:00",
+      "max_importance": 3,
+      "title_ko": "연방 대마 금지로 THC 음료업계 불확실",
+      "last_seen_at": "2026-12-17T00:38:16+00:00",
+      "last_direction": "negative"
+    },
+    "i244": {
+      "first_seen_at": "2026-12-17T00:38:16+00:00",
+      "max_importance": 2,
+      "title_ko": "러시아, 제재에도 경제 버티는 이유",
+      "last_seen_at": "2026-12-17T00:38:16+00:00",
+      "last_direction": "neutral"
+    },
+    "i245": {
+      "first_seen_at": "2026-12-17T00:38:16+00:00",
+      "max_importance": 2,
+      "title_ko": "러트닉 상무장관 희토류 거래 의혹",
+      "last_seen_at": "2026-12-17T00:38:16+00:00",
+      "last_direction": "negative"
+    },
+    "i246": {
+      "first_seen_at": "2026-12-17T00:38:16+00:00",
+      "max_importance": 2,
+      "title_ko": "AI 침체 시 안전한 하드웨어주 분석",
+      "last_seen_at": "2026-12-17T00:38:16+00:00",
+      "last_direction": "neutral"
+    },
+    "i247": {
+      "first_seen_at": "2026-12-17T00:38:16+00:00",
+      "max_importance": 2,
+      "title_ko": "슈왑 씽크오어스윔 플랫폼 장애",
+      "last_seen_at": "2026-12-17T00:38:16+00:00",
+      "last_direction": "negative"
+    },
+    "i248": {
+      "first_seen_at": "2026-12-17T00:38:16+00:00",
+      "max_importance": 2,
+      "title_ko": "JP모건, 트럼프 계좌 폐쇄 관련 기록 공개",
+      "last_seen_at": "2026-12-17T00:38:16+00:00",
       "last_direction": "neutral"
     }
   }
