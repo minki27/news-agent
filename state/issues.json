@@ -1,5 +1,5 @@
 {
-  "next_id": 282,
+  "next_id": 285,
   "issues": {
     "i164": {
       "first_seen_at": "2026-12-11T21:53:10+00:00",
@@ -11,8 +11,8 @@
     "i174": {
       "first_seen_at": "2026-12-13T15:50:27+00:00",
       "max_importance": 4,
-      "title_ko": "마이크론 실적 앞두고 월가 긴장",
-      "last_seen_at": "2026-12-17T00:38:16+00:00",
+      "title_ko": "마이크론 전망 소폭 상회, 놀라움 약화",
+      "last_seen_at": "2026-12-18T01:00:26+00:00",
       "last_direction": "mixed"
     },
     "i175": {
@@ -48,27 +48,6 @@
       "max_importance": 3,
       "title_ko": "트럼프미디어, 핵융합 합병 후 분사 검토",
       "last_seen_at": "2026-12-17T00:38:16+00:00",
-      "last_direction": "neutral"
-    },
-    "i197": {
-      "first_seen_at": "2026-12-15T00:50:36+00:00",
-      "max_importance": 2,
-      "title_ko": "사회보장 개편안, 증세와 급여 인상 병행",
-      "last_seen_at": "2026-12-15T00:50:36+00:00",
-      "last_direction": "mixed"
-    },
-    "i198": {
-      "first_seen_at": "2026-12-15T00:50:36+00:00",
-      "max_importance": 2,
-      "title_ko": "주택금융청 예산 삭감, 사기 조사 150건 중단",
-      "last_seen_at": "2026-12-15T00:50:36+00:00",
-      "last_direction": "negative"
-    },
-    "i199": {
-      "first_seen_at": "2026-12-15T00:50:36+00:00",
-      "max_importance": 2,
-      "title_ko": "트럼프 주니어 연계 기업, 연방 자금 수령",
-      "last_seen_at": "2026-12-15T00:50:36+00:00",
       "last_direction": "neutral"
     },
     "i200": {
@@ -452,9 +431,9 @@
     "i254": {
       "first_seen_at": "2026-12-17T12:55:31+00:00",
       "max_importance": 3,
-      "title_ko": "EU, 틱톡에 20억 달러 과징금",
-      "last_seen_at": "2026-12-17T13:48:49+00:00",
-      "last_direction": "neutral"
+      "title_ko": "EU, 틱톡에 역대 최대 20억 달러 과징금",
+      "last_seen_at": "2026-12-18T01:00:26+00:00",
+      "last_direction": "negative"
     },
     "i255": {
       "first_seen_at": "2026-12-17T12:55:31+00:00",
@@ -644,6 +623,27 @@
       "title_ko": "미시간 자동차업계, 중국·남부 압박",
       "last_seen_at": "2026-12-17T21:54:19+00:00",
       "last_direction": "negative"
+    },
+    "i282": {
+      "first_seen_at": "2026-12-18T01:00:26+00:00",
+      "max_importance": 3,
+      "title_ko": "일본 근원 물가 1년 최고, BOJ 결정 앞둬",
+      "last_seen_at": "2026-12-18T01:00:26+00:00",
+      "last_direction": "neutral"
+    },
+    "i283": {
+      "first_seen_at": "2026-12-18T01:00:26+00:00",
+      "max_importance": 3,
+      "title_ko": "나이키 매출 또 감소, 중화권 부진",
+      "last_seen_at": "2026-12-18T01:00:26+00:00",
+      "last_direction": "negative"
+    },
+    "i284": {
+      "first_seen_at": "2026-12-18T01:00:26+00:00",
+      "max_importance": 2,
+      "title_ko": "반도체 지수 새 강세장 진입",
+      "last_seen_at": "2026-12-18T01:00:26+00:00",
+      "last_direction": "positive"
     }
   }
 }
