@@ -1,5 +1,5 @@
 {
-  "next_id": 285,
+  "next_id": 292,
   "issues": {
     "i164": {
       "first_seen_at": "2026-12-11T21:53:10+00:00",
@@ -49,41 +49,6 @@
       "title_ko": "트럼프미디어, 핵융합 합병 후 분사 검토",
       "last_seen_at": "2026-12-17T00:38:16+00:00",
       "last_direction": "neutral"
-    },
-    "i200": {
-      "first_seen_at": "2026-12-15T12:13:39+00:00",
-      "max_importance": 4,
-      "title_ko": "JP모건·제프리스, 2027 S&P500 목표 하향",
-      "last_seen_at": "2026-12-15T12:13:39+00:00",
-      "last_direction": "negative"
-    },
-    "i201": {
-      "first_seen_at": "2026-12-15T12:13:39+00:00",
-      "max_importance": 3,
-      "title_ko": "펀드매니저 낙관에 BofA는 오히려 비관",
-      "last_seen_at": "2026-12-15T12:13:39+00:00",
-      "last_direction": "negative"
-    },
-    "i202": {
-      "first_seen_at": "2026-12-15T12:13:39+00:00",
-      "max_importance": 3,
-      "title_ko": "화이자, 2027년 매출 전망 기대 이하",
-      "last_seen_at": "2026-12-15T12:13:39+00:00",
-      "last_direction": "negative"
-    },
-    "i203": {
-      "first_seen_at": "2026-12-15T12:13:39+00:00",
-      "max_importance": 3,
-      "title_ko": "EU, 테슬라 보조주행 소프트웨어 승인",
-      "last_seen_at": "2026-12-15T12:13:39+00:00",
-      "last_direction": "positive"
-    },
-    "i204": {
-      "first_seen_at": "2026-12-15T12:13:39+00:00",
-      "max_importance": 2,
-      "title_ko": "국방부 사이버 인증 의무, 비용 탓에 보류",
-      "last_seen_at": "2026-12-15T12:13:39+00:00",
-      "last_direction": "mixed"
     },
     "i205": {
       "first_seen_at": "2026-12-15T18:50:27+00:00",
@@ -319,9 +284,9 @@
     "i238": {
       "first_seen_at": "2026-12-17T00:38:16+00:00",
       "max_importance": 5,
-      "title_ko": "11월 물가 둔화, 확산된 가격 상승",
-      "last_seen_at": "2026-12-17T21:54:19+00:00",
-      "last_direction": "mixed"
+      "title_ko": "소비자물가 보고서에 대한 경제학자 논평",
+      "last_seen_at": "2026-12-18T12:50:30+00:00",
+      "last_direction": "neutral"
     },
     "i239": {
       "first_seen_at": "2026-12-17T00:38:16+00:00",
@@ -368,8 +333,8 @@
     "i245": {
       "first_seen_at": "2026-12-17T00:38:16+00:00",
       "max_importance": 4,
-      "title_ko": "러트닉, 엔비디아 관련 상원 청문회",
-      "last_seen_at": "2026-12-17T18:51:19+00:00",
+      "title_ko": "러트닉 상무장관 의회 청문회 출석",
+      "last_seen_at": "2026-12-18T12:50:30+00:00",
       "last_direction": "negative"
     },
     "i246": {
@@ -578,9 +543,9 @@
     "i275": {
       "first_seen_at": "2026-12-17T21:54:19+00:00",
       "max_importance": 4,
-      "title_ko": "증시, 큰 하락 뒤 반등",
-      "last_seen_at": "2026-12-17T21:54:19+00:00",
-      "last_direction": "positive"
+      "title_ko": "증시 급반등, 전략가들은 지속성 의문",
+      "last_seen_at": "2026-12-18T12:50:30+00:00",
+      "last_direction": "mixed"
     },
     "i276": {
       "first_seen_at": "2026-12-17T21:54:19+00:00",
@@ -644,6 +609,55 @@
       "title_ko": "반도체 지수 새 강세장 진입",
       "last_seen_at": "2026-12-18T01:00:26+00:00",
       "last_direction": "positive"
+    },
+    "i285": {
+      "first_seen_at": "2026-12-18T12:50:30+00:00",
+      "max_importance": 3,
+      "title_ko": "코어위브 부채 우려, AI 붐 취약성 경고",
+      "last_seen_at": "2026-12-18T12:50:30+00:00",
+      "last_direction": "negative"
+    },
+    "i286": {
+      "first_seen_at": "2026-12-18T12:50:30+00:00",
+      "max_importance": 3,
+      "title_ko": "AI 기대와 금리 상승의 줄다리기",
+      "last_seen_at": "2026-12-18T12:50:30+00:00",
+      "last_direction": "mixed"
+    },
+    "i287": {
+      "first_seen_at": "2026-12-18T12:50:30+00:00",
+      "max_importance": 3,
+      "title_ko": "의료비 중재 업체의 과도한 가격 책정",
+      "last_seen_at": "2026-12-18T12:50:30+00:00",
+      "last_direction": "negative"
+    },
+    "i288": {
+      "first_seen_at": "2026-12-18T12:50:30+00:00",
+      "max_importance": 2,
+      "title_ko": "항공사, 프리미엄 여행에 수익 승부",
+      "last_seen_at": "2026-12-18T12:50:30+00:00",
+      "last_direction": "positive"
+    },
+    "i289": {
+      "first_seen_at": "2026-12-18T12:50:30+00:00",
+      "max_importance": 2,
+      "title_ko": "새 인프라 승인법, 전기요금 영향은",
+      "last_seen_at": "2026-12-18T12:50:30+00:00",
+      "last_direction": "neutral"
+    },
+    "i290": {
+      "first_seen_at": "2026-12-18T12:50:30+00:00",
+      "max_importance": 2,
+      "title_ko": "라스트마일 배송사 늘며 경쟁 확대",
+      "last_seen_at": "2026-12-18T12:50:30+00:00",
+      "last_direction": "neutral"
+    },
+    "i291": {
+      "first_seen_at": "2026-12-18T12:50:30+00:00",
+      "max_importance": 1,
+      "title_ko": "1929년 교훈과 오늘의 경제 불안",
+      "last_seen_at": "2026-12-18T12:50:30+00:00",
+      "last_direction": "neutral"
     }
   }
 }

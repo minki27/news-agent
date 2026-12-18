@@ -1,0 +1,133 @@
+{
+  "id": "2026-12-18T1250Z",
+  "generated_at": "2026-12-18T12:50:30+00:00",
+  "window": {
+    "start": "2026-12-18T10:04:58+00:00",
+    "end": "2026-12-18T12:50:30+00:00",
+    "article_count": 18
+  },
+  "quiet": false,
+  "headline": "S&P 500 지수가 이틀간 4.4% 반등했지만 전략가들은 지속성에 의문을 갖고, AI 투자 거품 우려도 커지고 있어요",
+  "mood": {
+    "label": "중립",
+    "score": 0,
+    "confidence": "low",
+    "change_vs_last": "same",
+    "reasons": [
+      "S&P 500 지수가 이틀간 4.4% 뛰어 투자 심리가 나아졌지만, 전략가들은 이번 반등이 오래가지 못할 수 있다고 경고했어요.",
+      "코어위브(CoreWeave)의 부채 부담과 AI 투자 자금 조달이 닷컴 시대와 닮았다는 지적이 나와 AI 붐의 취약성이 부각됐어요.",
+      "AI 기대와 금리 상승이 맞서고 있고, 상무장관 청문회로 정책 불확실성도 이어지고 있어요."
+    ]
+  },
+  "top_issues": [
+    {
+      "issue_id": "i275",
+      "title": "증시 급반등, 전략가들은 지속성 의문",
+      "status": "ongoing",
+      "what": "S&P 500 지수가 이틀 동안 4.4% 올랐어요. 메릴린치(Merrill Lynch) 출신 메리 앤 바텔스(Mary Ann Bartels)는 12% 하락을 예상하고 연준(Federal Reserve)의 추가 금리 인상을 우려했어요. 뱅크오브아메리카(Bank of America)는 주식이 크게 과매도 상태였고 계절적 지지 구간이 작동했다고 설명하면서도, 반등이 오래가지 못할 수 있다고 봤어요.",
+      "why_it_matters": "단기 반등이 추세 전환인지 일시적 되돌림인지에 따라 투자 심리와 시장 변동성이 크게 달라질 수 있어요.",
+      "sources": [
+        {
+          "id": "eea75ba7d2f6",
+          "outlet": "MarketWatch",
+          "title": "The S&P 500 just jumped 4.4% in two days. Merrill Lynch’s former head of technical analysis sees a 12% drop ahead.",
+          "url": "https://www.marketwatch.com/story/the-s-p-500-just-jumped-4-4-in-two-days-merrill-lynchs-former-head-of-technical-analysis-sees-a-12-drop-ahead-7ae3ee10?mod=mw_rss_topstories"
+        },
+        {
+          "id": "c262fa8fb4a4",
+          "outlet": "MarketWatch",
+          "title": "This week’s sharp stock-market rally was right on schedule. Here’s why it might not last, according to these strategists.",
+          "url": "https://www.marketwatch.com/story/this-weeks-sharp-stock-market-rally-was-right-on-schedule-heres-why-it-might-not-last-according-to-these-strategists-c696e147?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i285",
+      "title": "코어위브 부채 우려, AI 붐 취약성 경고",
+      "status": "new",
+      "what": "뉴욕타임스(The New York Times)는 마이크로소프트, 오픈AI, 엔비디아 등에 데이터센터를 공급하는 코어위브(CoreWeave)가 막대한 부채 위에 서 있다고 보도했어요. 유명 공매도 투자자 짐 채노스(Jim Chanos)는 AI 자금 조달이 닷컴 시대 방식과 닮았다고 말했어요.",
+      "why_it_matters": "AI 관련 지출이 줄어들면 AI 붐을 떠받치는 기업들에 충격이 갈 수 있어요.",
+      "sources": [
+        {
+          "id": "4b7249f615fe",
+          "outlet": "The New York Times",
+          "title": "CoreWeave Is Propping Up the A.I. Boom. What if It Collapses?",
+          "url": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html"
+        },
+        {
+          "id": "7b308b72efa5",
+          "outlet": "MarketWatch",
+          "title": "AI profits are ‘on steroids’ and it’s going to be bad news if there’s a decline in spending, says famed short seller",
+          "url": "https://www.marketwatch.com/story/ai-profits-are-on-steroids-and-its-going-to-be-bad-news-if-theres-a-decline-in-spending-says-famed-short-seller-5629fcd6?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i286",
+      "title_ko": "AI 기대와 금리 상승의 줄다리기",
+      "title": "AI 기대와 금리 상승의 줄다리기",
+      "status": "new",
+      "what": "월가의 강세론자들은 AI가 2027년 주식시장을 끌어올리길 기대하고 있어요. 하지만 금리 상승과 AI에 대한 투자자 우려가 상승세를 꺾을 수 있다고 뉴욕타임스는 전했어요.",
+      "why_it_matters": "금리가 오르면 주식시장의 AI 기대가 흔들릴 수 있어서 증시 방향의 핵심 변수가 돼요.",
+      "sources": [
+        {
+          "id": "6b6ef9063bb9",
+          "outlet": "The New York Times",
+          "title": "The Tug of War Between A.I. and Interest Rates",
+          "url": "https://www.nytimes.com/2026/12/18/business/ai-interest-rates-stock-market-2027.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i245",
+      "title": "러트닉 상무장관 의회 청문회 출석",
+      "status": "ongoing",
+      "what": "하워드 러트닉(Howard Lutnick) 상무장관의 증언으로 트럼프 행정부 내부 갈등이 드러났고 이해충돌 의혹도 제기됐어요. 의원들은 추가 답변을 요구했어요.",
+      "why_it_matters": "경제 정책을 이끄는 부처의 신뢰 문제가 불거져 정책 불확실성이 커질 수 있어요.",
+      "sources": [
+        {
+          "id": "e49e3cff4210",
+          "outlet": "The New York Times",
+          "title": "Defiance and Blame: The Commerce Secretary Goes Before Congress",
+          "url": "https://www.nytimes.com/2026/12/18/podcasts/the-daily/lutnick-hearing-nvidia-testimony-congress-senate.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i287",
+      "title": "의료비 중재 업체의 과도한 가격 책정",
+      "status": "new",
+      "what": "뉴욕타임스 조사에 따르면 의료비 분쟁을 해결하는 중재 업체들이 연방 규정을 무시하고 의사 쪽에 유리하게 판정해왔어요. 발목 엑스레이 판독에 $73,610, 응급실 방문 한 번에 $263 million이 인정된 사례도 있었어요.",
+      "why_it_matters": "과도한 중재 금액은 의료비와 보험료 부담을 키울 수 있어요.",
+      "sources": [
+        {
+          "id": "c18b30fd054d",
+          "outlet": "The New York Times",
+          "title": "Five Stunning Prices Approved by Medical Arbitrators",
+          "url": "https://www.nytimes.com/2026/12/18/us/medical-arbitrators-insurance-health-care-prices.html"
+        },
+        {
+          "id": "c41026868579",
+          "outlet": "The New York Times",
+          "title": "How Arbitration Firms Are Setting Sky-High Prices for Medical Care",
+          "url": "https://www.nytimes.com/2026/12/18/us/medical-prices-arbitrators.html"
+        }
+      ]
+    }
+  ],
+  "changes_since_last": "직전 브리핑의 반도체·기업 실적 중심 이야기에서, 증시 급반등의 지속성과 AI 투자 부채 우려로 관심이 옮겨갔고 분위기는 '중립'으로 같아요.",
+  "alert": {
+    "level": "watch",
+    "reason": "증시 급반등이 지속될지에 대한 경고와 코어위브 등 AI 관련 부채 우려가 함께 나와 주의가 필요해요."
+  },
+  "watchlist": [
+    "증시 반등이 이어질지, 전략가들이 경고한 하락이 나타날지 지켜봐야 해요.",
+    "연준(Federal Reserve)의 추가 금리 인상 가능성과 금리 상승이 AI 관련 주식에 미치는 영향을 봐야 해요.",
+    "코어위브의 부채 부담과 AI 관련 지출 흐름을 살펴봐야 해요."
+  ],
+  "stats": {
+    "picked": 18,
+    "kept": 13,
+    "issues": 10
+  }
+}
