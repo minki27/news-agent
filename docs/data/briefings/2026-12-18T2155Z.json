@@ -1,0 +1,114 @@
+{
+  "id": "2026-12-18T2155Z",
+  "generated_at": "2026-12-18T21:55:10+00:00",
+  "window": {
+    "start": "2026-12-18T18:53:40+00:00",
+    "end": "2026-12-18T21:55:10+00:00",
+    "article_count": 7
+  },
+  "quiet": false,
+  "headline": "미국 25개 주 이상 실업급여 시스템에 사이버공격이 번지고 엔비디아 부진이 이어져 분위기가 다소 무거워요",
+  "mood": {
+    "label": "다소 비관",
+    "score": -1,
+    "confidence": "medium",
+    "change_vs_last": "same",
+    "reasons": [
+      "메릴랜드가 실업급여 시스템 사이버공격으로 비상사태를 선포했고, 피해 주가 최소 25곳으로 늘었어요.",
+      "엔비디아(Nvidia) 주가가 올해 주요 반도체 지수에서 하위 둘째 수준에 머물러, 한때 가장 뜨거웠던 AI 투자 흐름이 식었다는 신호로 읽혀요.",
+      "일라이 릴리(Eli Lilly)의 파운데요(Foundayo)가 2형 당뇨 치료제로 승인된 점은 긍정적이지만, 부정 이슈를 상쇄하기에는 제한적이에요."
+    ]
+  },
+  "top_issues": [
+    {
+      "issue_id": "i277",
+      "title": "메릴랜드 비상사태, 실업급여 사이버공격 확산",
+      "status": "escalating",
+      "what": "메릴랜드가 실업급여 시스템에 대한 사이버공격으로 비상사태를 선포했어요. 피해를 입은 주는 최소 25곳으로 늘었고, 일부에서는 이번 공격의 배후로 인공지능(AI)을 지목했어요.",
+      "why_it_matters": "실업급여는 일자리를 잃은 사람들의 생계를 떠받치는 제도라서, 지급 시스템이 흔들리면 가계 소득과 소비 지출에 부담이 될 수 있어요.",
+      "sources": [
+        {
+          "id": "95c33f21a5b2",
+          "outlet": "The New York Times",
+          "title": "Maryland Declares Emergency Amid Cyberattack on Unemployment Systems",
+          "url": "https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i301",
+      "title": "엔비디아, 반도체 지수서 하위권 추락",
+      "status": "new",
+      "what": "엔비디아(Nvidia) 주가는 올해 주요 반도체 지수에서 하위 두 번째 성과를 냈어요. 한때 시장에서 가장 뜨거운 AI 관련 투자처로 꼽혔던 종목이에요.",
+      "why_it_matters": "엔비디아는 AI 투자 열기를 대표하는 종목이라, 부진이 이어지면 관련 업종 전반의 투자 심리에 영향을 줄 수 있어요.",
+      "sources": [
+        {
+          "id": "e7553614bec4",
+          "outlet": "MarketWatch",
+          "title": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
+          "url": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i300",
+      "title": "대마 주식, DEA 판사 권고에 급락",
+      "status": "new",
+      "what": "미국 마약단속국(Drug Enforcement Administration, DEA) 판사가 기호용 대마의 규제 등급 재분류에 반대하는 권고를 내놨어요. 그 여파로 한 대마 상장지수펀드(ETF)는 금요일에 25% 하락 마감했어요.",
+      "why_it_matters": "대마 관련 기업들의 규제 완화 기대가 꺾여, 해당 업종의 투자 심리와 주가에 직접적인 부담이 돼요.",
+      "sources": [
+        {
+          "id": "fd055693dd9c",
+          "outlet": "MarketWatch",
+          "title": "Marijuana stocks slide after judge recommends against rescheduling for recreational weed",
+          "url": "https://www.marketwatch.com/story/marijuana-stocks-plunge-after-judge-recommends-against-rescheduling-for-recreational-weed-4737e6f1?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i302",
+      "title": "릴리 파운데요, 당뇨 치료 승인",
+      "status": "new",
+      "what": "미국 식품의약국(FDA)이 일라이 릴리(Eli Lilly)의 알약 파운데요(Foundayo)를 2형 당뇨 치료제로 승인했어요. 이 약은 4월에 체중 관리용으로 먼저 허가를 받았어요.",
+      "why_it_matters": "비만 치료를 넘어 당뇨까지 사용 범위가 넓어져, 이 약의 활용 영역이 커졌다는 점에서 긍정적인 소식이에요.",
+      "sources": [
+        {
+          "id": "8466be6570ce",
+          "outlet": "CNBC",
+          "title": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
+          "url": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i303",
+      "title": "페렐라 와인버그 주가 급락, 핵심 인력 리스크",
+      "status": "new",
+      "what": "투자은행 페렐라 와인버그(Perella Weinberg)의 주가가 급락하면서, 대형 실적을 책임지는 핵심 인력이 빠져나가는 위험이 월가의 문제로 부각됐어요.",
+      "why_it_matters": "월가 회사들에는 핵심 인력 이탈이 올해 가장 큰 위협 가운데 하나로 꼽힌다는 점을 보여줘요.",
+      "sources": [
+        {
+          "id": "f0cf7ab06bc4",
+          "outlet": "MarketWatch",
+          "title": "Perella Weinberg’s stock plunge exposes Wall Street’s increasing run-on-the-rainmaker risk",
+          "url": "https://www.marketwatch.com/story/perella-weinbergs-stock-plunge-exposes-wall-streets-increasing-run-on-the-rainmaker-risk-60603b74?mod=mw_rss_topstories"
+        }
+      ]
+    }
+  ],
+  "changes_since_last": "직전 브리핑의 고용 감소와 엔비디아 관련 우려에 더해, 이번에는 실업급여 시스템 사이버공격 확산이 새로 부각되며 분위기는 '다소 비관'으로 같아요.",
+  "alert": {
+    "level": "watch",
+    "reason": "실업급여 시스템에 대한 사이버공격이 최소 25개 주로 번지고 메릴랜드가 비상사태를 선포해 주의 깊게 볼 필요가 있어요."
+  },
+  "watchlist": [
+    "사이버공격을 받은 주가 25곳에서 더 늘어나는지, 실업급여 지급에 차질이 생기는지 지켜봐야 해요.",
+    "DEA 판사의 재분류 반대 권고 이후 대마 관련 주식이 어떻게 움직이는지 볼 필요가 있어요.",
+    "엔비디아가 반도체 지수 하위권에서 벗어나는지 지켜봐야 해요."
+  ],
+  "stats": {
+    "picked": 7,
+    "kept": 6,
+    "issues": 6
+  }
+}
