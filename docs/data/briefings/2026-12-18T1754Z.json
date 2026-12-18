@@ -1,0 +1,122 @@
+{
+  "id": "2026-12-18T1754Z",
+  "generated_at": "2026-12-18T17:54:09+00:00",
+  "window": {
+    "start": "2026-12-18T12:50:30+00:00",
+    "end": "2026-12-18T17:54:09+00:00",
+    "article_count": 22
+  },
+  "quiet": false,
+  "headline": "11월 미국 고용이 6,000명 줄어든 가운데 나이키 부진과 엔비디아 칩 공방이 겹쳐 분위기가 다소 무거워졌어요",
+  "mood": {
+    "label": "다소 비관",
+    "score": -1,
+    "confidence": "medium",
+    "change_vs_last": "worse",
+    "reasons": [
+      "11월 비농업 신규 고용이 6,000명 감소해 노동시장이 급격히 식었고, 연준이 판단하기 더 어려워졌어요.",
+      "나이키가 실적과 매출 모두 예상을 밑돌고 모든 주요 시장에서 매출이 줄어 소비 약화 신호가 나왔어요.",
+      "다든 레스토랑의 매출 증가와 OECD의 성장 전망 상향 같은 긍정 신호도 있지만, 부정 이슈를 상쇄하기엔 부족해요."
+    ]
+  },
+  "top_issues": [
+    {
+      "issue_id": "i292",
+      "title": "11월 고용 6,000명 감소 쇼크",
+      "status": "new",
+      "what": "미국의 11월 신규 고용이 6,000명 줄었다고 CNBC가 전했어요. 기사는 이 수치가 노동시장이 안정적이라던 앞선 신호와 어긋난다고 짚었고, 실업률은 소폭 내려갔어요.",
+      "why_it_matters": "고용이 꺾이면 소비 지출이 위축될 수 있고, 연준(Federal Reserve)이 앞으로 금리를 어떻게 정할지 판단하기도 더 복잡해져요.",
+      "sources": [
+        {
+          "id": "b1dbc236e7ba",
+          "outlet": "CNBC",
+          "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+          "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i283",
+      "title": "나이키 실적 예상 하회, 전 지역 매출 감소",
+      "status": "ongoing",
+      "what": "나이키(Nike)의 2분기 실적과 매출이 시장 예상에 못 미쳤고, 모든 주요 시장에서 매출이 줄었어요. 엘리엇 힐(Elliott Hill) CEO 아래에서 회복 작업을 진행 중인 상황이에요.",
+      "why_it_matters": "대표적인 소비재 기업의 매출이 전 지역에서 줄었다는 점은 소비 지출이 약해졌을 가능성을 보여줘요.",
+      "sources": [
+        {
+          "id": "29bde826c37b",
+          "outlet": "CNBC",
+          "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
+          "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i245",
+      "title": "러트닉 청문회, 엔비디아 칩 중국 유입 책임 공방",
+      "status": "ongoing",
+      "what": "하워드 러트닉(Howard Lutnick) 상무장관이 상원 청문회에서 첨단 칩이 중국에 흘러간 책임을 트럼프 행정부 다른 관료들과 엔비디아(Nvidia)에 돌렸어요. 뉴욕타임스는 다른 관료들이 비판을 받을 수 있다고 전했어요.",
+      "why_it_matters": "첨단 칩 수출 통제의 책임 소재가 불분명해 보이면 관련 정책이 어떻게 이어질지 불확실성이 커져요.",
+      "sources": [
+        {
+          "id": "bddd245d7607",
+          "outlet": "The New York Times",
+          "title": "Who Should Have Stopped Nvidia Chips From Reaching China?",
+          "url": "https://www.nytimes.com/video/business/100000011350267/who-should-have-stopped-nvidia-chips-from-reaching-china.html"
+        },
+        {
+          "id": "7a0f219a8ee0",
+          "outlet": "The New York Times",
+          "title": "The Costs of Lutnick’s Blame-Game Defense",
+          "url": "https://www.nytimes.com/2026/12/18/business/dealbook/lutnick-senate-testimony-blame.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i274",
+      "title": "연준 은행 자본규제 완화 표결, 트럼프 영향력",
+      "status": "ongoing",
+      "what": "연준이 대형 은행의 자본 요건(은행이 손실에 대비해 쌓아둬야 하는 자기자본 기준)을 완화하는 안건을 표결했고, 의견이 갈렸어요. 뉴욕타임스는 이 표결이 규칙 제정에 대한 행정부의 영향력이 커졌음을 보여준다고 평가했어요.",
+      "why_it_matters": "규제 완화는 은행의 대출 여력과 관련이 있지만, 규칙을 정하는 과정에서 행정부의 영향력이 커졌다는 점도 함께 따져봐야 해요.",
+      "sources": [
+        {
+          "id": "f701ea0a5fcc",
+          "outlet": "The New York Times",
+          "title": "Fed Vote on Bank Rules Shows Trump’s Influence",
+          "url": "https://www.nytimes.com/2026/12/18/business/fed-bank-rules-trump-influence.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i293",
+      "title_ko": "OECD 성장 전망 상향, AI 매도 경고",
+      "issue_id_note": "",
+      "title": "OECD 성장 전망 상향, AI 매도 경고",
+      "status": "new",
+      "what": "경제협력개발기구(OECD)가 금요일 세계 성장 전망을 올렸지만, 물가 상승률(인플레이션)과 높은 부채, 금융시장 위험이 얇아진 경제의 완충력을 시험할 수 있다고 경고했어요. AI 관련 주식 매도가 세계 성장을 해칠 수 있다고도 했어요.",
+      "why_it_matters": "성장 전망은 나아졌지만 금융시장 충격에 대한 여유가 줄었다는 경고라서, 미국 증시와 경기에도 부담 요인이 될 수 있어요.",
+      "sources": [
+        {
+          "id": "10196f4d5359",
+          "outlet": "CNBC",
+          "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
+          "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html"
+        }
+      ]
+    }
+  ],
+  "changes_since_last": "직전 브리핑의 '중립'에서 '다소 비관'으로 바뀌었고, 증시 반등 이야기 대신 11월 고용 감소와 나이키 부진이 중심에 올랐어요.",
+  "alert": {
+    "level": "alert",
+    "reason": "11월 고용이 6,000명 감소해 중요도 5의 부정 이슈로 분류됐어요."
+  },
+  "watchlist": [
+    "11월 고용 감소가 연준의 향후 판단에 어떤 영향을 줄지 지켜볼 필요가 있어요.",
+    "러트닉 청문회 이후 엔비디아 칩의 중국 유입 책임을 둘러싼 공방이 어떻게 이어지는지 볼 필요가 있어요.",
+    "OECD가 경고한 AI 관련 주식 매도가 실제 금융시장 위험으로 번지는지 지켜봐야 해요."
+  ],
+  "stats": {
+    "picked": 22,
+    "kept": 13,
+    "issues": 12
+  }
+}

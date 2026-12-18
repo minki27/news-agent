@@ -1,5 +1,5 @@
 {
-  "next_id": 292,
+  "next_id": 300,
   "issues": {
     "i164": {
       "first_seen_at": "2026-12-11T21:53:10+00:00",
@@ -88,9 +88,9 @@
     "i210": {
       "first_seen_at": "2026-12-15T18:50:27+00:00",
       "max_importance": 3,
-      "title_ko": "프린시펄 401(k) 사이버 장애 복구",
-      "last_seen_at": "2026-12-15T18:50:27+00:00",
-      "last_direction": "neutral"
+      "title_ko": "프린시펄 401(k) 장애, 기업 피해 지속",
+      "last_seen_at": "2026-12-18T17:54:09+00:00",
+      "last_direction": "negative"
     },
     "i211": {
       "first_seen_at": "2026-12-15T18:50:27+00:00",
@@ -333,8 +333,8 @@
     "i245": {
       "first_seen_at": "2026-12-17T00:38:16+00:00",
       "max_importance": 4,
-      "title_ko": "러트닉 상무장관 의회 청문회 출석",
-      "last_seen_at": "2026-12-18T12:50:30+00:00",
+      "title_ko": "러트닉 청문회, 엔비디아 칩 중국 유입 책임 공방",
+      "last_seen_at": "2026-12-18T17:54:09+00:00",
       "last_direction": "negative"
     },
     "i246": {
@@ -536,8 +536,8 @@
     "i274": {
       "first_seen_at": "2026-12-17T21:54:19+00:00",
       "max_importance": 5,
-      "title_ko": "연준, 은행 자본규제 완화안 확정",
-      "last_seen_at": "2026-12-17T21:54:19+00:00",
+      "title_ko": "연준 은행 자본규제 완화 표결, 트럼프 영향력",
+      "last_seen_at": "2026-12-18T17:54:09+00:00",
       "last_direction": "mixed"
     },
     "i275": {
@@ -598,9 +598,9 @@
     },
     "i283": {
       "first_seen_at": "2026-12-18T01:00:26+00:00",
-      "max_importance": 3,
-      "title_ko": "나이키 매출 또 감소, 중화권 부진",
-      "last_seen_at": "2026-12-18T01:00:26+00:00",
+      "max_importance": 4,
+      "title_ko": "나이키 실적 예상 하회, 전 지역 매출 감소",
+      "last_seen_at": "2026-12-18T17:54:09+00:00",
       "last_direction": "negative"
     },
     "i284": {
@@ -657,6 +657,62 @@
       "max_importance": 1,
       "title_ko": "1929년 교훈과 오늘의 경제 불안",
       "last_seen_at": "2026-12-18T12:50:30+00:00",
+      "last_direction": "neutral"
+    },
+    "i292": {
+      "first_seen_at": "2026-12-18T17:54:09+00:00",
+      "max_importance": 5,
+      "title_ko": "11월 고용 6,000명 감소 쇼크",
+      "last_seen_at": "2026-12-18T17:54:09+00:00",
+      "last_direction": "negative"
+    },
+    "i293": {
+      "first_seen_at": "2026-12-18T17:54:09+00:00",
+      "max_importance": 3,
+      "title_ko": "OECD 성장 전망 상향, AI 매도 경고",
+      "last_seen_at": "2026-12-18T17:54:09+00:00",
+      "last_direction": "mixed"
+    },
+    "i294": {
+      "first_seen_at": "2026-12-18T17:54:09+00:00",
+      "max_importance": 3,
+      "title_ko": "E15 연중 판매 허용, 휘발유 값 소폭 인하 기대",
+      "last_seen_at": "2026-12-18T17:54:09+00:00",
+      "last_direction": "positive"
+    },
+    "i295": {
+      "first_seen_at": "2026-12-18T17:54:09+00:00",
+      "max_importance": 3,
+      "title_ko": "다든, 우버이츠 제휴·올리브가든 회복",
+      "last_seen_at": "2026-12-18T17:54:09+00:00",
+      "last_direction": "positive"
+    },
+    "i296": {
+      "first_seen_at": "2026-12-18T17:54:09+00:00",
+      "max_importance": 2,
+      "title_ko": "기술주 연말 랠리 전망",
+      "last_seen_at": "2026-12-18T17:54:09+00:00",
+      "last_direction": "positive"
+    },
+    "i297": {
+      "first_seen_at": "2026-12-18T17:54:09+00:00",
+      "max_importance": 2,
+      "title_ko": "칼 아이칸 250억 달러 재산 급감",
+      "last_seen_at": "2026-12-18T17:54:09+00:00",
+      "last_direction": "negative"
+    },
+    "i298": {
+      "first_seen_at": "2026-12-18T17:54:09+00:00",
+      "max_importance": 2,
+      "title_ko": "스페이스X, 재사용 로켓 재도전",
+      "last_seen_at": "2026-12-18T17:54:09+00:00",
+      "last_direction": "neutral"
+    },
+    "i299": {
+      "first_seen_at": "2026-12-18T17:54:09+00:00",
+      "max_importance": 1,
+      "title_ko": "워비파커, 구글 기반 스마트 안경 출시",
+      "last_seen_at": "2026-12-18T17:54:09+00:00",
       "last_direction": "neutral"
     }
   }
