@@ -1,0 +1,119 @@
+{
+  "id": "2026-12-19T1248Z",
+  "generated_at": "2026-12-19T12:48:36+00:00",
+  "window": {
+    "start": "2026-12-19T05:45:21+00:00",
+    "end": "2026-12-19T12:48:36+00:00",
+    "article_count": 7
+  },
+  "quiet": false,
+  "headline": "연말 소비 흐름과 나이키 부진 등 기업 소식이 이어지며 뚜렷한 쏠림 없이 중립적인 분위기예요",
+  "mood": {
+    "label": "중립",
+    "score": 0,
+    "confidence": "low",
+    "change_vs_last": "better",
+    "reasons": [
+      "중국산 3D 프린터를 활용해 성장한 미국 완구 중소기업 사례가 나와 소규모 기업의 성장 신호가 있었어요.",
+      "나이키가 시장에서 입지를 잃은 원인을 분석한 기사가 나와 대형 소비재 기업의 부진이 확인됐어요.",
+      "연말 소비를 통해 경제 상태를 가늠하는 기사가 나왔지만 뚜렷하게 좋거나 나쁜 신호는 기사에 담기지 않았어요."
+    ]
+  },
+  "top_issues": [
+    {
+      "issue_id": "i305",
+      "title": "연말 소비가 말해주는 경제 상태",
+      "status": "new",
+      "what": "NPR이 소비 시장 전문가 케이티 토머스(Katie Thomas, 케니 소비자연구소 Kearney Consumer Institute)와 이번 연말 쇼핑 시즌의 소비가 경제 상태에 대해 무엇을 보여주는지 이야기했어요. 뉴욕타임스(The New York Times)는 아마존(Amazon)과 타깃(Target) 같은 유통업체가 연말 카탈로그에 가격 대신 QR코드를 넣고 있어 소비자가 할인 여부를 알기 어렵다고 전했어요.",
+      "why_it_matters": "연말 소비 지출은 미국 소비자의 형편과 경제 분위기를 가늠하는 지표로 쓰여요.",
+      "sources": [
+        {
+          "id": "2bf3baafbd3e",
+          "outlet": "NPR",
+          "title": "Consumer expert Katie Thomas on what holiday spending says about the economy",
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6081459/consumer-expert-katie-thomas-on-what-holiday-spending-says-about-the-economy"
+        },
+        {
+          "id": "2e4882eaece7",
+          "outlet": "The New York Times",
+          "title": "Holiday Catalogs Don’t Have Prices. Why?",
+          "url": "https://www.nytimes.com/2026/12/19/business/shopping-catalogs-prices-codes.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i283",
+      "title": "나이키 부진 원인을 짚다",
+      "status": "ongoing",
+      "what": "NPR이 소매 분석가 맷 파월(Matt Powell, 스퍼윙크 리버 Spurwink River)에게 나이키(Nike)가 어디서 잘못됐는지 물었어요. 나이키가 한때 크게 성장했지만 지금은 입지를 잃었다는 내용이에요.",
+      "why_it_matters": "나이키처럼 대표적인 소비재 기업의 부진은 소비 시장의 경쟁 구도가 달라지고 있다는 신호로 읽힐 수 있어요.",
+      "sources": [
+        {
+          "id": "b6d0ea437caf",
+          "outlet": "NPR",
+          "title": "Where did Nike go wrong? Retail analyst Matt Powell on how it lost its footing",
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6083869/where-did-nike-go-wrong-retail-analyst-matt-powell-on-how-it-lost-its-footing"
+        }
+      ]
+    },
+    {
+      "issue_id": "i306",
+      "title": "민주당 의회 장악 수혜 종목 3개",
+      "status": "new",
+      "what": "마켓워치(MarketWatch)가 민주당이 곧 의회를 장악하는 상황에서 수혜를 볼 수 있는, 주목받지 못한 기업 3곳을 소개했어요.",
+      "why_it_matters": "의회 권력 구도가 바뀌면 정책 방향이 달라질 수 있어서 투자자들이 관련 기업에 관심을 가져요.",
+      "sources": [
+        {
+          "id": "67df0f30ec67",
+          "outlet": "MarketWatch",
+          "title": "Democrats will soon take control of Congress. Here are 3 stocks that could benefit.",
+          "url": "https://www.marketwatch.com/story/democrats-will-soon-take-control-of-congress-here-are-3-stocks-that-could-benefit-f4363692?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i307",
+      "title": "중국산 3D 프린터로 성장한 완구사",
+      "status": "new",
+      "what": "유타주 부부가 만든 완구 회사가 피규어 '위글리츠(Wigglitz)'로 올해의 수집품에 뽑혔어요. 이 회사는 미국에서 저가 3D 프린트 팜(여러 대의 3D 프린터를 모아 운영하는 시설)이 늘어나는 흐름을 이끌고 있어요.",
+      "why_it_matters": "저비용 제조 방식이 미국 소규모 기업의 성장 기회가 되고 있음을 보여줘요.",
+      "sources": [
+        {
+          "id": "bf9e993bf270",
+          "outlet": "The New York Times",
+          "title": "How Chinese 3-D Printers Helped Propel a Utah Couple’s Toy Company",
+          "url": "https://www.nytimes.com/2026/12/19/business/toys-3-d-printers-wigglitz.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i308",
+      "title": "빅토리아 시크릿, 과거 회귀 전략",
+      "status": "new",
+      "what": "속옷 브랜드 빅토리아 시크릿(Victoria's Secret)이 힐러리 슈퍼(Hillary Super) 체제에서 뿌리로 돌아가면서도 과거와 선을 긋는 전략을 시도하고 있어요. 뉴욕타임스는 소비자들이 이를 받아들일지 묻고 있어요.",
+      "why_it_matters": "오래된 브랜드가 이미지를 바꾸려는 시도가 소비자에게 먹히는지는 소매업계 경쟁의 한 단면이에요.",
+      "sources": [
+        {
+          "id": "5664a0e3db41",
+          "outlet": "The New York Times",
+          "title": "Victoria’s Secret Is Moving Forward by Looking Back. Are Shoppers Buying It?",
+          "url": "https://www.nytimes.com/2026/12/19/business/victorias-secret-hillary-super-business-model.html"
+        }
+      ]
+    }
+  ],
+  "changes_since_last": "직전에는 실업급여 시스템 사이버공격과 엔비디아 부진 탓에 분위기가 다소 무거웠지만, 이번에는 큰 악재 없이 기업·소비 소식 중심이라 중립으로 나아졌어요.",
+  "alert": {
+    "level": "none",
+    "reason": ""
+  },
+  "watchlist": [
+    "연말 쇼핑 시즌의 소비 지출이 경제 상태에 대해 어떤 신호를 주는지 지켜볼 필요가 있어요.",
+    "민주당이 의회를 장악한 뒤 정책 방향이 어떻게 바뀌는지 볼 필요가 있어요."
+  ],
+  "stats": {
+    "picked": 7,
+    "kept": 6,
+    "issues": 5
+  }
+}
