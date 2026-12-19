@@ -1,0 +1,115 @@
+{
+  "id": "2026-12-19T1721Z",
+  "generated_at": "2026-12-19T17:21:01+00:00",
+  "window": {
+    "start": "2026-12-19T12:48:36+00:00",
+    "end": "2026-12-19T17:21:01+00:00",
+    "article_count": 10
+  },
+  "quiet": false,
+  "headline": "고물가와 금리 상승, 신용 지표 경고가 겹치며 주가 하락이 더 이어질 수 있다는 우려가 커졌어요",
+  "mood": {
+    "label": "다소 비관",
+    "score": -1,
+    "confidence": "medium",
+    "change_vs_last": "worse",
+    "reasons": [
+      "신용 스프레드(회사채와 국채의 금리 차이) 지표가 주가 하락이 더 이어질 수 있음을 시사해요.",
+      "고물가, 금리 상승, AI에 대한 반감이 새해 경제 전망을 어둡게 만들고 있어요.",
+      "기록적 엘니뇨가 글로벌 시장을 교란하고 있지만, AI가 일자리를 없애는 단계는 아니라는 평가가 일부 완충 역할을 해요."
+    ]
+  },
+  "top_issues": [
+    {
+      "issue_id": "i309",
+      "title": "신용 스프레드, 주가 하락 더 갈 신호",
+      "status": "new",
+      "what": "채권시장 지표인 신용 스프레드(위험한 회사채와 안전한 국채의 금리 차이)가 충분히 좁혀지지 않았다는 분석이 나왔어요. 기사는 이것이 S&P 500 지수에 나쁜 소식이라고 봐요.",
+      "why_it_matters": "채권시장이 주식시장의 하락이 더 이어질 수 있다고 시사해서, 투자자들의 위험 판단에 참고가 돼요.",
+      "sources": [
+        {
+          "id": "62fc15764914",
+          "outlet": "MarketWatch",
+          "title": "Why this bond-market indicator suggests the stock market’s selloff has further to go",
+          "url": "https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i286",
+      "title_ko": "고물가·금리 상승·AI 불안 속 새해 전망",
+      "title": "고물가·금리 상승·AI 불안 속 새해 전망",
+      "status": "ongoing",
+      "what": "높은 물가 상승률(인플레이션), 오르는 금리, AI에 대한 불안이 성장의 걸림돌로 꼽혔어요. 새해에 나아질지가 관건이라고 기사는 짚어요.",
+      "why_it_matters": "물가와 금리 부담이 이어지면 가계와 기업의 지출 여력이 줄어 경제 성장에 부담이 될 수 있어요.",
+      "sources": [
+        {
+          "id": "aff77686e1ea",
+          "outlet": "MarketWatch",
+          "title": "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
+          "url": "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i310",
+      "title": "기록적 엘니뇨, 글로벌 시장 교란",
+      "status": "new",
+      "what": "기록적인 엘니뇨(El Niño, 태평양 바닷물 온도가 높아지는 기후 현상)가 나타나 글로벌 시장을 교란하고 있어요. 기사는 영향이 새해까지 경제에 계속 파급될 것이라고 해요.",
+      "why_it_matters": "기후 현상이 시장에 영향을 주는 만큼, 미국 경제도 해외발 충격에서 자유롭지 않아요.",
+      "sources": [
+        {
+          "id": "a2dd9320a36c",
+          "outlet": "The New York Times",
+          "title": "A Record El Niño Is Here, and It’s Disrupting Global Markets",
+          "url": "https://www.nytimes.com/2026/12/19/business/dealbook/el-nino-economy-business.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i256",
+      "title": "AI가 바꾸는 고용 시장, 일자리 감소는 아직",
+      "status": "ongoing",
+      "what": "AI가 미국에서 대규모 일자리 감소를 일으키지는 않았지만, 채용과 구직, 직원들이 시간을 쓰는 방식은 바꾸고 있다고 해요.",
+      "why_it_matters": "당장 일자리를 없애지는 않아도 고용 방식이 달라지고 있어서, 노동시장 변화를 계속 살펴볼 필요가 있어요.",
+      "sources": [
+        {
+          "id": "5683151c8f76",
+          "outlet": "CNBC",
+          "title": "AI is changing the labor market — even if it’s not killing jobs",
+          "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i311",
+      "title": "'칩달러' 이론, AI가 달러 강세 견인?",
+      "status": "new",
+      "what": "'칩달러'는 석유가 아니라 AI와 반도체 관련 거래가 이끄는 새로운 달러 강세 시대를 가리키는 말이에요. 기사는 이 이론에 치명적인 약점이 하나 있다고 지적해요.",
+      "why_it_matters": "달러 가치를 움직이는 요인이 무엇인지에 대한 월가의 새로운 해석이라 시장 흐름을 이해하는 데 참고가 돼요.",
+      "sources": [
+        {
+          "id": "a850bf3a34f9",
+          "outlet": "MarketWatch",
+          "title": "Wall Street’s new ‘chipdollar’ theory — that AI is fueling the dollar — has one fatal flaw",
+          "url": "https://www.marketwatch.com/story/wall-streets-new-chipdollar-theory-that-ai-is-fueling-the-dollar-has-one-fatal-flaw-c0def744?mod=mw_rss_topstories"
+        }
+      ]
+    }
+  ],
+  "changes_since_last": "직전 브리핑의 '중립'에서 '다소 비관'으로 바뀌었고, 신용 스프레드 경고와 엘니뇨 이슈가 새로 부각됐어요.",
+  "alert": {
+    "level": "watch",
+    "reason": "중요도 3의 부정 이슈가 여러 건 겹쳐 있어 주가 하락 지속 가능성을 주의해서 볼 필요가 있어요."
+  },
+  "watchlist": [
+    "신용 스프레드가 앞으로 얼마나 좁혀지는지, 주가 하락과 함께 움직이는지 지켜봐야 해요.",
+    "새해에도 고물가와 금리 상승 부담이 이어지는지 살펴봐야 해요.",
+    "엘니뇨의 영향이 새해 경제에 어떻게 파급되는지 지켜봐야 해요."
+  ],
+  "stats": {
+    "picked": 10,
+    "kept": 6,
+    "issues": 6
+  }
+}

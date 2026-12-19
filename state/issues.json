@@ -1,5 +1,5 @@
 {
-  "next_id": 309,
+  "next_id": 313,
   "issues": {
     "i164": {
       "first_seen_at": "2026-12-11T21:53:10+00:00",
@@ -312,9 +312,9 @@
     "i256": {
       "first_seen_at": "2026-12-17T12:55:31+00:00",
       "max_importance": 2,
-      "title_ko": "AI發 신입 일자리 감소, GDP 110억 달러 타격",
-      "last_seen_at": "2026-12-17T12:55:31+00:00",
-      "last_direction": "negative"
+      "title_ko": "AI가 바꾸는 고용 시장, 일자리 감소는 아직",
+      "last_seen_at": "2026-12-19T17:21:01+00:00",
+      "last_direction": "mixed"
     },
     "i257": {
       "first_seen_at": "2026-12-17T12:55:31+00:00",
@@ -522,9 +522,9 @@
     "i286": {
       "first_seen_at": "2026-12-18T12:50:30+00:00",
       "max_importance": 3,
-      "title_ko": "AI 기대와 금리 상승의 줄다리기",
-      "last_seen_at": "2026-12-18T12:50:30+00:00",
-      "last_direction": "mixed"
+      "title_ko": "고물가·금리 상승·AI 불안 속 새해 전망",
+      "last_seen_at": "2026-12-19T17:21:01+00:00",
+      "last_direction": "negative"
     },
     "i287": {
       "first_seen_at": "2026-12-18T12:50:30+00:00",
@@ -678,6 +678,34 @@
       "max_importance": 2,
       "title_ko": "빅토리아 시크릿, 과거 회귀 전략",
       "last_seen_at": "2026-12-19T12:48:36+00:00",
+      "last_direction": "neutral"
+    },
+    "i309": {
+      "first_seen_at": "2026-12-19T17:21:01+00:00",
+      "max_importance": 3,
+      "title_ko": "신용 스프레드, 주가 하락 더 갈 신호",
+      "last_seen_at": "2026-12-19T17:21:01+00:00",
+      "last_direction": "negative"
+    },
+    "i310": {
+      "first_seen_at": "2026-12-19T17:21:01+00:00",
+      "max_importance": 3,
+      "title_ko": "기록적 엘니뇨, 글로벌 시장 교란",
+      "last_seen_at": "2026-12-19T17:21:01+00:00",
+      "last_direction": "negative"
+    },
+    "i311": {
+      "first_seen_at": "2026-12-19T17:21:01+00:00",
+      "max_importance": 2,
+      "title_ko": "'칩달러' 이론, AI가 달러 강세 견인?",
+      "last_seen_at": "2026-12-19T17:21:01+00:00",
+      "last_direction": "neutral"
+    },
+    "i312": {
+      "first_seen_at": "2026-12-19T17:21:01+00:00",
+      "max_importance": 2,
+      "title_ko": "맨하임, 카바나에도 중고차 경매 자신감",
+      "last_seen_at": "2026-12-19T17:21:01+00:00",
       "last_direction": "neutral"
     }
   }
