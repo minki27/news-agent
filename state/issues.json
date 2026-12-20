@@ -1,13 +1,6 @@
 {
-  "next_id": 313,
+  "next_id": 316,
   "issues": {
-    "i164": {
-      "first_seen_at": "2026-12-11T21:53:10+00:00",
-      "max_importance": 3,
-      "title_ko": "미국 수출 제한에 중국 AI 업체 우려",
-      "last_seen_at": "2026-12-16T17:37:21+00:00",
-      "last_direction": "mixed"
-    },
     "i174": {
       "first_seen_at": "2026-12-13T15:50:27+00:00",
       "max_importance": 4,
@@ -15,172 +8,11 @@
       "last_seen_at": "2026-12-18T01:00:26+00:00",
       "last_direction": "mixed"
     },
-    "i175": {
-      "first_seen_at": "2026-12-13T15:50:27+00:00",
-      "max_importance": 5,
-      "title_ko": "연준 금리 인상 결정, 성명·전망 발표",
-      "last_seen_at": "2026-12-17T00:38:16+00:00",
-      "last_direction": "negative"
-    },
-    "i179": {
-      "first_seen_at": "2026-12-14T14:56:04+00:00",
-      "max_importance": 4,
-      "title_ko": "시진핑, G20서 중국 저가 수출 비판 일축",
-      "last_seen_at": "2026-12-16T17:37:21+00:00",
-      "last_direction": "neutral"
-    },
-    "i196": {
-      "first_seen_at": "2026-12-15T00:50:36+00:00",
-      "max_importance": 3,
-      "title_ko": "트럼프미디어, 핵융합 합병 후 분사 검토",
-      "last_seen_at": "2026-12-17T00:38:16+00:00",
-      "last_direction": "neutral"
-    },
-    "i206": {
-      "first_seen_at": "2026-12-15T18:50:27+00:00",
-      "max_importance": 4,
-      "title_ko": "CNBC 설문, 워시 의장 C+ 평가",
-      "last_seen_at": "2026-12-16T17:37:21+00:00",
-      "last_direction": "neutral"
-    },
     "i210": {
       "first_seen_at": "2026-12-15T18:50:27+00:00",
       "max_importance": 3,
       "title_ko": "프린시펄 401(k) 장애, 기업 피해 지속",
       "last_seen_at": "2026-12-18T17:54:09+00:00",
-      "last_direction": "negative"
-    },
-    "i219": {
-      "first_seen_at": "2026-12-16T17:37:21+00:00",
-      "max_importance": 4,
-      "title_ko": "영란은행·ECB도 연말 금리 인상 전망",
-      "last_seen_at": "2026-12-17T00:38:16+00:00",
-      "last_direction": "mixed"
-    },
-    "i220": {
-      "first_seen_at": "2026-12-16T17:37:21+00:00",
-      "max_importance": 4,
-      "title_ko": "12월 경기 설문, 기업 경영진 분위기 침체",
-      "last_seen_at": "2026-12-16T17:37:21+00:00",
-      "last_direction": "negative"
-    },
-    "i221": {
-      "first_seen_at": "2026-12-16T17:37:21+00:00",
-      "max_importance": 3,
-      "title_ko": "엔비디아 CEO 추가 불륜 시인, 조사 보도",
-      "last_seen_at": "2026-12-16T17:37:21+00:00",
-      "last_direction": "negative"
-    },
-    "i222": {
-      "first_seen_at": "2026-12-16T17:37:21+00:00",
-      "max_importance": 3,
-      "title_ko": "구글, FTC 합의로 10억 달러 지급",
-      "last_seen_at": "2026-12-16T17:37:21+00:00",
-      "last_direction": "negative"
-    },
-    "i223": {
-      "first_seen_at": "2026-12-16T17:37:21+00:00",
-      "max_importance": 3,
-      "title_ko": "콕스, 2027 미국 신차 판매 소폭 증가 전망",
-      "last_seen_at": "2026-12-16T17:37:21+00:00",
-      "last_direction": "neutral"
-    },
-    "i224": {
-      "first_seen_at": "2026-12-16T17:37:21+00:00",
-      "max_importance": 3,
-      "title_ko": "은 채굴업체 26억 달러 규모 합병",
-      "last_seen_at": "2026-12-16T17:37:21+00:00",
-      "last_direction": "neutral"
-    },
-    "i225": {
-      "first_seen_at": "2026-12-16T17:37:21+00:00",
-      "max_importance": 3,
-      "title_ko": "교통부, 공역 재건에 501억 달러 요청",
-      "last_seen_at": "2026-12-16T17:37:21+00:00",
-      "last_direction": "mixed"
-    },
-    "i226": {
-      "first_seen_at": "2026-12-16T17:37:21+00:00",
-      "max_importance": 2,
-      "title_ko": "세일즈포스, AI 예산 이동에 뒤처질 수 있다",
-      "last_seen_at": "2026-12-16T17:37:21+00:00",
-      "last_direction": "negative"
-    },
-    "i227": {
-      "first_seen_at": "2026-12-16T17:37:21+00:00",
-      "max_importance": 2,
-      "title_ko": "미즈호, 소프트웨어주 반등 유망 6종 선정",
-      "last_seen_at": "2026-12-16T17:37:21+00:00",
-      "last_direction": "positive"
-    },
-    "i228": {
-      "first_seen_at": "2026-12-16T17:37:21+00:00",
-      "max_importance": 2,
-      "title_ko": "구글, 강력한 AI 사이버보안 모델 공개",
-      "last_seen_at": "2026-12-16T17:37:21+00:00",
-      "last_direction": "neutral"
-    },
-    "i229": {
-      "first_seen_at": "2026-12-16T17:37:21+00:00",
-      "max_importance": 2,
-      "title_ko": "빅테크 배당 정책 새로 짜야 한다는 분석",
-      "last_seen_at": "2026-12-16T17:37:21+00:00",
-      "last_direction": "neutral"
-    },
-    "i230": {
-      "first_seen_at": "2026-12-16T17:37:21+00:00",
-      "max_importance": 2,
-      "title_ko": "리비안, 앤트로픽 클로드 AI 통합 공개",
-      "last_seen_at": "2026-12-16T17:37:21+00:00",
-      "last_direction": "positive"
-    },
-    "i231": {
-      "first_seen_at": "2026-12-16T17:37:21+00:00",
-      "max_importance": 2,
-      "title_ko": "약물 임상시험 베팅 금지 법안 발의",
-      "last_seen_at": "2026-12-16T17:37:21+00:00",
-      "last_direction": "neutral"
-    },
-    "i232": {
-      "first_seen_at": "2026-12-16T17:37:21+00:00",
-      "max_importance": 2,
-      "title_ko": "연준, 페드나우 중개기관 이용 규정 확정",
-      "last_seen_at": "2026-12-16T17:37:21+00:00",
-      "last_direction": "positive"
-    },
-    "i233": {
-      "first_seen_at": "2026-12-16T17:37:21+00:00",
-      "max_importance": 2,
-      "title_ko": "트럼프 정부 하 환경법 위반 단속 감소",
-      "last_seen_at": "2026-12-16T17:37:21+00:00",
-      "last_direction": "neutral"
-    },
-    "i234": {
-      "first_seen_at": "2026-12-16T17:37:21+00:00",
-      "max_importance": 2,
-      "title_ko": "연방검찰, 마크 월터 수사 범위 축소",
-      "last_seen_at": "2026-12-16T17:37:21+00:00",
-      "last_direction": "neutral"
-    },
-    "i235": {
-      "first_seen_at": "2026-12-16T17:37:21+00:00",
-      "max_importance": 1,
-      "title_ko": "엔비디아 칩이 AI를 바꾼 과정",
-      "last_seen_at": "2026-12-16T17:37:21+00:00",
-      "last_direction": "neutral"
-    },
-    "i236": {
-      "first_seen_at": "2026-12-16T17:37:21+00:00",
-      "max_importance": 1,
-      "title_ko": "연준 재할인율 회의록 공개",
-      "last_seen_at": "2026-12-16T17:37:21+00:00",
-      "last_direction": "neutral"
-    },
-    "i237": {
-      "first_seen_at": "2026-12-17T00:38:16+00:00",
-      "max_importance": 4,
-      "title_ko": "증시 하락이 연준 금리 계획에 부담",
-      "last_seen_at": "2026-12-17T00:38:16+00:00",
       "last_direction": "negative"
     },
     "i238": {
@@ -190,47 +22,12 @@
       "last_seen_at": "2026-12-18T12:50:30+00:00",
       "last_direction": "neutral"
     },
-    "i239": {
-      "first_seen_at": "2026-12-17T00:38:16+00:00",
-      "max_importance": 4,
-      "title_ko": "11월 주택 판매 2010년 이후 최저",
-      "last_seen_at": "2026-12-17T00:38:16+00:00",
-      "last_direction": "negative"
-    },
-    "i240": {
-      "first_seen_at": "2026-12-17T00:38:16+00:00",
-      "max_importance": 3,
-      "title_ko": "트럼프 저금리 요구에 경제학자들 반박",
-      "last_seen_at": "2026-12-17T00:38:16+00:00",
-      "last_direction": "negative"
-    },
     "i241": {
       "first_seen_at": "2026-12-17T00:38:16+00:00",
       "max_importance": 4,
       "title_ko": "의회, 중국산 자동차 금지법 통과",
       "last_seen_at": "2026-12-17T18:51:19+00:00",
       "last_direction": "mixed"
-    },
-    "i242": {
-      "first_seen_at": "2026-12-17T00:38:16+00:00",
-      "max_importance": 3,
-      "title_ko": "펩시코 미국 경영진 개편, 공급망 통합 중단",
-      "last_seen_at": "2026-12-17T00:38:16+00:00",
-      "last_direction": "mixed"
-    },
-    "i243": {
-      "first_seen_at": "2026-12-17T00:38:16+00:00",
-      "max_importance": 3,
-      "title_ko": "연방 대마 금지로 THC 음료업계 불확실",
-      "last_seen_at": "2026-12-17T00:38:16+00:00",
-      "last_direction": "negative"
-    },
-    "i244": {
-      "first_seen_at": "2026-12-17T00:38:16+00:00",
-      "max_importance": 2,
-      "title_ko": "러시아, 제재에도 경제 버티는 이유",
-      "last_seen_at": "2026-12-17T00:38:16+00:00",
-      "last_direction": "neutral"
     },
     "i245": {
       "first_seen_at": "2026-12-17T00:38:16+00:00",
@@ -239,62 +36,6 @@
       "last_seen_at": "2026-12-18T17:54:09+00:00",
       "last_direction": "negative"
     },
-    "i246": {
-      "first_seen_at": "2026-12-17T00:38:16+00:00",
-      "max_importance": 2,
-      "title_ko": "AI 침체 시 안전한 하드웨어주 분석",
-      "last_seen_at": "2026-12-17T00:38:16+00:00",
-      "last_direction": "neutral"
-    },
-    "i247": {
-      "first_seen_at": "2026-12-17T00:38:16+00:00",
-      "max_importance": 2,
-      "title_ko": "슈왑 씽크오어스윔 플랫폼 장애",
-      "last_seen_at": "2026-12-17T00:38:16+00:00",
-      "last_direction": "negative"
-    },
-    "i248": {
-      "first_seen_at": "2026-12-17T00:38:16+00:00",
-      "max_importance": 2,
-      "title_ko": "JP모건, 트럼프 계좌 폐쇄 관련 기록 공개",
-      "last_seen_at": "2026-12-17T00:38:16+00:00",
-      "last_direction": "neutral"
-    },
-    "i249": {
-      "first_seen_at": "2026-12-17T12:55:31+00:00",
-      "max_importance": 4,
-      "title_ko": "영란은행, 예상 깨고 금리 4% 동결",
-      "last_seen_at": "2026-12-17T12:55:31+00:00",
-      "last_direction": "neutral"
-    },
-    "i250": {
-      "first_seen_at": "2026-12-17T12:55:31+00:00",
-      "max_importance": 3,
-      "title_ko": "증시, 시장 경기침체 위험 이중 반영",
-      "last_seen_at": "2026-12-17T12:55:31+00:00",
-      "last_direction": "negative"
-    },
-    "i251": {
-      "first_seen_at": "2026-12-17T12:55:31+00:00",
-      "max_importance": 3,
-      "title_ko": "헤지펀드 창업자, 채권 위험 보상 부족 경고",
-      "last_seen_at": "2026-12-17T12:55:31+00:00",
-      "last_direction": "negative"
-    },
-    "i252": {
-      "first_seen_at": "2026-12-17T12:55:31+00:00",
-      "max_importance": 3,
-      "title_ko": "모더나·머크 방광암 백신 임상 호조",
-      "last_seen_at": "2026-12-17T12:55:31+00:00",
-      "last_direction": "positive"
-    },
-    "i253": {
-      "first_seen_at": "2026-12-17T12:55:31+00:00",
-      "max_importance": 3,
-      "title_ko": "11월 소매판매 18개월 만에 최저 증가율",
-      "last_seen_at": "2026-12-17T12:55:31+00:00",
-      "last_direction": "mixed"
-    },
     "i254": {
       "first_seen_at": "2026-12-17T12:55:31+00:00",
       "max_importance": 3,
@@ -302,103 +43,12 @@
       "last_seen_at": "2026-12-18T01:00:26+00:00",
       "last_direction": "negative"
     },
-    "i255": {
-      "first_seen_at": "2026-12-17T12:55:31+00:00",
-      "max_importance": 2,
-      "title_ko": "제시 AWS 1조 달러 가능, 2,200억 달러 선투자",
-      "last_seen_at": "2026-12-17T12:55:31+00:00",
-      "last_direction": "mixed"
-    },
     "i256": {
       "first_seen_at": "2026-12-17T12:55:31+00:00",
       "max_importance": 2,
       "title_ko": "AI가 바꾸는 고용 시장, 일자리 감소는 아직",
       "last_seen_at": "2026-12-19T17:21:01+00:00",
       "last_direction": "mixed"
-    },
-    "i257": {
-      "first_seen_at": "2026-12-17T12:55:31+00:00",
-      "max_importance": 2,
-      "title_ko": "뉴욕시 의회, 아마존 배송 규제 법안 표결",
-      "last_seen_at": "2026-12-17T12:55:31+00:00",
-      "last_direction": "neutral"
-    },
-    "i258": {
-      "first_seen_at": "2026-12-17T12:55:31+00:00",
-      "max_importance": 2,
-      "title_ko": "고금리가 물가를 낮추는지 따져보다",
-      "last_seen_at": "2026-12-17T12:55:31+00:00",
-      "last_direction": "neutral"
-    },
-    "i259": {
-      "first_seen_at": "2026-12-17T12:55:31+00:00",
-      "max_importance": 2,
-      "title_ko": "경제 통계 측정 도구, 새 방식으로 개선",
-      "last_seen_at": "2026-12-17T12:55:31+00:00",
-      "last_direction": "positive"
-    },
-    "i260": {
-      "first_seen_at": "2026-12-17T12:55:31+00:00",
-      "max_importance": 2,
-      "title_ko": "AI로 공장 부지 탐색 속도 높인다",
-      "last_seen_at": "2026-12-17T12:55:31+00:00",
-      "last_direction": "positive"
-    },
-    "i261": {
-      "first_seen_at": "2026-12-17T12:55:31+00:00",
-      "max_importance": 1,
-      "title_ko": "라가르드 퇴임 앞둔 ECB의 성비 불균형",
-      "last_seen_at": "2026-12-17T12:55:31+00:00",
-      "last_direction": "neutral"
-    },
-    "i262": {
-      "first_seen_at": "2026-12-17T12:55:31+00:00",
-      "max_importance": 1,
-      "title_ko": "공항 리모델링에도 지연·혼잡 지속",
-      "last_seen_at": "2026-12-17T12:55:31+00:00",
-      "last_direction": "neutral"
-    },
-    "i263": {
-      "first_seen_at": "2026-12-17T13:48:49+00:00",
-      "max_importance": 4,
-      "title_ko": "ECB, 올해 세 번째 금리 인상",
-      "last_seen_at": "2026-12-17T13:48:49+00:00",
-      "last_direction": "negative"
-    },
-    "i264": {
-      "first_seen_at": "2026-12-17T13:48:49+00:00",
-      "max_importance": 2,
-      "title_ko": "디즈니·워너, 극장 개봉 맞대결",
-      "last_seen_at": "2026-12-17T13:48:49+00:00",
-      "last_direction": "neutral"
-    },
-    "i265": {
-      "first_seen_at": "2026-12-17T13:48:49+00:00",
-      "max_importance": 2,
-      "title_ko": "식품업계, 단백질 수프로 변신",
-      "last_seen_at": "2026-12-17T13:48:49+00:00",
-      "last_direction": "neutral"
-    },
-    "i266": {
-      "first_seen_at": "2026-12-17T15:58:29+00:00",
-      "max_importance": 3,
-      "title_ko": "엔비디아 주가, 앤트로픽 칩 계약 보도에 급등",
-      "last_seen_at": "2026-12-17T15:58:29+00:00",
-      "last_direction": "positive"
-    },
-    "i267": {
-      "first_seen_at": "2026-12-17T15:58:29+00:00",
-      "max_importance": 2,
-      "title_ko": "JP모건, 자산관리 직원에 AI 에이전트 지급",
-      "last_seen_at": "2026-12-17T15:58:29+00:00",
-      "last_direction": "positive"
-    },
-    "i268": {
-      "first_seen_at": "2026-12-17T15:58:29+00:00",
-      "max_importance": 2,
-      "title_ko": "마세라티, 중국 제휴 포함 부활 계획 공개",
-      "last_seen_at": "2026-12-17T15:58:29+00:00",
-      "last_direction": "neutral"
     },
     "i269": {
       "first_seen_at": "2026-12-17T18:51:19+00:00",
@@ -445,8 +95,8 @@
     "i275": {
       "first_seen_at": "2026-12-17T21:54:19+00:00",
       "max_importance": 4,
-      "title_ko": "증시 급반등, 전략가들은 지속성 의문",
-      "last_seen_at": "2026-12-18T12:50:30+00:00",
+      "title_ko": "증시 조정장 탈출, 강세론엔 오히려 악재?",
+      "last_seen_at": "2026-12-20T16:06:52+00:00",
       "last_direction": "mixed"
     },
     "i276": {
@@ -706,6 +356,27 @@
       "max_importance": 2,
       "title_ko": "맨하임, 카바나에도 중고차 경매 자신감",
       "last_seen_at": "2026-12-19T17:21:01+00:00",
+      "last_direction": "neutral"
+    },
+    "i313": {
+      "first_seen_at": "2026-12-20T16:06:52+00:00",
+      "max_importance": 4,
+      "title_ko": "노동부 규정, 401(k)에 암호화폐·사모펀드 허용",
+      "last_seen_at": "2026-12-20T16:06:52+00:00",
+      "last_direction": "mixed"
+    },
+    "i314": {
+      "first_seen_at": "2026-12-20T16:06:52+00:00",
+      "max_importance": 3,
+      "title_ko": "마이크론, S&P500 2위 영업이익 전망",
+      "last_seen_at": "2026-12-20T16:06:52+00:00",
+      "last_direction": "positive"
+    },
+    "i315": {
+      "first_seen_at": "2026-12-20T16:06:52+00:00",
+      "max_importance": 2,
+      "title_ko": "AI가 바꾸는 연말 선물 쇼핑",
+      "last_seen_at": "2026-12-20T16:06:52+00:00",
       "last_direction": "neutral"
     }
   }
