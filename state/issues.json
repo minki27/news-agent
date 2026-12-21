@@ -1,33 +1,12 @@
 {
-  "next_id": 316,
+  "next_id": 322,
   "issues": {
-    "i174": {
-      "first_seen_at": "2026-12-13T15:50:27+00:00",
-      "max_importance": 4,
-      "title_ko": "마이크론 전망 소폭 상회, 놀라움 약화",
-      "last_seen_at": "2026-12-18T01:00:26+00:00",
-      "last_direction": "mixed"
-    },
     "i210": {
       "first_seen_at": "2026-12-15T18:50:27+00:00",
       "max_importance": 3,
       "title_ko": "프린시펄 401(k) 장애, 기업 피해 지속",
       "last_seen_at": "2026-12-18T17:54:09+00:00",
       "last_direction": "negative"
-    },
-    "i238": {
-      "first_seen_at": "2026-12-17T00:38:16+00:00",
-      "max_importance": 5,
-      "title_ko": "소비자물가 보고서에 대한 경제학자 논평",
-      "last_seen_at": "2026-12-18T12:50:30+00:00",
-      "last_direction": "neutral"
-    },
-    "i241": {
-      "first_seen_at": "2026-12-17T00:38:16+00:00",
-      "max_importance": 4,
-      "title_ko": "의회, 중국산 자동차 금지법 통과",
-      "last_seen_at": "2026-12-17T18:51:19+00:00",
-      "last_direction": "mixed"
     },
     "i245": {
       "first_seen_at": "2026-12-17T00:38:16+00:00",
@@ -36,54 +15,12 @@
       "last_seen_at": "2026-12-18T17:54:09+00:00",
       "last_direction": "negative"
     },
-    "i254": {
-      "first_seen_at": "2026-12-17T12:55:31+00:00",
-      "max_importance": 3,
-      "title_ko": "EU, 틱톡에 역대 최대 20억 달러 과징금",
-      "last_seen_at": "2026-12-18T01:00:26+00:00",
-      "last_direction": "negative"
-    },
     "i256": {
       "first_seen_at": "2026-12-17T12:55:31+00:00",
       "max_importance": 2,
       "title_ko": "AI가 바꾸는 고용 시장, 일자리 감소는 아직",
       "last_seen_at": "2026-12-19T17:21:01+00:00",
       "last_direction": "mixed"
-    },
-    "i269": {
-      "first_seen_at": "2026-12-17T18:51:19+00:00",
-      "max_importance": 3,
-      "title_ko": "AI 붐에 핵심 수입품 물가 최고 상승",
-      "last_seen_at": "2026-12-17T18:51:19+00:00",
-      "last_direction": "negative"
-    },
-    "i270": {
-      "first_seen_at": "2026-12-17T18:51:19+00:00",
-      "max_importance": 3,
-      "title_ko": "스텔란티스, 증자설 강력 부인",
-      "last_seen_at": "2026-12-17T18:51:19+00:00",
-      "last_direction": "neutral"
-    },
-    "i271": {
-      "first_seen_at": "2026-12-17T18:51:19+00:00",
-      "max_importance": 2,
-      "title_ko": "폭스바겐, 스카우트 공장서 아우디 생산",
-      "last_seen_at": "2026-12-17T18:51:19+00:00",
-      "last_direction": "positive"
-    },
-    "i272": {
-      "first_seen_at": "2026-12-17T18:51:19+00:00",
-      "max_importance": 2,
-      "title_ko": "FTC, 구글 어린이용 AI 출시 문제 제기",
-      "last_seen_at": "2026-12-17T18:51:19+00:00",
-      "last_direction": "negative"
-    },
-    "i273": {
-      "first_seen_at": "2026-12-17T18:51:19+00:00",
-      "max_importance": 2,
-      "title_ko": "웰스파고, 내년 AMD·브로드컴 선호",
-      "last_seen_at": "2026-12-17T18:51:19+00:00",
-      "last_direction": "neutral"
     },
     "i274": {
       "first_seen_at": "2026-12-17T21:54:19+00:00",
@@ -95,16 +32,9 @@
     "i275": {
       "first_seen_at": "2026-12-17T21:54:19+00:00",
       "max_importance": 4,
-      "title_ko": "증시 조정장 탈출, 강세론엔 오히려 악재?",
-      "last_seen_at": "2026-12-20T16:06:52+00:00",
-      "last_direction": "mixed"
-    },
-    "i276": {
-      "first_seen_at": "2026-12-17T21:54:19+00:00",
-      "max_importance": 4,
-      "title_ko": "11월 재정적자 전년比 28% 증가",
-      "last_seen_at": "2026-12-17T21:54:19+00:00",
-      "last_direction": "negative"
+      "title_ko": "산타 랠리 기대와 연말 증시 전망",
+      "last_seen_at": "2026-12-21T12:50:33+00:00",
+      "last_direction": "positive"
     },
     "i277": {
       "first_seen_at": "2026-12-17T21:54:19+00:00",
@@ -113,60 +43,11 @@
       "last_seen_at": "2026-12-18T21:55:10+00:00",
       "last_direction": "negative"
     },
-    "i278": {
-      "first_seen_at": "2026-12-17T21:54:19+00:00",
-      "max_importance": 3,
-      "title_ko": "순이민 감소가 연금·의료에 위협",
-      "last_seen_at": "2026-12-17T21:54:19+00:00",
-      "last_direction": "negative"
-    },
-    "i279": {
-      "first_seen_at": "2026-12-17T21:54:19+00:00",
-      "max_importance": 2,
-      "title_ko": "연준, 규제 금액 기준 20여 개 개정 제안",
-      "last_seen_at": "2026-12-17T21:54:19+00:00",
-      "last_direction": "neutral"
-    },
-    "i280": {
-      "first_seen_at": "2026-12-17T21:54:19+00:00",
-      "max_importance": 2,
-      "title_ko": "트리플 위칭, 연말 랠리 기대",
-      "last_seen_at": "2026-12-17T21:54:19+00:00",
-      "last_direction": "positive"
-    },
-    "i281": {
-      "first_seen_at": "2026-12-17T21:54:19+00:00",
-      "max_importance": 2,
-      "title_ko": "미시간 자동차업계, 중국·남부 압박",
-      "last_seen_at": "2026-12-17T21:54:19+00:00",
-      "last_direction": "negative"
-    },
-    "i282": {
-      "first_seen_at": "2026-12-18T01:00:26+00:00",
-      "max_importance": 3,
-      "title_ko": "일본 근원 물가 1년 최고, BOJ 결정 앞둬",
-      "last_seen_at": "2026-12-18T01:00:26+00:00",
-      "last_direction": "neutral"
-    },
     "i283": {
       "first_seen_at": "2026-12-18T01:00:26+00:00",
       "max_importance": 4,
       "title_ko": "나이키 부진 원인을 짚다",
       "last_seen_at": "2026-12-19T12:48:36+00:00",
-      "last_direction": "negative"
-    },
-    "i284": {
-      "first_seen_at": "2026-12-18T01:00:26+00:00",
-      "max_importance": 2,
-      "title_ko": "반도체 지수 새 강세장 진입",
-      "last_seen_at": "2026-12-18T01:00:26+00:00",
-      "last_direction": "positive"
-    },
-    "i285": {
-      "first_seen_at": "2026-12-18T12:50:30+00:00",
-      "max_importance": 3,
-      "title_ko": "코어위브 부채 우려, AI 붐 취약성 경고",
-      "last_seen_at": "2026-12-18T12:50:30+00:00",
       "last_direction": "negative"
     },
     "i286": {
@@ -175,41 +56,6 @@
       "title_ko": "고물가·금리 상승·AI 불안 속 새해 전망",
       "last_seen_at": "2026-12-19T17:21:01+00:00",
       "last_direction": "negative"
-    },
-    "i287": {
-      "first_seen_at": "2026-12-18T12:50:30+00:00",
-      "max_importance": 3,
-      "title_ko": "의료비 중재 업체의 과도한 가격 책정",
-      "last_seen_at": "2026-12-18T12:50:30+00:00",
-      "last_direction": "negative"
-    },
-    "i288": {
-      "first_seen_at": "2026-12-18T12:50:30+00:00",
-      "max_importance": 2,
-      "title_ko": "항공사, 프리미엄 여행에 수익 승부",
-      "last_seen_at": "2026-12-18T12:50:30+00:00",
-      "last_direction": "positive"
-    },
-    "i289": {
-      "first_seen_at": "2026-12-18T12:50:30+00:00",
-      "max_importance": 2,
-      "title_ko": "새 인프라 승인법, 전기요금 영향은",
-      "last_seen_at": "2026-12-18T12:50:30+00:00",
-      "last_direction": "neutral"
-    },
-    "i290": {
-      "first_seen_at": "2026-12-18T12:50:30+00:00",
-      "max_importance": 2,
-      "title_ko": "라스트마일 배송사 늘며 경쟁 확대",
-      "last_seen_at": "2026-12-18T12:50:30+00:00",
-      "last_direction": "neutral"
-    },
-    "i291": {
-      "first_seen_at": "2026-12-18T12:50:30+00:00",
-      "max_importance": 1,
-      "title_ko": "1929년 교훈과 오늘의 경제 불안",
-      "last_seen_at": "2026-12-18T12:50:30+00:00",
-      "last_direction": "neutral"
     },
     "i292": {
       "first_seen_at": "2026-12-18T17:54:09+00:00",
@@ -378,6 +224,48 @@
       "title_ko": "AI가 바꾸는 연말 선물 쇼핑",
       "last_seen_at": "2026-12-20T16:06:52+00:00",
       "last_direction": "neutral"
+    },
+    "i316": {
+      "first_seen_at": "2026-12-21T12:50:33+00:00",
+      "max_importance": 3,
+      "title_ko": "엘리슨, 1,110억 달러 미디어 합병",
+      "last_seen_at": "2026-12-21T12:50:33+00:00",
+      "last_direction": "neutral"
+    },
+    "i317": {
+      "first_seen_at": "2026-12-21T12:50:33+00:00",
+      "max_importance": 3,
+      "title_ko": "텍사스 데이터센터, 허가 중단 공약 속 투자",
+      "last_seen_at": "2026-12-21T12:50:33+00:00",
+      "last_direction": "mixed"
+    },
+    "i318": {
+      "first_seen_at": "2026-12-21T12:50:33+00:00",
+      "max_importance": 2,
+      "title_ko": "BofA, 1.6조 달러 은퇴 물결 경고",
+      "last_seen_at": "2026-12-21T12:50:33+00:00",
+      "last_direction": "negative"
+    },
+    "i319": {
+      "first_seen_at": "2026-12-21T12:50:33+00:00",
+      "max_importance": 2,
+      "title_ko": "시타델 증권, AI주 부진 속 강세 전환",
+      "last_seen_at": "2026-12-21T12:50:33+00:00",
+      "last_direction": "positive"
+    },
+    "i320": {
+      "first_seen_at": "2026-12-21T12:50:33+00:00",
+      "max_importance": 2,
+      "title_ko": "식료품값을 후불결제로 내는 미국인들",
+      "last_seen_at": "2026-12-21T12:50:33+00:00",
+      "last_direction": "negative"
+    },
+    "i321": {
+      "first_seen_at": "2026-12-21T12:50:33+00:00",
+      "max_importance": 2,
+      "title_ko": "듄·어벤져스 개봉, 박스오피스 신기록",
+      "last_seen_at": "2026-12-21T12:50:33+00:00",
+      "last_direction": "mixed"
     }
   }
 }

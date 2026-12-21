@@ -1,0 +1,126 @@
+{
+  "id": "2026-12-21T1250Z",
+  "generated_at": "2026-12-21T12:50:33+00:00",
+  "window": {
+    "start": "2026-12-21T06:50:30+00:00",
+    "end": "2026-12-21T12:50:33+00:00",
+    "article_count": 14
+  },
+  "quiet": false,
+  "headline": "연말 증시 반등 기대가 커졌지만, 식료품까지 후불결제로 사는 가계 부담은 여전해요",
+  "mood": {
+    "label": "다소 낙관",
+    "score": 1,
+    "confidence": "low",
+    "change_vs_last": "better",
+    "reasons": [
+      "골드만삭스(Goldman Sachs)와 모건스탠리(Morgan Stanley)가 연말 증시 상승 요인이 있고 주식을 막던 걸림돌이 사라졌다고 봤어요.",
+      "시타델 증권(Citadel Securities)이 AI 관련 주식 부진 속에서도 선방했고, 기업 fundamentals와 가격 부담이 나아졌다며 강세 전망으로 돌아섰어요.",
+      "식료품값을 후불결제로 내는 소비자가 늘고, BofA가 은퇴 물결에 따른 장기 위험을 경고해 낙관론에 부담이 남아 있어요."
+    ]
+  },
+  "top_issues": [
+    {
+      "issue_id": "i275",
+      "title": "산타 랠리 기대와 연말 증시 전망",
+      "status": "ongoing",
+      "what": "골드만삭스는 변동성 하락과 대기 자금 유입 등이 연말 증시 상승을 도울 수 있다고 봤어요. 모건스탠리는 채권시장이 연준(Federal Reserve)보다 먼저 긴축이 충분했다고 판단했고, 금리 정점과 주가 바닥 사이의 시차가 2018년과 같다고 설명했어요.",
+      "why_it_matters": "주식을 누르던 부담이 줄었다는 분석이 나오면서 연말 투자 심리가 나아질 수 있어요. 산타 랠리는 연말 무렵 주가가 오르는 계절적 현상을 말해요.",
+      "sources": [
+        {
+          "id": "729c51f34e37",
+          "outlet": "MarketWatch",
+          "title": "Look past the Santa Claus rally. Here’s where two Wall Street strategists see buying opportunities for 2027.",
+          "url": "https://www.marketwatch.com/story/look-past-the-santa-claus-rally-heres-where-two-wall-street-strategists-see-buying-opportunities-for-2027-0101b463?mod=mw_rss_topstories"
+        },
+        {
+          "id": "db9cd3f6ccc7",
+          "outlet": "MarketWatch",
+          "title": "Is Santa real? Goldman Sachs says these forces could drive a stock-market rally into the end of the year.",
+          "url": "https://www.marketwatch.com/story/is-santa-real-goldman-sachs-says-market-forces-could-drive-a-stock-market-rally-into-the-end-of-the-year-732dfeb5?mod=mw_rss_topstories"
+        },
+        {
+          "id": "8bea19ef945d",
+          "outlet": "MarketWatch",
+          "title": "The three hurdles holding back stocks are gone, says Morgan Stanley. Here’s where to put your money next.",
+          "url": "https://www.marketwatch.com/story/the-three-hurdles-holding-back-stocks-are-gone-says-morgan-stanley-heres-where-to-put-your-money-next-c109fccc?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i320",
+      "title": "식료품값을 후불결제로 내는 미국인들",
+      "status": "new",
+      "what": "높은 식료품 가격 속에서 일부 미국 소비자가 '선구매 후불결제(buy now, pay later)' 대출로 식료품값을 나눠 내고 있어요.",
+      "why_it_matters": "생필품까지 할부로 사는 모습은 일부 가계의 부담이 커졌다는 신호이고, 소비 지출에도 영향을 줄 수 있어요.",
+      "sources": [
+        {
+          "id": "883b0c28e60b",
+          "outlet": "NPR",
+          "title": "Struggling Americans turn to 'buy now, pay later' loans for groceries",
+          "url": "https://www.npr.org/2026/12/21/nx-s1-6085148/buy-now-pay-later-loans-groceries"
+        }
+      ]
+    },
+    {
+      "issue_id": "i318",
+      "title": "BofA, 1.6조 달러 은퇴 물결 경고",
+      "status": "new",
+      "what": "뱅크오브아메리카(Bank of America, BofA)는 인구 증가 둔화, 은퇴 증가, AI로 인한 해고가 S&P 500 지수를 따르는 인덱스 펀드 투자 전략을 위협할 수 있다고 경고했어요.",
+      "why_it_matters": "장기적으로 주식 투자 자금의 흐름이 달라질 수 있다는 지적이라, 인덱스 펀드에 투자하는 사람들이 눈여겨볼 만해요.",
+      "sources": [
+        {
+          "id": "55b73526d674",
+          "outlet": "MarketWatch",
+          "title": "A $1.6 trillion retirement wave is coming for your S&P 500 index fund, Bank of America warns",
+          "url": "https://www.marketwatch.com/story/a-1-6-trillion-retirement-wave-is-coming-for-your-s-p-500-index-fund-bank-of-america-warns-a89f812f?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i319",
+      "title": "시타델 증권, AI주 부진 속 강세 전환",
+      "status": "new",
+      "what": "시타델 증권(Citadel Securities)은 AI 관련 주식이 부진한 가운데에도 상대적으로 선방했어요. 더 탄탄해진 기초 체력과 나아진 주가 수준을 이유로 강세 전망으로 돌아섰어요.",
+      "why_it_matters": "대형 마켓메이커(시장에서 사고파는 호가를 내주는 금융회사)가 낙관적으로 돌아섰다는 점은 시장 분위기를 가늠할 단서가 돼요.",
+      "sources": [
+        {
+          "id": "10c2f99c7d70",
+          "outlet": "MarketWatch",
+          "title": "Citadel Securities dodged the AI-stock slump. Now a sudden shift in how companies use the service has it turning bullish.",
+          "url": "https://www.marketwatch.com/story/is-the-ai-slump-over-citadel-securities-just-turned-bullish-for-the-first-time-since-summer-3196d095?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i317",
+      "title": "텍사스 데이터센터, 허가 중단 공약 속 투자",
+      "status": "new",
+      "what": "텍사스의 차기 민주당 주지사가 데이터센터 허가 중단을 공약했지만, 규제 불확실성에도 많은 개발업자가 투자를 이어가고 있어요.",
+      "why_it_matters": "AI 인프라 투자가 규제 변수에 얼마나 흔들리는지 보여주는 사례예요.",
+      "sources": [
+        {
+          "id": "dcde1153407a",
+          "outlet": "The New York Times",
+          "title": "Data Center Developers Bet Texas Democrats Won’t Derail Them",
+          "url": "https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html"
+        }
+      ]
+    }
+  ],
+  "changes_since_last": "직전 브리핑의 '중립'에서 연말 랠리 기대와 증시 걸림돌 해소 분석이 늘면서 '다소 낙관'으로 나아졌어요.",
+  "alert": {
+    "level": "none",
+    "reason": ""
+  },
+  "watchlist": [
+    "연말 산타 랠리가 실제로 이어지는지 지켜봐야 해요.",
+    "텍사스 신임 주지사가 데이터센터 허가 중단 공약을 실제로 추진하는지 볼 필요가 있어요.",
+    "후불결제로 식료품을 사는 소비자가 늘어나는 흐름이 계속되는지 살펴봐야 해요."
+  ],
+  "stats": {
+    "picked": 14,
+    "kept": 9,
+    "issues": 7
+  }
+}
