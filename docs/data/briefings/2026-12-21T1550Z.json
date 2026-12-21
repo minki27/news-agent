@@ -1,0 +1,122 @@
+{
+  "id": "2026-12-21T1550Z",
+  "generated_at": "2026-12-21T15:50:31+00:00",
+  "window": {
+    "start": "2026-12-21T12:50:33+00:00",
+    "end": "2026-12-21T15:50:31+00:00",
+    "article_count": 11
+  },
+  "quiet": false,
+  "headline": "앤트로픽 주가가 상장 후 최악의 하락세를 보이고 AI 거품 경고도 나오며 시장 분위기가 다소 무거워졌어요",
+  "mood": {
+    "label": "다소 비관",
+    "score": -1,
+    "confidence": "low",
+    "change_vs_last": "worse",
+    "reasons": [
+      "앤트로픽(Anthropic)이 상장 후 최악의 하루를 향해 가고 있고, 나스닥100 편입도 주가를 받치지 못했어요.",
+      "AI 붐이 1969년과 닮았고 S&P 500 지수가 35% 떨어질 수 있다는 경고가 나왔어요.",
+      "AI가 청년층 채용을 늦추고 있다는 분석이 나와 고용시장 부담도 커졌어요."
+    ]
+  },
+  "top_issues": [
+    {
+      "issue_id": "i322",
+      "title": "앤트로픽 상장 후 최악의 하락세",
+      "status": "new",
+      "what": "앤트로픽(Anthropic) 주가가 상장 후 최악의 하루를 향해 가고 있어요. 시가총액 2조 달러 선을 처음 넘은 지 한 세션 만에 다시 그 아래로 내려왔어요.",
+      "why_it_matters": "나스닥100(Nasdaq-100) 편입에도 주가가 힘을 받지 못해, AI 관련주 투자심리에 부담이 될 수 있어요.",
+      "sources": [
+        {
+          "id": "c01eddacbb5f",
+          "outlet": "MarketWatch",
+          "title": "Anthropic’s stock heads for worst day since IPO as Nasdaq-100 inclusion fails to provide a lift",
+          "url": "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i323",
+      "title": "리사 쿡 청문회, 법무부 사건 없음",
+      "status": "new",
+      "what": "월요일 리사 쿡(Lisa Cook) 청문회에 법무부(Justice Department)가 참석할 예정이지만, 쿡을 상대로 한 사건은 진행하지 않는 것으로 알려졌어요.",
+      "why_it_montters": "",
+      "why_it_matters": "청문회 직전에 드러난 사실이라 이번 사안의 향방을 가늠할 중요한 단서가 돼요.",
+      "sources": [
+        {
+          "id": "ce9a9e669747",
+          "outlet": "CNBC",
+          "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
+          "url": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i326",
+      "title_ko": "",
+      "title": "AI 붐, 1969년처럼 S&P 500 35% 하락 경고",
+      "status": "new",
+      "what": "팬뮤어 리버럼(Panmure Liberum)의 전략가 요아힘 클레멘트(Joachim Klement)는 4분기에 시장이 완전히 항복하지 않았다고 해서 더 큰 하락이 없다고 볼 수는 없다고 경고했어요. 1969년에도 같은 패턴이 있었다고 해요.",
+      "why_it_matters": "AI 붐에 대한 경계심이 커지면 주식시장 전반의 투자심리에 영향을 줄 수 있어요.",
+      "sources": [
+        {
+          "id": "c5ca735e6582",
+          "outlet": "MarketWatch",
+          "title": "Forget the dot-com bubble. The AI boom looks eerily like 1969 — and a 35% S&P 500 drop could be next.",
+          "url": "https://www.marketwatch.com/story/forget-the-dot-com-bubble-the-ai-boom-looks-eerily-like-1969-and-a-35-s-p-500-drop-could-be-next-6fb100fb?mod=mw_rss_topstories"
+        },
+        {
+          "id": "6a5a6cebb005",
+          "outlet": "MarketWatch",
+          "title": "The firm behind 2026’s viral AI doomsday report says oral health is a good bet for 2027. Here’s what it’s warning investors about.",
+          "url": "https://www.marketwatch.com/story/the-firm-behind-2026s-viral-ai-doomsday-report-says-oral-health-is-a-good-bet-for-2027-heres-what-its-warning-investors-about-de538a7a?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i256",
+      "title": "AI가 청년층 채용을 둔화시킨다",
+      "status": "ongoing",
+      "what": "신규 졸업자의 취업난이 AI 때문이라는 데 회의적이던 경제학자들도 점차 설득되고 있다고 뉴욕타임스(The New York Times)가 전했어요.",
+      "why_it_matters": "청년층 고용이 약해지면 장기적으로 소비 지출과 노동시장에 부담이 될 수 있어요.",
+      "sources": [
+        {
+          "id": "f6c70c66a743",
+          "outlet": "The New York Times",
+          "title": "A.I. Is Slowing the Hiring of Young Workers",
+          "url": "https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i324",
+      "title": "AI 인프라 투자 2027년 정점 전망",
+      "status": "new",
+      "what": "JPMorgan의 글로벌 인수합병(M&A) 총괄 찰리 부케르트(Charlie Bouckaert)는 AI 인프라 투자가 2027년에 \"최대 속도\"에 이른 뒤 제약 요인 때문에 정체될 가능성이 크다고 말했어요.",
+      "why_it_matters": "AI 투자가 당분간 이어지겠지만 정점이 가까워졌다는 신호로 읽힐 수 있어요.",
+      "sources": [
+        {
+          "id": "5f8717a83e96",
+          "outlet": "CNBC",
+          "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
+          "url": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html"
+        }
+      ]
+    }
+  ],
+  "changes_since_last": "직전 브리핑의 '다소 낙관'에서 '다소 비관'으로 바뀌었고, 초점이 가계 부담에서 AI 관련주 하락과 거품 경고로 옮겨갔어요.",
+  "alert": {
+    "level": "watch",
+    "reason": "앤트로픽 주가 급락과 S&P 500 지수 35% 하락 경고 등 AI 관련 부담 요인이 겹쳐 주의해서 볼 필요가 있어요."
+  },
+  "watchlist": [
+    "월요일 열리는 리사 쿡 청문회에서 법무부가 어떤 입장을 밝히는지 지켜봐요.",
+    "앤트로픽 주가가 시가총액 2조 달러 선을 다시 회복하는지 지켜봐요.",
+    "AI 규제 압박이 기술주 반등 흐름에 어떤 영향을 주는지 지켜봐요."
+  ],
+  "stats": {
+    "picked": 11,
+    "kept": 8,
+    "issues": 7
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "next_id": 322,
+  "next_id": 328,
   "issues": {
     "i210": {
       "first_seen_at": "2026-12-15T18:50:27+00:00",
@@ -17,10 +17,10 @@
     },
     "i256": {
       "first_seen_at": "2026-12-17T12:55:31+00:00",
-      "max_importance": 2,
-      "title_ko": "AI가 바꾸는 고용 시장, 일자리 감소는 아직",
-      "last_seen_at": "2026-12-19T17:21:01+00:00",
-      "last_direction": "mixed"
+      "max_importance": 3,
+      "title_ko": "AI가 청년층 채용을 둔화시킨다",
+      "last_seen_at": "2026-12-21T15:50:31+00:00",
+      "last_direction": "negative"
     },
     "i274": {
       "first_seen_at": "2026-12-17T21:54:19+00:00",
@@ -266,6 +266,48 @@
       "title_ko": "듄·어벤져스 개봉, 박스오피스 신기록",
       "last_seen_at": "2026-12-21T12:50:33+00:00",
       "last_direction": "mixed"
+    },
+    "i322": {
+      "first_seen_at": "2026-12-21T15:50:31+00:00",
+      "max_importance": 4,
+      "title_ko": "앤트로픽 상장 후 최악의 하락세",
+      "last_seen_at": "2026-12-21T15:50:31+00:00",
+      "last_direction": "negative"
+    },
+    "i323": {
+      "first_seen_at": "2026-12-21T15:50:31+00:00",
+      "max_importance": 4,
+      "title_ko": "릴리 쿡 청문회, 법무부 사건 없음",
+      "last_seen_at": "2026-12-21T15:50:31+00:00",
+      "last_direction": "neutral"
+    },
+    "i324": {
+      "first_seen_at": "2026-12-21T15:50:31+00:00",
+      "max_importance": 3,
+      "title_ko": "AI 인프라 투자 2027년 정점 전망",
+      "last_seen_at": "2026-12-21T15:50:31+00:00",
+      "last_direction": "mixed"
+    },
+    "i325": {
+      "first_seen_at": "2026-12-21T15:50:31+00:00",
+      "max_importance": 3,
+      "title_ko": "AI 규제 압박에도 기술주 반등",
+      "last_seen_at": "2026-12-21T15:50:31+00:00",
+      "last_direction": "mixed"
+    },
+    "i326": {
+      "first_seen_at": "2026-12-21T15:50:31+00:00",
+      "max_importance": 3,
+      "title_ko": "AI 붐, 1969년처럼 S&P 35% 하락 경고",
+      "last_seen_at": "2026-12-21T15:50:31+00:00",
+      "last_direction": "negative"
+    },
+    "i327": {
+      "first_seen_at": "2026-12-21T15:50:31+00:00",
+      "max_importance": 2,
+      "title_ko": "캐피털원, 카스닷컴 9.93억 달러 인수",
+      "last_seen_at": "2026-12-21T15:50:31+00:00",
+      "last_direction": "neutral"
     }
   }
 }
