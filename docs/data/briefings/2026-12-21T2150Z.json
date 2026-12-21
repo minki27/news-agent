@@ -1,0 +1,98 @@
+{
+  "id": "2026-12-21T2150Z",
+  "generated_at": "2026-12-21T21:50:36+00:00",
+  "window": {
+    "start": "2026-12-21T18:53:17+00:00",
+    "end": "2026-12-21T21:50:36+00:00",
+    "article_count": 6
+  },
+  "quiet": false,
+  "headline": "보잉 감원과 일부 의료보험 혜택 축소, 대규모 기부가 엇갈려 분위기는 중립이에요",
+  "mood": {
+    "label": "중립",
+    "score": 0,
+    "confidence": "low",
+    "change_vs_last": "better",
+    "reasons": [
+      "보잉(Boeing)이 워싱턴주에서 800명 넘게 감원하기로 해 고용에는 부담이지만, 한 기업과 한 지역에 한정된 사안이에요.",
+      "고령층 등이 가입하는 일부 민간 의료보험에서 약국 물품 혜택이 줄어 생활비 부담이 늘 수 있어요.",
+      "일론 머스크(Elon Musk)와 스페이스X(SpaceX)의 200억 달러 기부는 긍정적이지만, 당장의 경기 영향은 제한적이에요."
+    ]
+  },
+  "top_issues": [
+    {
+      "issue_id": "i329",
+      "title": "보잉, 워싱턴주서 800명 넘게 감원",
+      "status": "new",
+      "what": "보잉(Boeing)이 워싱턴주에서 800명 넘는 직원을 줄이기로 했어요. 지난 11월 상업용 항공기 부문 인력의 5%를 감축하겠다고 발표한 데 이은 소식이에요.",
+      "why_it_matters": "대기업의 감원은 해당 지역의 일자리와 가계 소득에 부담이 될 수 있어요.",
+      "sources": [
+        {
+          "id": "d8e8c8551aa7",
+          "outlet": "CNBC",
+          "title": "Boeing to cut more than 800 workers in Washington state",
+          "url": "https://www.cnbc.com/2026/12/14/boeing-to-cut-more-than-800-workers-in-washington-state.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i328",
+      "title": "연준, 대형은행 추가자본 요건 유지",
+      "status": "new",
+      "what": "연방준비제도(Federal Reserve, 연준)가 가장 크고 복잡한 은행들에 적용하는 추가자본 요건을 2027년 12월 31일까지 2026년 수준으로 유지한다고 발표했어요. 이 요건을 고치는 최종 규정이 시행될 때까지의 조치예요.",
+      "why_it_matters": "추가자본은 대형은행이 손실에 대비해 더 쌓아야 하는 자기 돈이라, 금융 안정과 은행의 자금 운용 여력에 영향을 줘요.",
+      "sources": [
+        {
+          "id": "d531088ef6ed",
+          "outlet": "Federal Reserve",
+          "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm"
+        }
+      ]
+    },
+    {
+      "issue_id": "i330",
+      "title": "머스크·스페이스X, 아동 계좌에 200억 달러 기부",
+      "status": "new",
+      "what": "일론 머스크(Elon Musk)와 스페이스X(SpaceX)가 아동용 계좌인 '트럼프 계좌(Trump accounts)'에 200억 달러를 기부해요. 머스크는 회사 주식을 내놓는 방식으로 자신의 최대 규모 자선 기부를 해요.",
+      "why_it_matters": "아이들의 장기 자산 형성에 보탬이 될 수 있어요.",
+      "sources": [
+        {
+          "id": "3a46bc991816",
+          "outlet": "The New York Times",
+          "title": "Elon Musk and SpaceX Donate $20 Billion to Trump Accounts for Children",
+          "url": "https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i331",
+      "title": "메디케어 어드밴티지, 약국 물품 혜택 축소",
+      "status": "new",
+      "what": "메디케어 어드밴티지(Medicare Advantage, 민간 보험사가 운영하는 공적 노인 의료보험 상품)가 반창고, 비타민 같은 약국 물품 무료 혜택을 줄여요. 응급처치·안전용품 보장이 가장 많이 줄었고, 안경류가 그다음이에요.",
+      "why_it_matters": "일부 가입자는 그동안 지원받던 물품을 자기 돈으로 사야 해 생활비 부담이 늘 수 있어요.",
+      "sources": [
+        {
+          "id": "ba9d27ab173b",
+          "outlet": "MarketWatch",
+          "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
+          "url": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories"
+        }
+      ]
+    }
+  ],
+  "changes_since_last": "직전 브리핑의 '다소 비관'에서 '중립'으로 분위기가 나아졌고, 주요 소식은 AI 거품 우려에서 감원, 은행 규제, 기부 등으로 바뀌었어요.",
+  "alert": {
+    "level": "none",
+    "reason": ""
+  },
+  "watchlist": [
+    "대형은행 추가자본 요건을 고치는 연준의 최종 규정이 언제 시행되는지 지켜볼 필요가 있어요.",
+    "보잉의 인력 감축이 어떻게 이어지는지 살펴볼 필요가 있어요."
+  ],
+  "stats": {
+    "picked": 6,
+    "kept": 5,
+    "issues": 5
+  }
+}
