@@ -131,3 +131,4 @@
 {"at": "2026-12-20T21:50:49+00:00", "id": "2026-12-20T2150Z", "window": {"start": "2026-12-20T19:36:23+00:00", "end": "2026-12-20T21:50:49+00:00", "article_count": 0}, "picked": 0, "model": "sonnet", "status": "quiet", "reason": "새 기사 0건"}
 {"at": "2026-12-21T00:45:22+00:00", "id": "2026-12-21T0045Z", "window": {"start": "2026-12-20T21:50:49+00:00", "end": "2026-12-21T00:45:22+00:00", "article_count": 0}, "picked": 0, "model": "sonnet", "status": "quiet", "reason": "새 기사 0건"}
 {"at": "2026-12-21T00:53:56+00:00", "id": "2026-12-21T0053Z", "window": {"start": "2026-12-21T00:45:22+00:00", "end": "2026-12-21T00:53:56+00:00", "article_count": 1}, "picked": 1, "model": "sonnet", "status": "quiet", "reason": "새 기사 1건"}
+{"at": "2026-12-21T06:23:12+00:00", "id": "2026-12-21T0623Z", "window": {"start": "2026-12-21T00:53:56+00:00", "end": "2026-12-21T06:23:12+00:00", "article_count": 1}, "picked": 1, "model": "sonnet", "status": "quiet", "reason": "새 기사 1건"}
