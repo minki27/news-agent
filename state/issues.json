@@ -1,5 +1,5 @@
 {
-  "next_id": 338,
+  "next_id": 346,
   "issues": {
     "i256": {
       "first_seen_at": "2026-12-17T12:55:31+00:00",
@@ -224,6 +224,62 @@
       "title_ko": "휴매나 주가, 올해 72% 급등",
       "last_seen_at": "2026-12-22T12:50:43+00:00",
       "last_direction": "neutral"
+    },
+    "i338": {
+      "first_seen_at": "2026-12-22T15:52:09+00:00",
+      "max_importance": 4,
+      "title_ko": "11월 도매물가 하락, 근원은 상승",
+      "last_seen_at": "2026-12-22T15:52:09+00:00",
+      "last_direction": "mixed"
+    },
+    "i339": {
+      "first_seen_at": "2026-12-22T15:52:09+00:00",
+      "max_importance": 4,
+      "title_ko": "연말 소비 5.7% 증가, 예상 상회",
+      "last_seen_at": "2026-12-22T15:52:09+00:00",
+      "last_direction": "positive"
+    },
+    "i340": {
+      "first_seen_at": "2026-12-22T15:52:09+00:00",
+      "max_importance": 3,
+      "title_ko": "연준 조사, 봄 추가 금리 인상 전망",
+      "last_seen_at": "2026-12-22T15:52:09+00:00",
+      "last_direction": "negative"
+    },
+    "i341": {
+      "first_seen_at": "2026-12-22T15:52:09+00:00",
+      "max_importance": 3,
+      "title_ko": "로버츠, 버전트 지분 블라바트닉에 매각",
+      "last_seen_at": "2026-12-22T15:52:09+00:00",
+      "last_direction": "neutral"
+    },
+    "i342": {
+      "first_seen_at": "2026-12-22T15:52:09+00:00",
+      "max_importance": 2,
+      "title_ko": "연준 의장의 소통 방식 개편 추진",
+      "last_seen_at": "2026-12-22T15:52:09+00:00",
+      "last_direction": "neutral"
+    },
+    "i343": {
+      "first_seen_at": "2026-12-22T15:52:09+00:00",
+      "max_importance": 2,
+      "title_ko": "경제 성장에도 서민·소상공인 체감 부진",
+      "last_seen_at": "2026-12-22T15:52:09+00:00",
+      "last_direction": "mixed"
+    },
+    "i344": {
+      "first_seen_at": "2026-12-22T15:52:09+00:00",
+      "max_importance": 2,
+      "title_ko": "GM 신임 사장 선임, 후계 구도 주목",
+      "last_seen_at": "2026-12-22T15:52:09+00:00",
+      "last_direction": "neutral"
+    },
+    "i345": {
+      "first_seen_at": "2026-12-22T15:52:09+00:00",
+      "max_importance": 2,
+      "title_ko": "델 주가, AI 서버 수요로 급등",
+      "last_seen_at": "2026-12-22T15:52:09+00:00",
+      "last_direction": "positive"
     }
   }
 }
