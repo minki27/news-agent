@@ -1,5 +1,5 @@
 {
-  "next_id": 333,
+  "next_id": 338,
   "issues": {
     "i256": {
       "first_seen_at": "2026-12-17T12:55:31+00:00",
@@ -11,23 +11,9 @@
     "i275": {
       "first_seen_at": "2026-12-17T21:54:19+00:00",
       "max_importance": 4,
-      "title_ko": "산타 랠리 기대와 연말 증시 전망",
-      "last_seen_at": "2026-12-21T12:50:33+00:00",
+      "title_ko": "톰 리, S&P500 8500 가능성 제시",
+      "last_seen_at": "2026-12-22T12:50:43+00:00",
       "last_direction": "positive"
-    },
-    "i277": {
-      "first_seen_at": "2026-12-17T21:54:19+00:00",
-      "max_importance": 4,
-      "title_ko": "메릴랜드 비상사태, 실업급여 사이버공격 확산",
-      "last_seen_at": "2026-12-18T21:55:10+00:00",
-      "last_direction": "negative"
-    },
-    "i283": {
-      "first_seen_at": "2026-12-18T01:00:26+00:00",
-      "max_importance": 4,
-      "title_ko": "나이키 부진 원인을 짚다",
-      "last_seen_at": "2026-12-19T12:48:36+00:00",
-      "last_direction": "negative"
     },
     "i286": {
       "first_seen_at": "2026-12-18T12:50:30+00:00",
@@ -35,69 +21,6 @@
       "title_ko": "고물가·금리 상승·AI 불안 속 새해 전망",
       "last_seen_at": "2026-12-19T17:21:01+00:00",
       "last_direction": "negative"
-    },
-    "i300": {
-      "first_seen_at": "2026-12-18T21:55:10+00:00",
-      "max_importance": 3,
-      "title_ko": "대마 주식, DEA 판사 권고에 급락",
-      "last_seen_at": "2026-12-18T21:55:10+00:00",
-      "last_direction": "negative"
-    },
-    "i301": {
-      "first_seen_at": "2026-12-18T21:55:10+00:00",
-      "max_importance": 3,
-      "title_ko": "엔비디아, 반도체 지수서 하위권 추락",
-      "last_seen_at": "2026-12-18T21:55:10+00:00",
-      "last_direction": "negative"
-    },
-    "i302": {
-      "first_seen_at": "2026-12-18T21:55:10+00:00",
-      "max_importance": 3,
-      "title_ko": "릴리 파운데요, 당뇨 치료 승인",
-      "last_seen_at": "2026-12-18T21:55:10+00:00",
-      "last_direction": "positive"
-    },
-    "i303": {
-      "first_seen_at": "2026-12-18T21:55:10+00:00",
-      "max_importance": 2,
-      "title_ko": "페렐라 와인버그 주가 급락, 핵심 인력 리스크",
-      "last_seen_at": "2026-12-18T21:55:10+00:00",
-      "last_direction": "negative"
-    },
-    "i304": {
-      "first_seen_at": "2026-12-18T21:55:10+00:00",
-      "max_importance": 1,
-      "title_ko": "연준, 퍼스트 뱅코프 신청 승인",
-      "last_seen_at": "2026-12-18T21:55:10+00:00",
-      "last_direction": "neutral"
-    },
-    "i305": {
-      "first_seen_at": "2026-12-19T12:48:36+00:00",
-      "max_importance": 3,
-      "title_ko": "연말 소비가 말해주는 경제 상태",
-      "last_seen_at": "2026-12-19T12:48:36+00:00",
-      "last_direction": "neutral"
-    },
-    "i306": {
-      "first_seen_at": "2026-12-19T12:48:36+00:00",
-      "max_importance": 2,
-      "title_ko": "민주당 의회 장악 수혜 종목 3개",
-      "last_seen_at": "2026-12-19T12:48:36+00:00",
-      "last_direction": "neutral"
-    },
-    "i307": {
-      "first_seen_at": "2026-12-19T12:48:36+00:00",
-      "max_importance": 2,
-      "title_ko": "중국산 3D 프린터로 성장한 완구사",
-      "last_seen_at": "2026-12-19T12:48:36+00:00",
-      "last_direction": "positive"
-    },
-    "i308": {
-      "first_seen_at": "2026-12-19T12:48:36+00:00",
-      "max_importance": 2,
-      "title_ko": "빅토리아 시크릿, 과거 회귀 전략",
-      "last_seen_at": "2026-12-19T12:48:36+00:00",
-      "last_direction": "neutral"
     },
     "i309": {
       "first_seen_at": "2026-12-19T17:21:01+00:00",
@@ -207,8 +130,8 @@
     "i324": {
       "first_seen_at": "2026-12-21T15:50:31+00:00",
       "max_importance": 3,
-      "title_ko": "AI 인프라 투자 2027년 정점 전망",
-      "last_seen_at": "2026-12-21T15:50:31+00:00",
+      "title_ko": "투자자 73%, AI 투자 2028년 내 정점 예상",
+      "last_seen_at": "2026-12-22T12:50:43+00:00",
       "last_direction": "mixed"
     },
     "i325": {
@@ -265,6 +188,41 @@
       "max_importance": 2,
       "title_ko": "포드, 일산화탄소 누출 사망 관련 피소",
       "last_seen_at": "2026-12-21T21:50:36+00:00",
+      "last_direction": "neutral"
+    },
+    "i333": {
+      "first_seen_at": "2026-12-22T12:50:43+00:00",
+      "max_importance": 4,
+      "title_ko": "의회, 반도체 수출 제한법 통과",
+      "last_seen_at": "2026-12-22T12:50:43+00:00",
+      "last_direction": "negative"
+    },
+    "i334": {
+      "first_seen_at": "2026-12-22T12:50:43+00:00",
+      "max_importance": 3,
+      "title_ko": "화이자, 2027년 부진한 전망 제시",
+      "last_seen_at": "2026-12-22T12:50:43+00:00",
+      "last_direction": "negative"
+    },
+    "i335": {
+      "first_seen_at": "2026-12-22T12:50:43+00:00",
+      "max_importance": 2,
+      "title_ko": "차트로 돌아본 2026년 미국 경제",
+      "last_seen_at": "2026-12-22T12:50:43+00:00",
+      "last_direction": "mixed"
+    },
+    "i336": {
+      "first_seen_at": "2026-12-22T12:50:43+00:00",
+      "max_importance": 2,
+      "title_ko": "2026년 AI 변화와 2027년 전망",
+      "last_seen_at": "2026-12-22T12:50:43+00:00",
+      "last_direction": "mixed"
+    },
+    "i337": {
+      "first_seen_at": "2026-12-22T12:50:43+00:00",
+      "max_importance": 2,
+      "title_ko": "휴매나 주가, 올해 72% 급등",
+      "last_seen_at": "2026-12-22T12:50:43+00:00",
       "last_direction": "neutral"
     }
   }

@@ -1,0 +1,111 @@
+{
+  "id": "2026-12-22T1250Z",
+  "generated_at": "2026-12-22T12:50:43+00:00",
+  "window": {
+    "start": "2026-12-22T10:49:42+00:00",
+    "end": "2026-12-22T12:50:43+00:00",
+    "article_count": 10
+  },
+  "quiet": false,
+  "headline": "반도체 수출 제한법 의회 통과와 화이자의 부진한 전망에 분위기는 다소 비관이에요",
+  "mood": {
+    "label": "다소 비관",
+    "score": -1,
+    "confidence": "low",
+    "change_vs_last": "worse",
+    "reasons": [
+      "의회가 반도체 수출 제한법인 매치법(Match Act)을 통과시킨 뒤 반도체주가 내렸고, 중국·유럽·일본에서 반발이 나왔어요.",
+      "제약사 화이자(Pfizer)가 특허 만료 영향으로 50억 달러의 매출 타격을 예상하며 부진한 2027년 실적 전망을 내놨어요.",
+      "한편 분석가 톰 리(Tom Lee)는 S&P 500 지수가 2027년에 8,500까지 오를 수 있다고 봤지만, 이는 한 사람의 전망이에요."
+    ]
+  },
+  "top_issues": [
+    {
+      "issue_id": "i333",
+      "title": "의회, 반도체 수출 제한법 통과",
+      "status": "new",
+      "what": "하원이 상원에 이어 첨단 기술 수출을 제한하는 매치법(Match Act)을 통과시켰고, 이제 트럼프(Trump) 대통령의 승인을 기다리고 있어요. 화요일 개장 전 거래에서 엔비디아(Nvidia), ASML 등 반도체주가 내렸고, 분석가들은 중국이 보복을 미룰 수도 있다고 봐요.",
+      "why_it_matters": "다른 나라가 미국의 첨단 기술을 사기 어려워지면 관련 기업의 사업과 주가, 주요국과의 관계에 부담이 될 수 있어요.",
+      "sources": [
+        {
+          "id": "faf07277d534",
+          "outlet": "The New York Times",
+          "title": "U.S. Restrictions on A.I. Chips Draws Backlash From China, Europe and Japan",
+          "url": "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html"
+        },
+        {
+          "id": "50e8de9d492e",
+          "outlet": "MarketWatch",
+          "title": "Nvidia and ASML’s stocks fall after Congress passes the Match Act. Why Beijing may hold its fire.",
+          "url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i334",
+      "title": "화이자, 부진한 2027년 실적 전망",
+      "status": "new",
+      "what": "화이자는 일부 오래된 제품의 독점권(다른 회사가 복제해 팔지 못하게 하는 권리)이 사라지면서 내년 매출이 전년보다 50억 달러 줄어드는 영향을 받을 것으로 예상했어요.",
+      "why_it_matters": "대형 제약사도 특허가 만료되면 매출이 크게 흔들릴 수 있어, 투자자라면 눈여겨볼 대목이에요.",
+      "sources": [
+        {
+          "id": "424beffce416",
+          "outlet": "CNBC",
+          "title": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations",
+          "url": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i324",
+      "title": "투자자 다수 “AI 투자, 2028년까지 정점”",
+      "status": "ongoing",
+      "what": "바클레이스(Barclays)가 투자자 약 300명을 조사했더니, 73%가 인공지능(AI) 설비투자(데이터센터·장비 등에 쓰는 돈) 붐이 2028년까지 정점에 이를 것으로 봤어요. 기사 제목에 따르면 투자자들은 AI 투자 수익에 대해서는 여전히 낙관적이에요.",
+      "why_it_matters": "AI 투자 증가세가 꺾일 시점은 관련 기업의 실적과 주가 기대에 영향을 줄 수 있어요.",
+      "sources": [
+        {
+          "id": "1b5a3b1c3842",
+          "outlet": "MarketWatch",
+          "title": "Investors are bullish on AI returns — even as 73% think spending peaks in two years",
+          "url": "https://www.marketwatch.com/story/investors-are-bullish-on-artificial-intelligence-returns-even-as-73-think-spending-peaks-in-two-years-f6be1957?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i275",
+      "title": "톰 리, S&P 500 지수 8,500 가능성 제시",
+      "status": "ongoing",
+      "what": "펀드스트랫(Fundstrat)의 톰 리는 12월 반등에서 드문 패턴을 발견했다며, S&P 500 지수(미국 대표 대형주 500곳의 주가 지수)가 8,500에 이를 가능성을 제시했어요. 도달 시점은 기사에 따라 2027년 5월 또는 2027년 중반으로 소개됐어요.",
+      "why_it_matters": "주식시장에 대한 낙관적인 시각이지만 한 분석가의 전망이라 그대로 실현된다고 볼 수는 없어요.",
+      "sources": [
+        {
+          "id": "232d265ad38c",
+          "outlet": "MarketWatch",
+          "title": "Why four trading days could put 8,500 in play for the S&P 500 by mid-2027",
+          "url": "https://www.marketwatch.com/story/why-four-trading-days-could-put-8-500-in-play-for-the-s-p-500-by-mid-2027-bef6274c?mod=mw_rss_topstories"
+        },
+        {
+          "id": "e9ea8934f5be",
+          "outlet": "MarketWatch",
+          "title": "Why history suggests the S&P 500 can reach 8,500 by May, according to Tom Lee",
+          "url": "https://www.marketwatch.com/story/why-history-suggests-the-s-p-500-can-reach-8-500-by-may-according-to-tom-lee-8bc9ed12?mod=mw_rss_topstories"
+        }
+      ]
+    }
+  ],
+  "changes_since_last": "직전 브리핑의 ‘중립’에서 ‘다소 비관’으로 바뀌었고, 반도체 수출 제한법의 의회 통과와 화이자의 부진한 전망이 새로 부각됐어요.",
+  "alert": {
+    "level": "watch",
+    "reason": "반도체 수출 제한법이 의회를 통과해 대통령 승인 여부와 주요국의 대응을 주의해서 볼 필요가 있어요."
+  },
+  "watchlist": [
+    "트럼프 대통령이 반도체 수출 제한법을 승인할지",
+    "중국이 보복 조치에 나설지와 그 시점, 유럽·일본의 반발이 어떻게 이어질지",
+    "화이자의 특허 만료 영향이 2027년 실적에 어떻게 나타날지"
+  ],
+  "stats": {
+    "picked": 10,
+    "kept": 9,
+    "issues": 7
+  }
+}
