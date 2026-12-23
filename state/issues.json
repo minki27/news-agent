@@ -1,5 +1,5 @@
 {
-  "next_id": 346,
+  "next_id": 352,
   "issues": {
     "i256": {
       "first_seen_at": "2026-12-17T12:55:31+00:00",
@@ -14,41 +14,6 @@
       "title_ko": "톰 리, S&P500 8500 가능성 제시",
       "last_seen_at": "2026-12-22T12:50:43+00:00",
       "last_direction": "positive"
-    },
-    "i286": {
-      "first_seen_at": "2026-12-18T12:50:30+00:00",
-      "max_importance": 3,
-      "title_ko": "고물가·금리 상승·AI 불안 속 새해 전망",
-      "last_seen_at": "2026-12-19T17:21:01+00:00",
-      "last_direction": "negative"
-    },
-    "i309": {
-      "first_seen_at": "2026-12-19T17:21:01+00:00",
-      "max_importance": 3,
-      "title_ko": "신용 스프레드, 주가 하락 더 갈 신호",
-      "last_seen_at": "2026-12-19T17:21:01+00:00",
-      "last_direction": "negative"
-    },
-    "i310": {
-      "first_seen_at": "2026-12-19T17:21:01+00:00",
-      "max_importance": 3,
-      "title_ko": "기록적 엘니뇨, 글로벌 시장 교란",
-      "last_seen_at": "2026-12-19T17:21:01+00:00",
-      "last_direction": "negative"
-    },
-    "i311": {
-      "first_seen_at": "2026-12-19T17:21:01+00:00",
-      "max_importance": 2,
-      "title_ko": "'칩달러' 이론, AI가 달러 강세 견인?",
-      "last_seen_at": "2026-12-19T17:21:01+00:00",
-      "last_direction": "neutral"
-    },
-    "i312": {
-      "first_seen_at": "2026-12-19T17:21:01+00:00",
-      "max_importance": 2,
-      "title_ko": "맨하임, 카바나에도 중고차 경매 자신감",
-      "last_seen_at": "2026-12-19T17:21:01+00:00",
-      "last_direction": "neutral"
     },
     "i313": {
       "first_seen_at": "2026-12-20T16:06:52+00:00",
@@ -193,8 +158,8 @@
     "i333": {
       "first_seen_at": "2026-12-22T12:50:43+00:00",
       "max_importance": 4,
-      "title_ko": "의회, 반도체 수출 제한법 통과",
-      "last_seen_at": "2026-12-22T12:50:43+00:00",
+      "title_ko": "트럼프, 반도체 수출법에 무역전쟁 경고",
+      "last_seen_at": "2026-12-23T10:57:03+00:00",
       "last_direction": "negative"
     },
     "i334": {
@@ -280,6 +245,48 @@
       "title_ko": "델 주가, AI 서버 수요로 급등",
       "last_seen_at": "2026-12-22T15:52:09+00:00",
       "last_direction": "positive"
+    },
+    "i346": {
+      "first_seen_at": "2026-12-23T10:57:03+00:00",
+      "max_importance": 5,
+      "title_ko": "연준 결정 앞 트럼프 최저금리 요구",
+      "last_seen_at": "2026-12-23T10:57:03+00:00",
+      "last_direction": "mixed"
+    },
+    "i347": {
+      "first_seen_at": "2026-12-23T10:57:03+00:00",
+      "max_importance": 3,
+      "title_ko": "기록적 보조금에도 빠듯한 농가",
+      "last_seen_at": "2026-12-23T10:57:03+00:00",
+      "last_direction": "negative"
+    },
+    "i348": {
+      "first_seen_at": "2026-12-23T10:57:03+00:00",
+      "max_importance": 2,
+      "title_ko": "미중 기술 경쟁, 중국의 막대한 산업 투자",
+      "last_seen_at": "2026-12-23T10:57:03+00:00",
+      "last_direction": "negative"
+    },
+    "i349": {
+      "first_seen_at": "2026-12-23T10:57:03+00:00",
+      "max_importance": 2,
+      "title_ko": "AI발 조직개편, 중간관리자 위협",
+      "last_seen_at": "2026-12-23T10:57:03+00:00",
+      "last_direction": "mixed"
+    },
+    "i350": {
+      "first_seen_at": "2026-12-23T10:57:03+00:00",
+      "max_importance": 2,
+      "title_ko": "S&P500 상승, 연준 결정일 영향 막대",
+      "last_seen_at": "2026-12-23T10:57:03+00:00",
+      "last_direction": "neutral"
+    },
+    "i351": {
+      "first_seen_at": "2026-12-23T10:57:03+00:00",
+      "max_importance": 1,
+      "title_ko": "머스크와 젠슨 황의 관계 조명",
+      "last_seen_at": "2026-12-23T10:57:03+00:00",
+      "last_direction": "neutral"
     }
   }
 }

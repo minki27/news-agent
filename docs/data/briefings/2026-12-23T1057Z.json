@@ -1,0 +1,98 @@
+{
+  "id": "2026-12-23T1057Z",
+  "generated_at": "2026-12-23T10:57:03+00:00",
+  "window": {
+    "start": "2026-12-23T01:46:19+00:00",
+    "end": "2026-12-23T10:57:03+00:00",
+    "article_count": 12
+  },
+  "quiet": false,
+  "headline": "연준의 금리 인상이 예상되는 가운데 무역·농가 부담이 겹쳐 분위기는 다소 비관이에요",
+  "mood": {
+    "label": "다소 비관",
+    "score": -1,
+    "confidence": "low",
+    "change_vs_last": "worse",
+    "reasons": [
+      "트럼프(Trump) 대통령이 반도체 수출 법안이 '대규모 무역전쟁'을 부를 수 있다고 경고해, 아직 법안 단계지만 무역과 기술 산업의 불확실성이 커졌어요.",
+      "정부 보조금이 기록에 가까운 수준인데도 농가는 빠듯하게 버티고 있어요.",
+      "중국의 막대한 산업 투자가 조명되면서 미중 기술 경쟁에 따른 중장기 부담이 부각됐어요."
+    ]
+  },
+  "top_issues": [
+    {
+      "issue_id": "i346",
+      "title": "연준 금리 결정 앞두고 트럼프 '최저금리' 요구",
+      "status": "new",
+      "what": "트럼프 대통령이 연방준비제도(Federal Reserve, 연준)의 결정을 앞두고 '어느 나라보다도' 낮은 금리를 요구했어요. 연준은 목표를 웃도는 물가 상승률(인플레이션)을 잡기 위해 기준금리를 0.25%포인트 올려 4%-4.25%로 정할 것으로 예상돼요.",
+      "why_it_matters": "기준금리는 대출과 예금 금리에 영향을 주기 때문에, 연준의 결정은 가계·기업의 이자 부담과 금융시장에 중요해요.",
+      "sources": [
+        {
+          "id": "40322b6c4e0e",
+          "outlet": "CNBC",
+          "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+          "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i333",
+      "title": "반도체 수출 법안에 '무역전쟁' 경고",
+      "status": "ongoing",
+      "what": "트럼프 대통령이 만장일치 지지를 받은 반도체 수출 법안이 '대규모 무역전쟁'을 촉발할 수 있다고 경고했어요. 마켓워치(MarketWatch)는 대통령이 이 법안을 무산시킬 방법이 아직 있다고 전했어요.",
+      "why_it_matters": "반도체 수출 규칙이 바뀌고 무역 갈등으로 번지면 관련 기업과 미국 경제 전반에 부담이 될 수 있어요.",
+      "sources": [
+        {
+          "id": "86a93d273dce",
+          "outlet": "MarketWatch",
+          "title": "Trump warns a unanimous chip-export bill could spark a ‘large-scale trade war.’ Here’s how he could still derail it.",
+          "url": "https://www.marketwatch.com/story/trump-warns-a-unanimous-chip-export-bill-could-spark-a-large-scale-trade-war-heres-how-he-could-still-derail-it-a6cd43d8?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i347",
+      "title": "기록에 가까운 보조금에도 빠듯한 농가",
+      "status": "new",
+      "what": "올해 연방 농업 보조금은 기록에 가까운 수준으로, 농가 소득의 3분의 1 이상을 차지해요. 하지만 농민들은 트럼프 대통령의 대외 정책으로 잃은 돈을 메우지는 못했다고 말해요.",
+      "why_it_matters": "농가 소득이 정부 지원에 크게 기대고 있어, 대외 정책의 영향이 농업 현장과 재정 부담으로 이어지고 있어요.",
+      "sources": [
+        {
+          "id": "d160dfc6ce60",
+          "outlet": "NPR",
+          "title": "Despite near-record taxpayer subsidies, farmers scrape by",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6058040/despite-near-record-taxpayer-subsidies-farmers-scrape-by"
+        }
+      ]
+    },
+    {
+      "issue_id": "i348",
+      "title": "미중 기술 경쟁과 중국의 대규모 산업 투자",
+      "status": "new",
+      "what": "미국 싱크탱크인 전략국제문제연구소(CSIS)에 따르면 중국은 2019~2024년 산업정책(정부가 특정 산업을 키우는 정책)에 5조 달러 넘게 썼어요. 이는 미국의 5배를 넘는 규모예요.",
+      "why_it_matters": "투자 규모의 큰 차이는 미국의 기술 산업 경쟁력에 중장기적인 부담이 될 수 있어요.",
+      "sources": [
+        {
+          "id": "f0483e83e4e5",
+          "outlet": "CNBC",
+          "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
+          "url": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html"
+        }
+      ]
+    }
+  ],
+  "changes_since_last": "직전 브리핑의 '중립'에서 '다소 비관'으로 바뀌었고, 반도체 수출 법안을 둘러싼 무역 갈등 우려와 농가의 어려움 등이 부담으로 떠올랐어요.",
+  "alert": {
+    "level": "watch",
+    "reason": "연준의 금리 결정을 앞두고 대통령이 최저금리를 요구하고 있고, 반도체 수출 법안을 둘러싼 무역전쟁 경고도 나와 지켜볼 필요가 있어요."
+  },
+  "watchlist": [
+    "연준이 예상대로 기준금리를 4%-4.25%로 올리는지 지켜봐야 해요.",
+    "트럼프 대통령이 반도체 수출 법안을 막으려 나서는지가 관건이에요."
+  ],
+  "stats": {
+    "picked": 12,
+    "kept": 7,
+    "issues": 7
+  }
+}
