@@ -1,5 +1,5 @@
 {
-  "next_id": 352,
+  "next_id": 369,
   "issues": {
     "i256": {
       "first_seen_at": "2026-12-17T12:55:31+00:00",
@@ -14,27 +14,6 @@
       "title_ko": "톰 리, S&P500 8500 가능성 제시",
       "last_seen_at": "2026-12-22T12:50:43+00:00",
       "last_direction": "positive"
-    },
-    "i313": {
-      "first_seen_at": "2026-12-20T16:06:52+00:00",
-      "max_importance": 4,
-      "title_ko": "노동부 규정, 401(k)에 암호화폐·사모펀드 허용",
-      "last_seen_at": "2026-12-20T16:06:52+00:00",
-      "last_direction": "mixed"
-    },
-    "i314": {
-      "first_seen_at": "2026-12-20T16:06:52+00:00",
-      "max_importance": 3,
-      "title_ko": "마이크론, S&P500 2위 영업이익 전망",
-      "last_seen_at": "2026-12-20T16:06:52+00:00",
-      "last_direction": "positive"
-    },
-    "i315": {
-      "first_seen_at": "2026-12-20T16:06:52+00:00",
-      "max_importance": 2,
-      "title_ko": "AI가 바꾸는 연말 선물 쇼핑",
-      "last_seen_at": "2026-12-20T16:06:52+00:00",
-      "last_direction": "neutral"
     },
     "i316": {
       "first_seen_at": "2026-12-21T12:50:33+00:00",
@@ -158,8 +137,8 @@
     "i333": {
       "first_seen_at": "2026-12-22T12:50:43+00:00",
       "max_importance": 4,
-      "title_ko": "트럼프, 반도체 수출법에 무역전쟁 경고",
-      "last_seen_at": "2026-12-23T10:57:03+00:00",
+      "title_ko": "중국, 희토류 수출 제한 검토",
+      "last_seen_at": "2026-12-23T18:50:43+00:00",
       "last_direction": "negative"
     },
     "i334": {
@@ -249,9 +228,9 @@
     "i346": {
       "first_seen_at": "2026-12-23T10:57:03+00:00",
       "max_importance": 5,
-      "title_ko": "연준 결정 앞 트럼프 최저금리 요구",
-      "last_seen_at": "2026-12-23T10:57:03+00:00",
-      "last_direction": "mixed"
+      "title_ko": "FOMC 성명 발표, 트럼프 금리 압박",
+      "last_seen_at": "2026-12-23T18:50:43+00:00",
+      "last_direction": "neutral"
     },
     "i347": {
       "first_seen_at": "2026-12-23T10:57:03+00:00",
@@ -286,6 +265,125 @@
       "max_importance": 1,
       "title_ko": "머스크와 젠슨 황의 관계 조명",
       "last_seen_at": "2026-12-23T10:57:03+00:00",
+      "last_direction": "neutral"
+    },
+    "i352": {
+      "first_seen_at": "2026-12-23T18:50:43+00:00",
+      "max_importance": 5,
+      "title_ko": "11월 PCE 3.8%, 근원물가 3년래 최고",
+      "last_seen_at": "2026-12-23T18:50:43+00:00",
+      "last_direction": "negative"
+    },
+    "i353": {
+      "first_seen_at": "2026-12-23T18:50:43+00:00",
+      "max_importance": 3,
+      "title_ko": "2026년 성장 이끈 AI 투자, 둔화 우려",
+      "last_seen_at": "2026-12-23T18:50:43+00:00",
+      "last_direction": "negative"
+    },
+    "i354": {
+      "first_seen_at": "2026-12-23T18:50:43+00:00",
+      "max_importance": 3,
+      "title_ko": "10월 FOMC 의사록 공개",
+      "last_seen_at": "2026-12-23T18:50:43+00:00",
+      "last_direction": "neutral"
+    },
+    "i355": {
+      "first_seen_at": "2026-12-23T18:50:43+00:00",
+      "max_importance": 3,
+      "title_ko": "미 봉쇄로 이란 원유 수출 급감",
+      "last_seen_at": "2026-12-23T18:50:43+00:00",
+      "last_direction": "mixed"
+    },
+    "i356": {
+      "first_seen_at": "2026-12-23T18:50:43+00:00",
+      "max_importance": 3,
+      "title_ko": "중국, G20서 저가수출 견제 방어",
+      "last_seen_at": "2026-12-23T18:50:43+00:00",
+      "last_direction": "negative"
+    },
+    "i357": {
+      "first_seen_at": "2026-12-23T18:50:43+00:00",
+      "max_importance": 3,
+      "title_ko": "트럼프 농업법 서명, 식료품주 수혜 관측",
+      "last_seen_at": "2026-12-23T18:50:43+00:00",
+      "last_direction": "mixed"
+    },
+    "i358": {
+      "first_seen_at": "2026-12-23T18:50:43+00:00",
+      "max_importance": 3,
+      "title_ko": "교통부, 항공관제 개편에 501억 달러 요청",
+      "last_seen_at": "2026-12-23T18:50:43+00:00",
+      "last_direction": "positive"
+    },
+    "i359": {
+      "first_seen_at": "2026-12-23T18:50:43+00:00",
+      "max_importance": 3,
+      "title_ko": "2027년 신차 판매 완만 성장 전망",
+      "last_seen_at": "2026-12-23T18:50:43+00:00",
+      "last_direction": "neutral"
+    },
+    "i360": {
+      "first_seen_at": "2026-12-23T18:50:43+00:00",
+      "max_importance": 3,
+      "title_ko": "검찰, JP모건·캐피털원 디뱅킹 비판",
+      "last_seen_at": "2026-12-23T18:50:43+00:00",
+      "last_direction": "neutral"
+    },
+    "i361": {
+      "first_seen_at": "2026-12-23T18:50:43+00:00",
+      "max_importance": 2,
+      "title_ko": "앤트로픽 주가 10% 급등",
+      "last_seen_at": "2026-12-23T18:50:43+00:00",
+      "last_direction": "positive"
+    },
+    "i362": {
+      "first_seen_at": "2026-12-23T18:50:43+00:00",
+      "max_importance": 2,
+      "title_ko": "AI 자금 조달에 에너지 지방채 부상",
+      "last_seen_at": "2026-12-23T18:50:43+00:00",
+      "last_direction": "mixed"
+    },
+    "i363": {
+      "first_seen_at": "2026-12-23T18:50:43+00:00",
+      "max_importance": 2,
+      "title_ko": "2027년 증시 상승 확률 74.1% 분석",
+      "last_seen_at": "2026-12-23T18:50:43+00:00",
+      "last_direction": "positive"
+    },
+    "i364": {
+      "first_seen_at": "2026-12-23T18:50:43+00:00",
+      "max_importance": 2,
+      "title_ko": "AI 확산에 개발자 정체성 혼란",
+      "last_seen_at": "2026-12-23T18:50:43+00:00",
+      "last_direction": "mixed"
+    },
+    "i365": {
+      "first_seen_at": "2026-12-23T18:50:43+00:00",
+      "max_importance": 2,
+      "title_ko": "J&J, 혈액암 신약 개발 선두",
+      "last_seen_at": "2026-12-23T18:50:43+00:00",
+      "last_direction": "positive"
+    },
+    "i366": {
+      "first_seen_at": "2026-12-23T18:50:43+00:00",
+      "max_importance": 1,
+      "title_ko": "연준, 2027년 FOMC 일정 수정",
+      "last_seen_at": "2026-12-23T18:50:43+00:00",
+      "last_direction": "neutral"
+    },
+    "i367": {
+      "first_seen_at": "2026-12-23T18:50:43+00:00",
+      "max_importance": 1,
+      "title_ko": "연준, 은행 지급준비금 관리 설문 공개",
+      "last_seen_at": "2026-12-23T18:50:43+00:00",
+      "last_direction": "neutral"
+    },
+    "i368": {
+      "first_seen_at": "2026-12-23T18:50:43+00:00",
+      "max_importance": 1,
+      "title_ko": "연준, 10월 재할인율 회의록 공개",
+      "last_seen_at": "2026-12-23T18:50:43+00:00",
       "last_direction": "neutral"
     }
   }

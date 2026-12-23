@@ -1,0 +1,132 @@
+{
+  "id": "2026-12-23T1850Z",
+  "generated_at": "2026-12-23T18:50:43+00:00",
+  "window": {
+    "start": "2026-12-23T10:57:03+00:00",
+    "end": "2026-12-23T18:50:43+00:00",
+    "article_count": 37
+  },
+  "quiet": false,
+  "headline": "미국 물가가 1년 전보다 3.8% 올랐고, 희토류·AI 투자 우려도 겹쳤어요",
+  "mood": {
+    "label": "다소 비관",
+    "score": -1,
+    "confidence": "medium",
+    "change_vs_last": "worse",
+    "reasons": [
+      "11월 개인소비지출 물가지수(PCE)가 1년 전보다 3.8% 오르고, 근원물가 상승률은 3년 만에 가장 높아졌어요.",
+      "중국이 희토류 수출 제한을 검토한다고 전해지면서 미국 기업의 공급망 차질과 새로운 무역 갈등이 우려돼요.",
+      "2026년 경제 성장을 이끈 인공지능(AI) 투자가 힘을 잃을 수 있다는 우려도 나왔어요."
+    ]
+  },
+  "top_issues": [
+    {
+      "issue_id": "i352",
+      "title": "11월 물가 3.8% 상승, 근원물가도 3년 만에 최고",
+      "status": "new",
+      "what": "연방준비제도(Federal Reserve, 연준)가 선호하는 물가 지표인 개인소비지출 물가지수(PCE)가 11월에 1년 전보다 3.8% 올라, 다우존스(Dow Jones) 조사에서 경제학자들이 예상한 3.7%를 웃돌았어요. 변동이 큰 식품·에너지를 뺀 근원물가의 상승률은 3년 만에 가장 높아졌어요.",
+      "why_it_matters": "물가가 빠르게 오르면 소비자의 생활비 부담이 커지고, 금리 부담도 이어질 수 있어요.",
+      "sources": [
+        {
+          "id": "a64bb18deb24",
+          "outlet": "The New York Times",
+          "title": "Price Increases Kept Pressure on U.S. Consumers in November",
+          "url": "https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html"
+        },
+        {
+          "id": "3271ebba9712",
+          "outlet": "CNBC",
+          "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+          "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i346",
+      "title": "금리 압박 속 연준의 독립성 주목",
+      "status": "ongoing",
+      "what": "연준이 금리를 정하는 회의인 연방공개시장위원회(FOMC)의 성명을 발표했어요. CNBC는 압박이 다시 커지는 가운데 케빈 워시(Kevin Warsh) 연준 의장이 금리 문제에서 도널드 트럼프(Donald Trump) 대통령의 뜻을 또 거스를 것으로 내다봤어요.",
+      "why_it_matters": "금리는 대출 이자와 투자에 영향을 주기 때문에, 연준이 정치적 압박과 독립적으로 결정하는지가 중요해요.",
+      "sources": [
+        {
+          "id": "7d236629684d",
+          "outlet": "Federal Reserve",
+          "title": "Federal Reserve issues FOMC statement",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+        },
+        {
+          "id": "cc9e63466ad0",
+          "outlet": "CNBC",
+          "title": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again",
+          "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i333",
+      "title": "중국, 희토류 수출 제한 검토",
+      "status": "ongoing",
+      "what": "미국이 중국에 대한 반도체 수출을 제한하는 법안을 추진하자, 중국이 보복으로 희토류 등 핵심 광물의 수출을 더 강하게 제한할 수 있다고 전해졌어요. 미국 제조업체들은 이에 대비하고 있어요.",
+      "why_it_matters": "희토류 같은 핵심 광물의 공급이 막히면 미국 기업의 생산에 차질이 생기고 무역 갈등이 다시 커질 수 있어요.",
+      "sources": [
+        {
+          "id": "8065dece99e3",
+          "outlet": "The New York Times",
+          "title": "U.S. Firms Fear Renewed Restrictions on Rare Earths From China",
+          "url": "https://www.nytimes.com/2026/12/23/business/us-manufacturers-rare-earths-china.html"
+        },
+        {
+          "id": "9ebfc2a82bdf",
+          "outlet": "MarketWatch",
+          "title": "Rare-earth stocks surge as China weighs banning critical-mineral exports, threatening new U.S. trade war",
+          "url": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i353",
+      "title": "성장을 이끈 AI 투자, 둔화 우려",
+      "status": "new",
+      "what": "2026년 경제를 이끈 AI 투자 붐이 힘을 잃는 것 아니냐는 물음이 나왔어요. 지난 한 달 동안에는 AI에 대한 회의론이 주식시장에 큰 타격을 줬어요.",
+      "why_it_matters": "성장을 떠받치던 투자가 줄면 미국 경제의 성장 동력이 약해질 수 있어요.",
+      "sources": [
+        {
+          "id": "6d3910600309",
+          "outlet": "MarketWatch",
+          "title": "The AI investment boom drove the economy in 2026. Is it running out of steam?",
+          "url": "https://www.marketwatch.com/story/the-ai-investment-boom-drove-the-economy-in-2026-is-it-running-out-of-steam-c8f7725c?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i356",
+      "title": "중국, G20에서 저가 수출 견제 방어",
+      "status": "new",
+      "what": "시진핑(Xi Jinping) 중국 국가주석이 주요 20개국(G20) 정상회의에서 중국 경제 모델에 대한 비판을 일축하고 자유무역을 옹호했어요. 중국의 저가 수출을 억제하려는 시도는 이번에도 막혔어요.",
+      "why_it_matters": "중국의 저가 수출을 둘러싼 갈등이 이어지면 무역 부담이 계속될 수 있어요.",
+      "sources": [
+        {
+          "id": "8cd5f78fc77a",
+          "outlet": "The New York Times",
+          "title": "China Fends Off Another Push to Curb Its Cheap Exports",
+          "url": "https://www.nytimes.com/2026/12/16/business/economy/china-trade-exports-g20.html"
+        }
+      ]
+    }
+  ],
+  "changes_since_last": "분위기는 직전과 같은 '다소 비관'이지만, 11월 물가 지표와 AI 투자 둔화 우려가 새로 더해지며 상황은 더 나빠졌어요.",
+  "alert": {
+    "level": "alert",
+    "reason": "11월 PCE 물가가 1년 전보다 3.8% 오르고 근원물가 상승률이 3년 만에 가장 높아졌어요."
+  },
+  "watchlist": [
+    "금리를 둘러싼 트럼프 대통령의 압박에 워시 의장과 연준이 어떻게 대응하는지",
+    "중국이 희토류 등 핵심 광물의 수출 제한을 실제로 강화하는지",
+    "AI 투자 둔화 우려가 2027년에도 이어지는지"
+  ],
+  "stats": {
+    "picked": 37,
+    "kept": 22,
+    "issues": 19
+  }
+}
