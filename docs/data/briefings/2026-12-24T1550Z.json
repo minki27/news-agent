@@ -1,0 +1,111 @@
+{
+  "id": "2026-12-24T1550Z",
+  "generated_at": "2026-12-24T15:50:25+00:00",
+  "window": {
+    "start": "2026-12-24T12:50:25+00:00",
+    "end": "2026-12-24T15:50:25+00:00",
+    "article_count": 13
+  },
+  "quiet": false,
+  "headline": "유럽도 금리를 올렸고, 미국 소매판매는 둔화했지만 연말 쇼핑은 이어져요",
+  "mood": {
+    "label": "다소 비관",
+    "score": -1,
+    "confidence": "low",
+    "change_vs_last": "same",
+    "reasons": [
+      "유럽중앙은행(ECB)이 연방준비제도(Federal Reserve, 연준)에 이어 금리를 올려, 돈을 빌리기 어려워지는 긴축 흐름이 부담이 될 수 있어요.",
+      "CNBC/NRF 집계에서 11월 소매판매 증가세가 18개월 만에 가장 약해져 소비의 힘이 줄어드는 모습이에요.",
+      "다만 연말 쇼핑 지출은 이어지고 있어, 소비가 버티고 있다는 신호도 있어요."
+    ]
+  },
+  "top_issues": [
+    {
+      "issue_id": "i372",
+      "title": "ECB, 연준 이어 금리 인상",
+      "status": "ongoing",
+      "what": "유럽중앙은행(European Central Bank, ECB)이 영국의 예상 밖 금리 동결 이후 연준에 이어 금리 인상에 나섰어요. ECB는 물가 상승률(인플레이션)이 2026년과 2027년에 평균 3.1%를 기록하고, 2029년에야 목표치인 2%로 돌아올 것으로 내다봤어요.",
+      "why_it_matters": "주요 중앙은행이 잇따라 금리를 올리면 대출 부담이 커지고, 해외 수요와 금융 여건을 통해 미국 경제에도 부담이 될 수 있어요.",
+      "sources": [
+        {
+          "id": "49687c54f018",
+          "outlet": "CNBC",
+          "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+          "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i375",
+      "title": "11월 소매판매 증가세 둔화",
+      "status": "new",
+      "what": "CNBC와 전미소매협회(NRF)의 소매판매 지표에 따르면 11월 미국 소매판매는 0.2%, 1년 전보다는 3.4% 늘었어요. 증가세는 18개월 만에 가장 낮았지만 연말 쇼핑은 시작됐어요.",
+      "why_it_matters": "소비 지출은 미국 경제를 떠받치는 큰 축이라, 둔화가 이어지면 경기에 부담이 될 수 있어요.",
+      "sources": [
+        {
+          "id": "7fdb3f979201",
+          "outlet": "CNBC",
+          "title": "Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
+          "url": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i374",
+      "title": "엔비디아 칩 밀수 대응 논란",
+      "status": "new",
+      "what": "하워드 러트닉(Howard Lutnick) 상무장관이 목요일 상원에서 엔비디아(Nvidia)와 기술 판매를 다룬 방식을 두고 강한 추궁을 받았어요. 뉴욕타임스는 러트닉 장관이 이전에 칩 밀수 단속을 지연시킨 것으로 보인다고 전했어요.",
+      "why_it_matters": "수출 제한 집행을 둘러싼 논란은 반도체 산업과 대중국 정책의 불확실성을 키울 수 있어요.",
+      "sources": [
+        {
+          "id": "a28f0fe7a7cf",
+          "outlet": "The New York Times",
+          "title": "Senators Skewer Howard Lutnick on Nvidia, Chips and China",
+          "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html"
+        },
+        {
+          "id": "9e3306c6f629",
+          "outlet": "The New York Times",
+          "title": "Lutnick Seen to Have Stalled Chip Smuggling Crackdowns Before Nvidia Scandal",
+          "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html"
+        },
+        {
+          "id": "4717d9cb7ed4",
+          "outlet": "The New York Times",
+          "title": "Chip Makers Have Dodged Accountability for Years. Will Nvidia Be Different?",
+          "url": "https://www.nytimes.com/2026/12/17/business/economy/chips-china-russia-nvidia.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i256",
+      "title": "AI발 신입 채용 감소의 경제 손실",
+      "status": "ongoing",
+      "what": "분석업체 임플란(Implan)은 인공지능(AI)의 영향을 받는 분야에서 신입 채용이 줄면 미국 국내총생산(GDP, 나라 안에서 만들어낸 경제 가치의 합)이 연간 약 110억 달러 감소할 수 있다고 추정했어요.",
+      "why_it_matters": "대학생 등 사회초년생의 일자리 기회는 물론 경제 전체의 생산에도 영향을 줄 수 있어요.",
+      "sources": [
+        {
+          "id": "b3f94ea5d848",
+          "outlet": "CNBC",
+          "title": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
+          "url": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html"
+        }
+      ]
+    }
+  ],
+  "changes_since_last": "분위기는 직전과 같은 '다소 비관'이며, 이번에는 ECB의 금리 인상과 함께 소매판매 증가세 둔화, 엔비디아 칩 밀수 대응 논란이 주요하게 떠올랐어요.",
+  "alert": {
+    "level": "watch",
+    "reason": "ECB의 금리 인상과 소매판매 증가세 둔화가 겹쳐 긴축 부담과 소비 흐름을 주의해서 볼 필요가 있어요."
+  },
+  "watchlist": [
+    "연말 쇼핑 지출이 이어지며 소비를 떠받치는지 지켜보세요.",
+    "ECB의 전망처럼 물가 상승률이 높은 수준에 오래 머무는지 살펴보세요.",
+    "엔비디아 칩 밀수와 관련한 상원의 추궁과 상무부의 단속 대응이 어떻게 이어지는지 지켜보세요."
+  ],
+  "stats": {
+    "picked": 13,
+    "kept": 10,
+    "issues": 8
+  }
+}

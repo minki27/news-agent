@@ -1,11 +1,11 @@
 {
-  "next_id": 374,
+  "next_id": 380,
   "issues": {
     "i256": {
       "first_seen_at": "2026-12-17T12:55:31+00:00",
       "max_importance": 3,
-      "title_ko": "AI가 청년층 채용을 둔화시킨다",
-      "last_seen_at": "2026-12-21T15:50:31+00:00",
+      "title_ko": "AI발 신입 채용 감소의 GDP 손실",
+      "last_seen_at": "2026-12-24T15:50:25+00:00",
       "last_direction": "negative"
     },
     "i275": {
@@ -14,48 +14,6 @@
       "title_ko": "톰 리, S&P500 8500 가능성 제시",
       "last_seen_at": "2026-12-22T12:50:43+00:00",
       "last_direction": "positive"
-    },
-    "i316": {
-      "first_seen_at": "2026-12-21T12:50:33+00:00",
-      "max_importance": 3,
-      "title_ko": "엘리슨, 1,110억 달러 미디어 합병",
-      "last_seen_at": "2026-12-21T12:50:33+00:00",
-      "last_direction": "neutral"
-    },
-    "i317": {
-      "first_seen_at": "2026-12-21T12:50:33+00:00",
-      "max_importance": 3,
-      "title_ko": "텍사스 데이터센터, 허가 중단 공약 속 투자",
-      "last_seen_at": "2026-12-21T12:50:33+00:00",
-      "last_direction": "mixed"
-    },
-    "i318": {
-      "first_seen_at": "2026-12-21T12:50:33+00:00",
-      "max_importance": 2,
-      "title_ko": "BofA, 1.6조 달러 은퇴 물결 경고",
-      "last_seen_at": "2026-12-21T12:50:33+00:00",
-      "last_direction": "negative"
-    },
-    "i319": {
-      "first_seen_at": "2026-12-21T12:50:33+00:00",
-      "max_importance": 2,
-      "title_ko": "시타델 증권, AI주 부진 속 강세 전환",
-      "last_seen_at": "2026-12-21T12:50:33+00:00",
-      "last_direction": "positive"
-    },
-    "i320": {
-      "first_seen_at": "2026-12-21T12:50:33+00:00",
-      "max_importance": 2,
-      "title_ko": "식료품값을 후불결제로 내는 미국인들",
-      "last_seen_at": "2026-12-21T12:50:33+00:00",
-      "last_direction": "negative"
-    },
-    "i321": {
-      "first_seen_at": "2026-12-21T12:50:33+00:00",
-      "max_importance": 2,
-      "title_ko": "듄·어벤져스 개봉, 박스오피스 신기록",
-      "last_seen_at": "2026-12-21T12:50:33+00:00",
-      "last_direction": "mixed"
     },
     "i322": {
       "first_seen_at": "2026-12-21T15:50:31+00:00",
@@ -409,16 +367,58 @@
     },
     "i372": {
       "first_seen_at": "2026-12-24T00:54:57+00:00",
-      "max_importance": 3,
-      "title_ko": "유럽 중앙은행들도 금리 인상 전망",
-      "last_seen_at": "2026-12-24T00:54:57+00:00",
-      "last_direction": "neutral"
+      "max_importance": 4,
+      "title_ko": "ECB, 연준 이어 금리 인상",
+      "last_seen_at": "2026-12-24T15:50:25+00:00",
+      "last_direction": "negative"
     },
     "i373": {
       "first_seen_at": "2026-12-24T00:54:57+00:00",
       "max_importance": 2,
       "title_ko": "CPI 발표 앞두고 0.1% 하락 전망",
       "last_seen_at": "2026-12-24T00:54:57+00:00",
+      "last_direction": "neutral"
+    },
+    "i374": {
+      "first_seen_at": "2026-12-24T15:50:25+00:00",
+      "max_importance": 3,
+      "title_ko": "엔비디아 칩 밀수 대응 논란",
+      "last_seen_at": "2026-12-24T15:50:25+00:00",
+      "last_direction": "negative"
+    },
+    "i375": {
+      "first_seen_at": "2026-12-24T15:50:25+00:00",
+      "max_importance": 3,
+      "title_ko": "11월 소매판매 증가세 둔화",
+      "last_seen_at": "2026-12-24T15:50:25+00:00",
+      "last_direction": "mixed"
+    },
+    "i376": {
+      "first_seen_at": "2026-12-24T15:50:25+00:00",
+      "max_importance": 2,
+      "title_ko": "고금리의 물가 억제 효과 점검",
+      "last_seen_at": "2026-12-24T15:50:25+00:00",
+      "last_direction": "neutral"
+    },
+    "i377": {
+      "first_seen_at": "2026-12-24T15:50:25+00:00",
+      "max_importance": 2,
+      "title_ko": "공항 새 단장에도 지연·혼잡 지속",
+      "last_seen_at": "2026-12-24T15:50:25+00:00",
+      "last_direction": "mixed"
+    },
+    "i378": {
+      "first_seen_at": "2026-12-24T15:50:25+00:00",
+      "max_importance": 1,
+      "title_ko": "경제 통계 측정 방식 개선 모색",
+      "last_seen_at": "2026-12-24T15:50:25+00:00",
+      "last_direction": "neutral"
+    },
+    "i379": {
+      "first_seen_at": "2026-12-24T15:50:25+00:00",
+      "max_importance": 1,
+      "title_ko": "어벤져스·듄 신작 동시 개봉",
+      "last_seen_at": "2026-12-24T15:50:25+00:00",
       "last_direction": "neutral"
     }
   }
