@@ -1,5 +1,5 @@
 {
-  "next_id": 380,
+  "next_id": 384,
   "issues": {
     "i256": {
       "first_seen_at": "2026-12-17T12:55:31+00:00",
@@ -15,47 +15,12 @@
       "last_seen_at": "2026-12-22T12:50:43+00:00",
       "last_direction": "positive"
     },
-    "i322": {
-      "first_seen_at": "2026-12-21T15:50:31+00:00",
-      "max_importance": 4,
-      "title_ko": "앤트로픽 상장 후 최악의 하락세",
-      "last_seen_at": "2026-12-21T15:50:31+00:00",
-      "last_direction": "negative"
-    },
-    "i323": {
-      "first_seen_at": "2026-12-21T15:50:31+00:00",
-      "max_importance": 4,
-      "title_ko": "릴리 쿡 청문회, 법무부 사건 없음",
-      "last_seen_at": "2026-12-21T15:50:31+00:00",
-      "last_direction": "neutral"
-    },
     "i324": {
       "first_seen_at": "2026-12-21T15:50:31+00:00",
       "max_importance": 3,
       "title_ko": "투자자 73%, AI 투자 2028년 내 정점 예상",
       "last_seen_at": "2026-12-22T12:50:43+00:00",
       "last_direction": "mixed"
-    },
-    "i325": {
-      "first_seen_at": "2026-12-21T15:50:31+00:00",
-      "max_importance": 3,
-      "title_ko": "AI 규제 압박에도 기술주 반등",
-      "last_seen_at": "2026-12-21T15:50:31+00:00",
-      "last_direction": "mixed"
-    },
-    "i326": {
-      "first_seen_at": "2026-12-21T15:50:31+00:00",
-      "max_importance": 3,
-      "title_ko": "AI 붐, 1969년처럼 S&P 35% 하락 경고",
-      "last_seen_at": "2026-12-21T15:50:31+00:00",
-      "last_direction": "negative"
-    },
-    "i327": {
-      "first_seen_at": "2026-12-21T15:50:31+00:00",
-      "max_importance": 2,
-      "title_ko": "캐피털원, 카스닷컴 9.93억 달러 인수",
-      "last_seen_at": "2026-12-21T15:50:31+00:00",
-      "last_direction": "neutral"
     },
     "i328": {
       "first_seen_at": "2026-12-21T21:50:36+00:00",
@@ -374,10 +339,10 @@
     },
     "i373": {
       "first_seen_at": "2026-12-24T00:54:57+00:00",
-      "max_importance": 2,
-      "title_ko": "CPI 발표 앞두고 0.1% 하락 전망",
-      "last_seen_at": "2026-12-24T00:54:57+00:00",
-      "last_direction": "neutral"
+      "max_importance": 4,
+      "title_ko": "11월 CPI 하락, 연간 3.7%",
+      "last_seen_at": "2026-12-24T18:50:28+00:00",
+      "last_direction": "mixed"
     },
     "i374": {
       "first_seen_at": "2026-12-24T15:50:25+00:00",
@@ -419,6 +384,34 @@
       "max_importance": 1,
       "title_ko": "어벤져스·듄 신작 동시 개봉",
       "last_seen_at": "2026-12-24T15:50:25+00:00",
+      "last_direction": "neutral"
+    },
+    "i380": {
+      "first_seen_at": "2026-12-24T18:50:28+00:00",
+      "max_importance": 3,
+      "title_ko": "디젤값 갤런당 5달러 아래로",
+      "last_seen_at": "2026-12-24T18:50:28+00:00",
+      "last_direction": "positive"
+    },
+    "i381": {
+      "first_seen_at": "2026-12-24T18:50:28+00:00",
+      "max_importance": 3,
+      "title_ko": "모기지 금리 7%대 소폭 상승",
+      "last_seen_at": "2026-12-24T18:50:28+00:00",
+      "last_direction": "negative"
+    },
+    "i382": {
+      "first_seen_at": "2026-12-24T18:50:28+00:00",
+      "max_importance": 3,
+      "title_ko": "엔비디아, 시총 1위 자리 내줘",
+      "last_seen_at": "2026-12-24T18:50:28+00:00",
+      "last_direction": "negative"
+    },
+    "i383": {
+      "first_seen_at": "2026-12-24T18:50:28+00:00",
+      "max_importance": 2,
+      "title_ko": "JP모건, 자산관리에 AI 에이전트 도입",
+      "last_seen_at": "2026-12-24T18:50:28+00:00",
       "last_direction": "neutral"
     }
   }

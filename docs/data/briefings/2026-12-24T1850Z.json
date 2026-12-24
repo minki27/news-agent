@@ -1,0 +1,99 @@
+{
+  "id": "2026-12-24T1850Z",
+  "generated_at": "2026-12-24T18:50:28+00:00",
+  "window": {
+    "start": "2026-12-24T15:50:25+00:00",
+    "end": "2026-12-24T18:50:28+00:00",
+    "article_count": 11
+  },
+  "quiet": false,
+  "headline": "11월 소비자물가와 최근 디젤값은 내렸지만, 연 3.7% 물가와 7%대 모기지 금리는 부담이에요",
+  "mood": {
+    "label": "중립",
+    "score": 0,
+    "confidence": "low",
+    "change_vs_last": "better",
+    "reasons": [
+      "11월 소비자물가가 내렸고 디젤값도 여름 이후 처음으로 갤런당 5달러 아래가 되면서, 물가 부담이 덜어지는 신호가 나왔어요.",
+      "반면 연간 물가 상승률(인플레이션)은 3.7%이고, 모기지(주택담보대출) 금리는 7%를 넘은 채 소폭 올랐어요.",
+      "엔비디아(Nvidia)가 세계에서 가장 가치 있는 기업 자리에서 내려온 점도 부담 요인이에요."
+    ]
+  },
+  "top_issues": [
+    {
+      "issue_id": "i373",
+      "title": "11월 소비자물가 하락, 연간 상승률은 3.7%",
+      "status": "ongoing",
+      "what": "미국의 11월 소비자물가는 내렸지만, 1년 전과 비교한 상승률은 여전히 3.7%예요. 소비자물가지수(CPI)는 가계가 사는 상품과 서비스의 가격 변화를 보여주는 지표예요.",
+      "why_it_matters": "한 달 사이 가격이 내렸어도 1년 전보다는 높은 수준이라, 생활비 부담이 다 풀렸다고 보기는 어려워요.",
+      "sources": [
+        {
+          "id": "f94fc7fd65e6",
+          "outlet": "CNBC",
+          "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+          "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i381",
+      "title": "모기지 금리, 7%대에서 소폭 상승",
+      "status": "ongoing",
+      "what": "주택을 담보로 돈을 빌릴 때 적용되는 모기지 금리가 7% 위에서 조금 더 올랐어요. 금리는 몇 달째 좁은 범위에 머물며 7%를 웃돌고 있어요.",
+      "why_it_matters": "대출 이자 부담이 이어져 집을 사려는 사람에게는 도움이 되지 않는 상황이에요.",
+      "sources": [
+        {
+          "id": "4cffdc2c0501",
+          "outlet": "MarketWatch",
+          "title": "Mortgage rates inch higher above 7%, offering no help for home buyers limping into 2027",
+          "url": "https://www.marketwatch.com/story/mortgage-rates-inch-higher-offering-no-help-for-home-buyers-limping-into-2027-736a25ec?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i380",
+      "title": "디젤값, 갤런당 5달러 아래로",
+      "status": "new",
+      "what": "미국의 디젤 소매가격이 여름 이후 처음으로 갤런당 5달러 아래로 내려갔어요. 휘발유와 디젤 재고가 늘어나는 가운데 나타난 하락이에요.",
+      "why_it_matters": "디젤은 화물 운송 등에 쓰이는 연료라서, 가격 하락은 물가 상승 우려를 덜어주는 요인이에요.",
+      "sources": [
+        {
+          "id": "6acee3a87866",
+          "outlet": "MarketWatch",
+          "title": "Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears",
+          "url": "https://www.marketwatch.com/story/diesel-drops-below-5-a-gallon-for-the-first-time-since-the-summer-easing-inflation-fears-f2ba2f20?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i382",
+      "title": "엔비디아, 시가총액 1위에서 내려와",
+      "status": "new",
+      "what": "인공지능(AI) 반도체 기업 엔비디아가 세계에서 가장 가치 있는 기업 자리를 내줬어요. 기업 가치는 보통 시가총액(주가에 전체 주식 수를 곱한 값)으로 따져요.",
+      "why_it_matters": "대형 기술주에 대한 투자 분위기에 부담이 될 수 있어요.",
+      "sources": [
+        {
+          "id": "47e2968f7890",
+          "outlet": "MarketWatch",
+          "title": "How Nvidia tumbled from its perch as the world’s most valuable company — in one chart",
+          "url": "https://www.marketwatch.com/story/how-nvidia-tumbled-from-its-perch-as-americas-most-valuable-company-in-one-chart-b2a3c8ad?mod=mw_rss_topstories"
+        }
+      ]
+    }
+  ],
+  "changes_since_last": "직전의 '다소 비관'에서 '중립'으로 나아졌고, 11월 물가 하락과 최근 디젤값 하락 신호가 새로 반영됐어요.",
+  "alert": {
+    "level": "watch",
+    "reason": "연간 물가 상승률이 3.7%이고 모기지 금리가 7%를 웃돌고 있어 지켜볼 필요가 있어요."
+  },
+  "watchlist": [
+    "11월에 3.7%였던 연간 소비자물가 상승률이 낮아지는지 지켜보세요.",
+    "몇 달째 7%를 넘는 모기지 금리가 2027년으로 넘어가면서 좁은 범위를 벗어나는지 살펴보세요.",
+    "디젤값이 갤런당 5달러 아래에 머무는지 확인해 보세요."
+  ],
+  "stats": {
+    "picked": 11,
+    "kept": 5,
+    "issues": 5
+  }
+}
