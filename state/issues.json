@@ -1,5 +1,5 @@
 {
-  "next_id": 384,
+  "next_id": 387,
   "issues": {
     "i256": {
       "first_seen_at": "2026-12-17T12:55:31+00:00",
@@ -326,8 +326,8 @@
     "i371": {
       "first_seen_at": "2026-12-24T00:54:57+00:00",
       "max_importance": 3,
-      "title_ko": "상원, 중국차 진입 금지 법안 가결",
-      "last_seen_at": "2026-12-24T00:54:57+00:00",
+      "title_ko": "의회, 중국차 금지법 통과",
+      "last_seen_at": "2026-12-24T19:15:51+00:00",
       "last_direction": "mixed"
     },
     "i372": {
@@ -390,7 +390,7 @@
       "first_seen_at": "2026-12-24T18:50:28+00:00",
       "max_importance": 3,
       "title_ko": "디젤값 갤런당 5달러 아래로",
-      "last_seen_at": "2026-12-24T18:50:28+00:00",
+      "last_seen_at": "2026-12-24T19:15:51+00:00",
       "last_direction": "positive"
     },
     "i381": {
@@ -413,6 +413,27 @@
       "title_ko": "JP모건, 자산관리에 AI 에이전트 도입",
       "last_seen_at": "2026-12-24T18:50:28+00:00",
       "last_direction": "neutral"
+    },
+    "i384": {
+      "first_seen_at": "2026-12-24T19:15:51+00:00",
+      "max_importance": 2,
+      "title_ko": "스페이스X AI 투자, 전력주 수혜 전망",
+      "last_seen_at": "2026-12-24T19:15:51+00:00",
+      "last_direction": "positive"
+    },
+    "i385": {
+      "first_seen_at": "2026-12-24T19:15:51+00:00",
+      "max_importance": 2,
+      "title_ko": "스텔란티스, 증자설 부인에 주가 반등",
+      "last_seen_at": "2026-12-24T19:15:51+00:00",
+      "last_direction": "neutral"
+    },
+    "i386": {
+      "first_seen_at": "2026-12-24T19:15:51+00:00",
+      "max_importance": 2,
+      "title_ko": "폭스바겐, 미 공장서 아우디 신차 생산",
+      "last_seen_at": "2026-12-24T19:15:51+00:00",
+      "last_direction": "positive"
     }
   }
 }

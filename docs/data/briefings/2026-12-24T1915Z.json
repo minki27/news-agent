@@ -1,0 +1,114 @@
+{
+  "id": "2026-12-24T1915Z",
+  "generated_at": "2026-12-24T19:15:51+00:00",
+  "window": {
+    "start": "2026-12-24T18:50:28+00:00",
+    "end": "2026-12-24T19:15:51+00:00",
+    "article_count": 7
+  },
+  "quiet": false,
+  "headline": "디젤값은 갤런당 5달러 아래로 내렸지만 여전히 높고, 의회는 중국차 금지법을 통과시켰어요",
+  "mood": {
+    "label": "중립",
+    "score": 0,
+    "confidence": "low",
+    "change_vs_last": "same",
+    "reasons": [
+      "디젤 가격이 몇 달 만에 갤런당 5달러 아래로 내려와 운송비와 물가 부담이 덜어질 수 있어요.",
+      "독일 자동차 회사 폭스바겐(Volkswagen)이 미국 공장에서 아우디(Audi) 신차를 만들기로 해 현지 제조업에 긍정적일 수 있어요.",
+      "스페이스X(SpaceX)의 인공지능(AI) 투자가 전력 관련 기업에 도움이 될 수 있다는 분석이 나왔지만, 아직은 전망 단계예요."
+    ]
+  },
+  "top_issues": [
+    {
+      "issue_id": "i371",
+      "title": "의회, 중국차 금지법 통과",
+      "status": "ongoing",
+      "what": "미국 의회가 중국산 차량을 금지하는 초당적(여야가 함께 지지한) 법안인 '2026년 커넥티드 차량 보안법(Connected Vehicle Security Act of 2026)'을 통과시켰어요. 법안은 트럼프(Trump) 대통령에게 넘겨졌어요.",
+      "why_it_matters": "미국 자동차 산업에서 보호무역(외국 제품을 막아 자국 산업을 지키는 정책)이 크게 강화되는 조치라는 평가예요.",
+      "sources": [
+        {
+          "id": "f21be80d1aeb",
+          "outlet": "CNBC",
+          "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+          "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i380",
+      "title": "디젤값 갤런당 5달러 아래로",
+      "status": "easing",
+      "what": "평년보다 따뜻한 날씨와 정유사의 생산 증가로 디젤 가격이 몇 달 만에 처음으로 갤런당 5달러 아래로 내려왔어요. 다만 이란 전쟁이 시작됐을 때보다는 여전히 33% 높아요.",
+      "why_it_matters": "디젤은 화물 운송에 많이 쓰여서, 가격이 내리면 운송비와 물가 부담을 덜 수 있어요.",
+      "sources": [
+        {
+          "id": "d952323b7a57",
+          "outlet": "The New York Times",
+          "title": "Diesel Prices Dip Below $5 for First Time in Months",
+          "url": "https://www.nytimes.com/2026/12/24/business/diesel-prices-5-dollars.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i386",
+      "title": "폭스바겐, 미국서 아우디 신차 생산",
+      "status": "new",
+      "what": "폭스바겐이 전기차 스타트업 스카우트 모터스(Scout Motors)의 미국 공장에서 새 아우디 차량을 생산할 계획이에요. 두 브랜드 모두 폭스바겐 그룹 소속이에요.",
+      "why_it_matters": "폭스바겐이 경영 정상화 계획의 하나로 미국 내 사업을 키우려는 것이어서, 현지 생산 확대로 이어질 수 있어요.",
+      "sources": [
+        {
+          "id": "178e7238c5a4",
+          "outlet": "CNBC",
+          "title": "Volkswagen to build new Audi vehicle at EV startup Scout Motors' U.S. plant",
+          "url": "https://www.cnbc.com/2026/12/17/scout-motors-audi-suv-south-carolina.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i384",
+      "title": "스페이스X AI 투자, 전력주 수혜 전망",
+      "status": "new",
+      "what": "투자은행 제프리스(Jefferies) 애널리스트들은 스페이스X의 대규모 지출이 전력 관련 주식에 다시 힘을 실어줄 핵심 요인이라고 분석했어요.",
+      "why_it_matters": "AI 시설을 짓는 투자가 전력 산업에도 영향을 줄 수 있다는 점을 보여주지만, 아직은 전망이에요.",
+      "sources": [
+        {
+          "id": "61a51489e8d8",
+          "outlet": "MarketWatch",
+          "title": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
+          "url": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i385",
+      "title": "스텔란티스, 증자설 부인에 주가 반등",
+      "status": "new",
+      "what": "자동차 회사 스텔란티스(Stellantis)가 증자(새 주식을 발행해 자금을 모으는 것) 소문을 \"단호히 부인\"하고 검토하지 않는다고 밝히면서 주가가 반등했어요.",
+      "why_it_matters": "증자는 기존 주주의 지분 비율을 낮출 수 있어서, 관련 소문만으로도 주가가 흔들릴 수 있어요.",
+      "sources": [
+        {
+          "id": "5a920970822d",
+          "outlet": "CNBC",
+          "title": "Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise",
+          "url": "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html"
+        }
+      ]
+    }
+  ],
+  "changes_since_last": "분위기는 '중립' 그대로이며, 폭스바겐의 미국 생산 계획, 스페이스X 관련 전력주 전망, 스텔란티스의 증자설 부인이 새 이슈로 더해졌어요.",
+  "alert": {
+    "level": "watch",
+    "reason": "중국차 금지법이 대통령에게 넘어간 상태이고, 디젤 가격은 내렸어도 이란 전쟁 시작 때보다 33% 높아 지켜볼 필요가 있어요."
+  },
+  "watchlist": [
+    "중국차 금지법에 대한 트럼프 대통령의 서명 여부",
+    "디젤 가격이 갤런당 5달러 아래에서 계속 내려갈지 여부",
+    "폭스바겐 그룹의 미국 내 사업 확대 계획"
+  ],
+  "stats": {
+    "picked": 7,
+    "kept": 5,
+    "issues": 5
+  }
+}
