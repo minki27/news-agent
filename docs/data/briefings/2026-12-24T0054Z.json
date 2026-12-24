@@ -1,0 +1,123 @@
+{
+  "id": "2026-12-24T0054Z",
+  "generated_at": "2026-12-24T00:54:57+00:00",
+  "window": {
+    "start": "2026-12-23T21:50:45+00:00",
+    "end": "2026-12-24T00:54:57+00:00",
+    "article_count": 14
+  },
+  "quiet": false,
+  "headline": "연준 금리 인상과 물가 부담 속에 주택판매가 급감했고, 미중 무역 휴전은 연장됐어요",
+  "mood": {
+    "label": "다소 비관",
+    "score": -1,
+    "confidence": "medium",
+    "change_vs_last": "same",
+    "reasons": [
+      "연준이 금리를 올린 가운데 최근 증시 하락이 앞으로의 금리 계획을 복잡하게 만들고 있어요.",
+      "11월 물가 상승률(인플레이션)이 예상보다 높았고, 주택판매는 2010년 이후 가장 낮은 수준으로 줄었어요.",
+      "다만 경제가 견조하게 성장한다는 평가와 미중 무역 휴전 연장은 긍정적인 요인이에요."
+    ]
+  },
+  "top_issues": [
+    {
+      "issue_id": "i346",
+      "title": "연준 금리 인상과 경제전망 공개",
+      "status": "ongoing",
+      "what": "연방준비제도(Federal Reserve, 연준)가 12월 8~9일 연방공개시장위원회(FOMC, 금리를 정하는 회의)와 관련해 금리 인상 결정과 경제전망을 내놨어요. 트럼프(Trump) 대통령은 금리를 낮추길 원하지만, 높은 금리가 성장을 억누른다는 그의 주장에 동의한 경제학자는 거의 없었어요.",
+      "why_it_matters": "금리는 대출 이자와 투자 자산 가격에 영향을 주는데, 최근 증시 하락까지 겹쳐 연준의 금리 계획이 더 복잡해졌어요.",
+      "sources": [
+        {
+          "id": "acfe24c65ecd",
+          "outlet": "The New York Times",
+          "title": "Takeaways from the Fed’s meeting and decision to raise rates.",
+          "url": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/takeaways-from-the-feds-meeting-and-decision-to-raise-rates"
+        },
+        {
+          "id": "afbd815b8d68",
+          "outlet": "CNBC",
+          "title": "Here is what changed in the new Fed statement",
+          "url": "https://www.cnbc.com/2026/12/09/fed-decision-redline.html"
+        },
+        {
+          "id": "df5e436ca74d",
+          "outlet": "Federal Reserve",
+          "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"
+        },
+        {
+          "id": "e7014f0231fa",
+          "outlet": "The New York Times",
+          "title": "The recent stock market slide complicates the Fed’s interest rate plan.",
+          "url": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/the-recent-stock-market-slide-complicates-the-feds-interest-rate-plan"
+        },
+        {
+          "id": "ee28a8915b17",
+          "outlet": "The New York Times",
+          "title": "Trump Wants Lower Interest Rates. Here’s What’s Driving Them Higher.",
+          "url": "https://www.nytimes.com/2026/12/09/business/economy/trump-interest-rates.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i370",
+      "title": "11월 주택판매 2010년 이후 최저",
+      "status": "new",
+      "what": "11월 주택판매가 2010년 이후 가장 낮은 수준으로 급감했어요. 높은 물가와 모기지(주택담보대출) 금리에 구매력이 약해진 매수자들이 관망했어요.",
+      "why_it_matters": "물가와 금리 부담이 집을 사려는 가계의 결정에 실제로 영향을 주고 있다는 신호예요.",
+      "sources": [
+        {
+          "id": "a6c2a6de02cb",
+          "outlet": "The New York Times",
+          "title": "November Home Sales Plunge to Lowest Point Since 2010 Amid Inflation and High Mortgage Rates",
+          "url": "https://www.nytimes.com/2026/12/09/business/economy/home-sales-interest-rates.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i352",
+      "title": "11월 물가 예상 상회, 성장은 견조",
+      "status": "ongoing",
+      "what": "11월 물가 상승률이 전망치보다 다소 높게 나왔지만, 전문가들은 경제가 견조한 속도로 성장하고 있다고 평가했어요.",
+      "why_it_matters": "물가 부담이 이어지면서 연준이 다음 달에 금리를 또 올릴 것이라는 예상이 나와요.",
+      "sources": [
+        {
+          "id": "001c29498773",
+          "outlet": "NPR",
+          "title": "Despite higher inflation than expected, experts say economy is growing at healthy clip",
+          "url": "https://www.npr.org/2026/12/23/nx-s1-6089989/despite-higher-inflation-than-expected-experts-say-economy-is-growing-at-healthy-clip"
+        }
+      ]
+    },
+    {
+      "issue_id": "i369",
+      "title": "미중 무역 휴전 7월까지 연장",
+      "status": "new",
+      "what": "트럼프 행정부는 중국과의 무역 휴전을 6개월 늘려 7월까지 이어가기로 합의했다고 밝혔어요.",
+      "why_it_matters": "미국의 새 반도체 규제에 대한 중국의 보복 가능성을 막는 데 도움이 될 수 있어요.",
+      "sources": [
+        {
+          "id": "d7b4d4d1d647",
+          "outlet": "The New York Times",
+          "title": "U.S. and China Extend Trade Truce to July",
+          "url": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html"
+        }
+      ]
+    }
+  ],
+  "changes_since_last": "직전 브리핑과 분위기는 '다소 비관'으로 같지만, 이번에는 주택판매 급감과 미중 무역 휴전 연장이 새 이슈로 떠올랐어요.",
+  "alert": {
+    "level": "watch",
+    "reason": "금리 인상과 물가 부담이 이어지는 가운데 11월 주택판매가 2010년 이후 최저로 줄어 주의해서 볼 필요가 있어요."
+  },
+  "watchlist": [
+    "연준이 다음 달에 예상대로 금리를 다시 올리는지 지켜봐야 해요.",
+    "7월까지 연장된 미중 무역 휴전과 반도체 규제를 둘러싼 중국의 대응을 살펴봐야 해요.",
+    "영국 중앙은행(Bank of England)과 유럽중앙은행(ECB)이 시장 예상대로 목요일에 금리를 0.25%포인트 올리는지도 관심사예요."
+  ],
+  "stats": {
+    "picked": 14,
+    "kept": 11,
+    "issues": 7
+  }
+}

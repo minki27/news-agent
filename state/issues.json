@@ -1,5 +1,5 @@
 {
-  "next_id": 369,
+  "next_id": 374,
   "issues": {
     "i256": {
       "first_seen_at": "2026-12-17T12:55:31+00:00",
@@ -228,9 +228,9 @@
     "i346": {
       "first_seen_at": "2026-12-23T10:57:03+00:00",
       "max_importance": 5,
-      "title_ko": "FOMC 성명 발표, 트럼프 금리 압박",
-      "last_seen_at": "2026-12-23T18:50:43+00:00",
-      "last_direction": "neutral"
+      "title_ko": "연준 금리 인상과 경제전망 공개",
+      "last_seen_at": "2026-12-24T00:54:57+00:00",
+      "last_direction": "mixed"
     },
     "i347": {
       "first_seen_at": "2026-12-23T10:57:03+00:00",
@@ -270,9 +270,9 @@
     "i352": {
       "first_seen_at": "2026-12-23T18:50:43+00:00",
       "max_importance": 5,
-      "title_ko": "11월 PCE 3.8%, 근원물가 3년래 최고",
-      "last_seen_at": "2026-12-23T18:50:43+00:00",
-      "last_direction": "negative"
+      "title_ko": "11월 물가 예상 상회, 성장은 견조",
+      "last_seen_at": "2026-12-24T00:54:57+00:00",
+      "last_direction": "mixed"
     },
     "i353": {
       "first_seen_at": "2026-12-23T18:50:43+00:00",
@@ -384,6 +384,41 @@
       "max_importance": 1,
       "title_ko": "연준, 10월 재할인율 회의록 공개",
       "last_seen_at": "2026-12-23T18:50:43+00:00",
+      "last_direction": "neutral"
+    },
+    "i369": {
+      "first_seen_at": "2026-12-24T00:54:57+00:00",
+      "max_importance": 4,
+      "title_ko": "미중 무역 휴전 7월까지 연장",
+      "last_seen_at": "2026-12-24T00:54:57+00:00",
+      "last_direction": "positive"
+    },
+    "i370": {
+      "first_seen_at": "2026-12-24T00:54:57+00:00",
+      "max_importance": 4,
+      "title_ko": "11월 주택판매 2010년 이후 최저",
+      "last_seen_at": "2026-12-24T00:54:57+00:00",
+      "last_direction": "negative"
+    },
+    "i371": {
+      "first_seen_at": "2026-12-24T00:54:57+00:00",
+      "max_importance": 3,
+      "title_ko": "상원, 중국차 진입 금지 법안 가결",
+      "last_seen_at": "2026-12-24T00:54:57+00:00",
+      "last_direction": "mixed"
+    },
+    "i372": {
+      "first_seen_at": "2026-12-24T00:54:57+00:00",
+      "max_importance": 3,
+      "title_ko": "유럽 중앙은행들도 금리 인상 전망",
+      "last_seen_at": "2026-12-24T00:54:57+00:00",
+      "last_direction": "neutral"
+    },
+    "i373": {
+      "first_seen_at": "2026-12-24T00:54:57+00:00",
+      "max_importance": 2,
+      "title_ko": "CPI 발표 앞두고 0.1% 하락 전망",
+      "last_seen_at": "2026-12-24T00:54:57+00:00",
       "last_direction": "neutral"
     }
   }
