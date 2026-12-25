@@ -1,5 +1,5 @@
 {
-  "next_id": 387,
+  "next_id": 391,
   "issues": {
     "i256": {
       "first_seen_at": "2026-12-17T12:55:31+00:00",
@@ -21,41 +21,6 @@
       "title_ko": "투자자 73%, AI 투자 2028년 내 정점 예상",
       "last_seen_at": "2026-12-22T12:50:43+00:00",
       "last_direction": "mixed"
-    },
-    "i328": {
-      "first_seen_at": "2026-12-21T21:50:36+00:00",
-      "max_importance": 3,
-      "title_ko": "연준, 대형은행 추가자본 요건 동결",
-      "last_seen_at": "2026-12-21T21:50:36+00:00",
-      "last_direction": "neutral"
-    },
-    "i329": {
-      "first_seen_at": "2026-12-21T21:50:36+00:00",
-      "max_importance": 3,
-      "title_ko": "보잉, 워싱턴주서 800명 이상 감원",
-      "last_seen_at": "2026-12-21T21:50:36+00:00",
-      "last_direction": "negative"
-    },
-    "i330": {
-      "first_seen_at": "2026-12-21T21:50:36+00:00",
-      "max_importance": 2,
-      "title_ko": "머스크·스페이스X, 아동 계좌에 200억 달러",
-      "last_seen_at": "2026-12-21T21:50:36+00:00",
-      "last_direction": "positive"
-    },
-    "i331": {
-      "first_seen_at": "2026-12-21T21:50:36+00:00",
-      "max_importance": 2,
-      "title_ko": "메디케어 어드밴티지, 약국 혜택 축소",
-      "last_seen_at": "2026-12-21T21:50:36+00:00",
-      "last_direction": "negative"
-    },
-    "i332": {
-      "first_seen_at": "2026-12-21T21:50:36+00:00",
-      "max_importance": 2,
-      "title_ko": "포드, 일산화탄소 누출 사망 관련 피소",
-      "last_seen_at": "2026-12-21T21:50:36+00:00",
-      "last_direction": "neutral"
     },
     "i333": {
       "first_seen_at": "2026-12-22T12:50:43+00:00",
@@ -340,8 +305,8 @@
     "i373": {
       "first_seen_at": "2026-12-24T00:54:57+00:00",
       "max_importance": 4,
-      "title_ko": "11월 CPI 하락, 연간 3.7%",
-      "last_seen_at": "2026-12-24T18:50:28+00:00",
+      "title_ko": "11월 CPI 둔화, 물가 압력은 여전",
+      "last_seen_at": "2026-12-25T01:00:39+00:00",
       "last_direction": "mixed"
     },
     "i374": {
@@ -434,6 +399,34 @@
       "title_ko": "폭스바겐, 미 공장서 아우디 신차 생산",
       "last_seen_at": "2026-12-24T19:15:51+00:00",
       "last_direction": "positive"
+    },
+    "i387": {
+      "first_seen_at": "2026-12-25T01:00:39+00:00",
+      "max_importance": 4,
+      "title_ko": "연준 등, 은행 자본규제 완화 확정",
+      "last_seen_at": "2026-12-25T01:00:39+00:00",
+      "last_direction": "mixed"
+    },
+    "i388": {
+      "first_seen_at": "2026-12-25T01:00:39+00:00",
+      "max_importance": 4,
+      "title_ko": "11월 재정적자 급증, 전년비 28%↑",
+      "last_seen_at": "2026-12-25T01:00:39+00:00",
+      "last_direction": "negative"
+    },
+    "i389": {
+      "first_seen_at": "2026-12-25T01:00:39+00:00",
+      "max_importance": 3,
+      "title_ko": "주 실업급여 시스템 사이버공격",
+      "last_seen_at": "2026-12-25T01:00:39+00:00",
+      "last_direction": "negative"
+    },
+    "i390": {
+      "first_seen_at": "2026-12-25T01:00:39+00:00",
+      "max_importance": 2,
+      "title_ko": "연준, 은행규제 금액 기준 조정안",
+      "last_seen_at": "2026-12-25T01:00:39+00:00",
+      "last_direction": "neutral"
     }
   }
 }
