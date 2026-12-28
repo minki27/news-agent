@@ -1,0 +1,110 @@
+{
+  "id": "2026-12-28T1231Z",
+  "generated_at": "2026-12-28T12:31:03+00:00",
+  "window": {
+    "start": "2026-12-28T06:50:31+00:00",
+    "end": "2026-12-28T12:31:03+00:00",
+    "article_count": 10
+  },
+  "quiet": false,
+  "headline": "기술주가 하락하던 가운데, 월가의 올해 마지막 거래 주간에 미국의 쿠바 공습 소식이 나왔어요",
+  "mood": {
+    "label": "다소 비관",
+    "score": -1,
+    "confidence": "low",
+    "change_vs_last": "same",
+    "reasons": [
+      "기술주가 이미 하락하던 가운데, 월가의 올해 마지막 거래 주간이 시작되는 시점에 미국의 쿠바 공습 소식이 나왔어요.",
+      "올해는 주로 인공지능(AI) 호황과 관련된 대형 인수와 상장이 거래 시장을 이끌었지만, 내년에는 큰 과제들이 놓여 있어요."
+    ]
+  },
+  "top_issues": [
+    {
+      "issue_id": "i391",
+      "title": "기술주 하락 속 미국의 쿠바 공습",
+      "status": "new",
+      "what": "월가가 2026년 마지막 거래 주간을 시작하는 시점에 미국이 쿠바를 공습했고, 기술주는 그전부터 하락하고 있었어요. 최근 몇 년 사이 주식시장에 대거 들어온 개인투자자 일부는 그에 따른 위험을 혹독하게 배우고 있다고 뉴욕타임스(The New York Times)가 전했어요.",
+      "why_it_matters": "기술주에 투자한 사람이라면 가격이 크게 움직일 때의 위험을 점검해 볼 필요가 있어요.",
+      "sources": [
+        {
+          "id": "2ba48634d532",
+          "outlet": "MarketWatch",
+          "title": "U.S. strikes Cuba. Why tech stocks were already falling.",
+          "url": "https://www.marketwatch.com/story/u-s-strikes-cuba-why-tech-stocks-were-already-falling-04261818?mod=mw_rss_topstories"
+        },
+        {
+          "id": "2e2417f7ea72",
+          "outlet": "The New York Times",
+          "title": "How One Trader Tried to Ride Out the Nvidia Storm",
+          "url": "https://www.nytimes.com/2026/12/28/business/nvidia-retail-investors.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i392",
+      "title": "2026년 경제 결산과 2027년 전망",
+      "status": "new",
+      "what": "NPR은 2026년을 실업률은 낮고 물가 상승률(인플레이션)은 높았던 해로 정리했어요. 브루킹스연구소(Brookings Institution)의 데이비드 웨슬(David Wessel)은 NPR에서 2027년 미국 경제에 대한 전망을 이야기했어요.",
+      "why_it_matters": "실업률과 물가는 일자리와 생활비에 직접 닿는 지표라 내년 경제를 볼 때 출발점이 돼요.",
+      "sources": [
+        {
+          "id": "30adaeae07c0",
+          "outlet": "NPR",
+          "title": "A look at the U.S. economy in 2026",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6088814/a-look-at-the-u-s-economy-in-2026"
+        },
+        {
+          "id": "60f4e96ab4c7",
+          "outlet": "NPR",
+          "title": "Brookings Institution's David Wessel shares predictions for the U.S. economy in 2027",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6091275/brookings-institutions-david-wessel-shares-predictions-for-the-u-s-economy-in-2027"
+        }
+      ]
+    },
+    {
+      "issue_id": "i393",
+      "title": "AI 호황이 이끈 대형 거래, 내년은 과제",
+      "status": "new",
+      "what": "올해 거래 시장은 주로 AI 호황과 관련된 대형 인수와 기업공개(IPO, 회사 주식을 증시에 처음 내놓는 것)가 이끌었어요. 다만 2027년에도 이런 성과가 이어지기에는 큰 과제들이 있어요.",
+      "why_it_matters": "대형 거래의 흐름은 기업들이 자금을 모으고 투자하는 분위기를 보여줘요.",
+      "sources": [
+        {
+          "id": "3c209dba5aba",
+          "outlet": "The New York Times",
+          "title": "Big Deals Dominated 2026. Can 2027 Repeat That Success?",
+          "url": "https://www.nytimes.com/2026/12/28/business/dealbook/year-in-deals.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i394",
+      "title": "구글 제미나이, AI 경쟁에 복귀",
+      "status": "new",
+      "what": "일정 지연과 알파벳(Alphabet) 주식 매도세를 겪은 뒤, 구글(Google)의 AI 모델 제미나이(Gemini)가 다시 경쟁에 합류했어요. 마켓워치(MarketWatch)는 이를 '현재로서는'이라는 단서를 달아 평가했어요.",
+      "why_it_matters": "AI 경쟁 구도의 변화는 관련 기술 기업을 지켜보는 투자자에게 중요한 정보예요.",
+      "sources": [
+        {
+          "id": "c3decd27b48e",
+          "outlet": "MarketWatch",
+          "title": "Google just pulled off a surprising AI comeback. Here’s how.",
+          "url": "https://www.marketwatch.com/story/google-just-pulled-off-a-surprising-ai-comeback-heres-how-67907b40?mod=mw_rss_topstories"
+        }
+      ]
+    }
+  ],
+  "changes_since_last": "직전 브리핑은 물가와 재정적자에 초점을 뒀지만, 이번에는 기술주 하락과 쿠바 공습이 주요 이슈로 떠올랐고 분위기는 '다소 비관'으로 같아요.",
+  "alert": {
+    "level": "watch",
+    "reason": "기술주가 하락하던 가운데 미국의 쿠바 공습 소식이 나와 흐름을 지켜볼 필요가 있어요."
+  },
+  "watchlist": [
+    "월가의 2026년 마지막 거래 주간에 기술주가 어떻게 움직이는지",
+    "계속될 것으로 보이는 미국의 규제 속에서 반도체 칩이 누구에게 돌아갈지",
+    "AI 호황과 관련된 대형 인수·기업공개 흐름이 2027년에도 이어질지"
+  ],
+  "stats": {
+    "picked": 10,
+    "kept": 6,
+    "issues": 4
+  }
+}
