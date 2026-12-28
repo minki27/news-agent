@@ -1,18 +1,18 @@
 {
-  "next_id": 395,
+  "next_id": 402,
   "issues": {
     "i391": {
       "first_seen_at": "2026-12-28T12:31:03+00:00",
       "max_importance": 4,
-      "title_ko": "쿠바 공습 속 기술주 하락세",
-      "last_seen_at": "2026-12-28T12:31:03+00:00",
+      "title_ko": "반도체 규제·쿠바 공습에 증시 불안",
+      "last_seen_at": "2026-12-28T15:54:33+00:00",
       "last_direction": "negative"
     },
     "i392": {
       "first_seen_at": "2026-12-28T12:31:03+00:00",
       "max_importance": 2,
-      "title_ko": "2026년 경제 결산과 2027년 전망",
-      "last_seen_at": "2026-12-28T12:31:03+00:00",
+      "title_ko": "골드만, 2027년 연준 금리 경로 전망",
+      "last_seen_at": "2026-12-28T15:54:33+00:00",
       "last_direction": "mixed"
     },
     "i393": {
@@ -27,6 +27,55 @@
       "max_importance": 2,
       "title_ko": "구글 제미나이, AI 경쟁 복귀",
       "last_seen_at": "2026-12-28T12:31:03+00:00",
+      "last_direction": "neutral"
+    },
+    "i395": {
+      "first_seen_at": "2026-12-28T15:54:33+00:00",
+      "max_importance": 3,
+      "title_ko": "FAA, 미 항공기 쿠바 영공 운항 금지",
+      "last_seen_at": "2026-12-28T15:54:33+00:00",
+      "last_direction": "negative"
+    },
+    "i396": {
+      "first_seen_at": "2026-12-28T15:54:33+00:00",
+      "max_importance": 3,
+      "title_ko": "캐나다산 車·부품 관세 50% 인상 가능성",
+      "last_seen_at": "2026-12-28T15:54:33+00:00",
+      "last_direction": "negative"
+    },
+    "i397": {
+      "first_seen_at": "2026-12-28T15:54:33+00:00",
+      "max_importance": 3,
+      "title_ko": "AI 여파로 청년층 채용 둔화",
+      "last_seen_at": "2026-12-28T15:54:33+00:00",
+      "last_direction": "negative"
+    },
+    "i398": {
+      "first_seen_at": "2026-12-28T15:54:33+00:00",
+      "max_importance": 3,
+      "title_ko": "리사 쿡 청문회, DOJ 사건 없다고 드러나",
+      "last_seen_at": "2026-12-28T15:54:33+00:00",
+      "last_direction": "neutral"
+    },
+    "i399": {
+      "first_seen_at": "2026-12-28T15:54:33+00:00",
+      "max_importance": 2,
+      "title_ko": "캐피털원, Cars.com 약 9.93억달러 인수",
+      "last_seen_at": "2026-12-28T15:54:33+00:00",
+      "last_direction": "neutral"
+    },
+    "i400": {
+      "first_seen_at": "2026-12-28T15:54:33+00:00",
+      "max_importance": 2,
+      "title_ko": "정전·요금 불만에 공공전력 전환 모색",
+      "last_seen_at": "2026-12-28T15:54:33+00:00",
+      "last_direction": "mixed"
+    },
+    "i401": {
+      "first_seen_at": "2026-12-28T15:54:33+00:00",
+      "max_importance": 1,
+      "title_ko": "젊은 가족, 저렴하고 일자리 좋은 곳 이주",
+      "last_seen_at": "2026-12-28T15:54:33+00:00",
       "last_direction": "neutral"
     }
   }

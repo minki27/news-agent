@@ -1,0 +1,99 @@
+{
+  "id": "2026-12-28T1554Z",
+  "generated_at": "2026-12-28T15:54:33+00:00",
+  "window": {
+    "start": "2026-12-28T12:50:36+00:00",
+    "end": "2026-12-28T15:54:33+00:00",
+    "article_count": 12
+  },
+  "quiet": false,
+  "headline": "반도체 수출 통제와 쿠바 공습에 증시가 불안하고, 관세·청년 채용 우려도 겹쳤어요",
+  "mood": {
+    "label": "다소 비관",
+    "score": -1,
+    "confidence": "medium",
+    "change_vs_last": "same",
+    "reasons": [
+      "새 반도체 수출 통제와 미국의 쿠바 공습이 겹치면서 투자자들의 불안이 커졌어요.",
+      "1월 1일부터 캐나다산 차량·부품 관세(수입품에 매기는 세금)가 50%로 오를 수 있어요.",
+      "인공지능(AI)의 영향으로 청년층 채용이 둔화되고 있어, 고용시장에 부정적인 신호예요."
+    ]
+  },
+  "top_issues": [
+    {
+      "issue_id": "i391",
+      "title": "반도체 규제·쿠바 공습에 증시 불안",
+      "status": "ongoing",
+      "what": "월요일에 반도체에 대한 새 수출 통제(해외 판매 제한)와 미국의 쿠바 공습이 투자자들을 불안하게 했어요.",
+      "why_it_matters": "두 가지 새로운 위험 요인이 한 해의 끝을 앞두고 금융시장을 흔들 수 있어요.",
+      "sources": [
+        {
+          "id": "4b4e20d01f0d",
+          "outlet": "MarketWatch",
+          "title": "Markets face two new threats as a wild year draws to a close",
+          "url": "https://www.marketwatch.com/story/markets-face-two-new-threats-as-a-wild-year-draws-to-a-close-6f5c72ff?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i395",
+      "title": "미국 항공기의 쿠바 영공 운항 금지",
+      "status": "new",
+      "what": "미국 연방항공청(FAA)이 공격 이후 미국 상업용 항공편의 쿠바 영공 운항을 금지했어요.",
+      "why_it_matters": "미국 항공사 중 쿠바 노선을 가장 많이 운항하는 아메리칸항공(American Airlines) 등의 항공편에 차질이 생길 수 있어요.",
+      "sources": [
+        {
+          "id": "a3c8aaea9a04",
+          "outlet": "CNBC",
+          "title": "FAA bars U.S. commercial flights from Cuba airspace after attack",
+          "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i396",
+      "title": "캐나다산 차량·부품 관세 50% 인상 가능성",
+      "status": "new",
+      "what": "도널드 트럼프(Donald Trump) 대통령이 1월 1일부터 캐나다산 차량과 자동차 부품의 관세를 50%로 올릴 수 있어요. 이 시한은 무역 협상에 진전이 없던 지난 8월에 발표됐어요.",
+      "why_it_matters": "관세가 오르면 자동차 공급망의 비용이 늘고 물가에도 부담이 될 수 있어요.",
+      "sources": [
+        {
+          "id": "11c3f79a98c7",
+          "outlet": "CNBC",
+          "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+          "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i397",
+      "title": "AI 여파로 청년층 채용 둔화",
+      "status": "new",
+      "what": "AI가 청년층 채용을 늦추고 있다는 보도가 나왔어요. 대학 졸업생의 취업난이 AI 때문이라는 데 회의적이던 경제학자들도 점차 그렇게 보고 있어요.",
+      "why_it_matters": "사회에 처음 나오는 대학생과 졸업생의 일자리 기회에 직접 영향을 줄 수 있어요.",
+      "sources": [
+        {
+          "id": "f6c70c66a743",
+          "outlet": "The New York Times",
+          "title": "A.I. Is Slowing the Hiring of Young Workers",
+          "url": "https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html"
+        }
+      ]
+    }
+  ],
+  "changes_since_last": "직전 브리핑에서 전한 쿠바 공습에 이어, 이번에는 미국 상업용 항공편의 쿠바 영공 운항 금지 소식을 새로 담았어요.",
+  "alert": {
+    "level": "watch",
+    "reason": "반도체 수출 통제와 쿠바 공습에 따른 증시 불안, 캐나다 관세 인상 가능성을 주의해서 볼 필요가 있어요."
+  },
+  "watchlist": [
+    "1월 1일에 캐나다산 차량·부품 관세가 실제로 50%로 오르는지 지켜봐야 해요.",
+    "쿠바 공습 이후 상황과 항공편 운항에 미치는 영향을 살펴볼 필요가 있어요.",
+    "골드만삭스(Goldman Sachs)는 연준이 두 차례 금리 인상을 한 뒤 2027년 말까지 한 차례 금리 인하에 나설 수 있다고 보면서, 고용·주택 시장은 덜 낙관해요. 금리 흐름을 지켜볼 필요가 있어요."
+  ],
+  "stats": {
+    "picked": 12,
+    "kept": 9,
+    "issues": 9
+  }
+}
