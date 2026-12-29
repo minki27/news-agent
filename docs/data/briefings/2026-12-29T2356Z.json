@@ -1,0 +1,114 @@
+{
+  "id": "2026-12-29T2356Z",
+  "generated_at": "2026-12-29T23:56:21+00:00",
+  "window": {
+    "start": "2026-12-29T12:50:38+00:00",
+    "end": "2026-12-29T23:56:21+00:00",
+    "article_count": 26
+  },
+  "quiet": false,
+  "headline": "봄까지 연준의 추가 금리 인상이 예상된다는 설문이 나왔고, 물가 압력도 남아 있어요",
+  "mood": {
+    "label": "다소 비관",
+    "score": -1,
+    "confidence": "medium",
+    "change_vs_last": "same",
+    "reasons": [
+      "CNBC의 연준 설문에서 12월 인상에 이어 봄까지 금리 인상이 한 번 더 있을 수 있다는 전망이 나왔어요.",
+      "11월 도매물가는 0.1% 내렸지만, 식품과 에너지를 뺀 근원 물가는 0.4% 올라 기조적인 물가 압력이 남아 있어요.",
+      "AI 칩 수출통제에 따른 보복 위험과 주가지수의 약세 신호도 부담이에요."
+    ]
+  },
+  "top_issues": [
+    {
+      "issue_id": "i406",
+      "title": "CNBC 설문: 연준, 봄까지 금리 한 번 더 올릴 전망",
+      "status": "new",
+      "what": "CNBC의 연준 설문에서 12월 금리 인상에 이어 봄까지 추가 금리 인상이 있을 것이라는 전망이 나왔어요. 응답자 대부분은 케빈 워시(Kevin Warsh)와 연방준비제도(Federal Reserve, 연준) 인사들이 마주한 물가 문제가 에너지에만 그치지 않는다고 봤어요.",
+      "why_it_matters": "금리가 더 오르면 대출 이자 부담이 커지고 소비와 투자가 위축될 수 있어요.",
+      "sources": [
+        {
+          "id": "e1f431bad310",
+          "outlet": "CNBC",
+          "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+          "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i407",
+      "title": "11월 도매물가 하락, 근원 물가는 상승",
+      "status": "new",
+      "what": "11월 도매물가(기업 간 거래 단계의 가격)는 0.1% 내렸어요. 하지만 가격 변동이 큰 식품과 에너지를 뺀 근원 물가는 0.4% 올랐어요.",
+      "why_it_matters": "소비자 부담이 일부 줄 수 있다는 신호지만, 밑바탕의 물가 상승률(인플레이션) 압력은 여전해요.",
+      "sources": [
+        {
+          "id": "52bc2d807eaf",
+          "outlet": "CNBC",
+          "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+          "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i408",
+      "title": "AI 칩 수출통제 법안, 의회 통과",
+      "status": "new",
+      "what": "미국 의회가 인공지능(AI) 칩 수출통제를 승인하자 세계 반도체 주가가 하락했어요. 중국과 일부 동맹국은 비판했어요.",
+      "why_it_matters": "교역 구조가 바뀌고 상대국의 보복을 부를 수 있어 반도체 산업과 투자자에게 중요해요.",
+      "sources": [
+        {
+          "id": "4a9e247bdcbb",
+          "outlet": "The New York Times",
+          "title": "Chip Export Bills Could Reorder Trade and Risk Retaliation",
+          "url": "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i409",
+      "title": "다우·S&P 500 지수에 '데드크로스'",
+      "status": "new",
+      "what": "다우 지수와 S&P 500 지수에서 2025년 4월 이후 처음으로 '데드크로스'가 나타났어요. 데드크로스는 단기 평균 주가선이 장기 평균 주가선 아래로 내려가는 현상이에요.",
+      "why_it_matters": "대체로 뒤늦게 나타나는 후행 지표지만, 분석가들은 증시 흐름을 살필 때 지켜볼 만하다고 말해요.",
+      "sources": [
+        {
+          "id": "776d246320ca",
+          "outlet": "MarketWatch",
+          "title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
+          "url": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i411",
+      "title": "쿠바 긴장, 에너지 수송로 위협",
+      "status": "new",
+      "what": "미국 에너지 운송의 큰 몫이 지나는 쿠바 주변 해역에서 긴장이 높아지고 있어요. 분석가들은 보험료와 운임이 오를 수 있다고 봤어요.",
+      "why_it_matters": "석유와 가스의 수송 비용이 늘면 미국의 에너지 관련 물가에 부담이 될 수 있어요.",
+      "sources": [
+        {
+          "id": "0e13583fc097",
+          "outlet": "The New York Times",
+          "title": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
+          "url": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html"
+        }
+      ]
+    }
+  ],
+  "changes_since_last": "직전 브리핑은 국채 시장 약세가 중심이었지만, 이번에는 추가 금리 인상 전망과 물가, AI 칩 수출통제가 새로 부각됐고 분위기는 '다소 비관'으로 같아요.",
+  "alert": {
+    "level": "watch",
+    "reason": "추가 금리 인상 전망, 남아 있는 근원 물가 압력, AI 칩 수출통제에 따른 보복 위험을 주의해서 볼 필요가 있어요."
+  },
+  "watchlist": [
+    "CNBC 설문의 전망처럼 연준이 봄까지 금리를 한 번 더 올리는지 지켜볼 필요가 있어요.",
+    "2026년 말 국내총생산(GDP) 성장률이 0으로 나올 수 있다는 관측이 있지만, MarketWatch는 이 수치를 곧이곧대로 받아들이지 말라고 짚었어요. 관련 지표를 확인할 필요가 있어요.",
+    "AI 칩 수출통제에 대해 중국 등 상대국이 보복에 나서는지 살펴봐야 해요."
+  ],
+  "stats": {
+    "picked": 26,
+    "kept": 19,
+    "issues": 18
+  }
+}

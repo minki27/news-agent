@@ -1,5 +1,5 @@
 {
-  "next_id": 406,
+  "next_id": 422,
   "issues": {
     "i391": {
       "first_seen_at": "2026-12-28T12:31:03+00:00",
@@ -88,22 +88,134 @@
     "i403": {
       "first_seen_at": "2026-12-29T12:50:38+00:00",
       "max_importance": 3,
-      "title_ko": "메가스피드 통한 엔비디아 칩 중국 유입",
-      "last_seen_at": "2026-12-29T12:50:38+00:00",
-      "last_direction": "negative"
+      "title_ko": "엔비디아, 첫 준법책임자 채용",
+      "last_seen_at": "2026-12-29T23:56:21+00:00",
+      "last_direction": "neutral"
     },
     "i404": {
       "first_seen_at": "2026-12-29T12:50:38+00:00",
       "max_importance": 2,
-      "title_ko": "2027년 증시 향방 전망",
-      "last_seen_at": "2026-12-29T12:50:38+00:00",
-      "last_direction": "mixed"
+      "title_ko": "산타 랠리 불발 우려와 2027년 증시",
+      "last_seen_at": "2026-12-29T23:56:21+00:00",
+      "last_direction": "neutral"
     },
     "i405": {
       "first_seen_at": "2026-12-29T12:50:38+00:00",
       "max_importance": 2,
       "title_ko": "쿠바 공습 베팅에 내부자거래 의혹",
       "last_seen_at": "2026-12-29T12:50:38+00:00",
+      "last_direction": "neutral"
+    },
+    "i406": {
+      "first_seen_at": "2026-12-29T23:56:21+00:00",
+      "max_importance": 4,
+      "title_ko": "연준 추가 금리 인상 전망",
+      "last_seen_at": "2026-12-29T23:56:21+00:00",
+      "last_direction": "negative"
+    },
+    "i407": {
+      "first_seen_at": "2026-12-29T23:56:21+00:00",
+      "max_importance": 4,
+      "title_ko": "11월 도매물가 하락, 근원은 상승",
+      "last_seen_at": "2026-12-29T23:56:21+00:00",
+      "last_direction": "mixed"
+    },
+    "i408": {
+      "first_seen_at": "2026-12-29T23:56:21+00:00",
+      "max_importance": 4,
+      "title_ko": "AI 칩 수출통제 의회 통과",
+      "last_seen_at": "2026-12-29T23:56:21+00:00",
+      "last_direction": "negative"
+    },
+    "i409": {
+      "first_seen_at": "2026-12-29T23:56:21+00:00",
+      "max_importance": 3,
+      "title_ko": "다우·S&P500 데드크로스 발생",
+      "last_seen_at": "2026-12-29T23:56:21+00:00",
+      "last_direction": "negative"
+    },
+    "i410": {
+      "first_seen_at": "2026-12-29T23:56:21+00:00",
+      "max_importance": 3,
+      "title_ko": "2026년 말 GDP 정체 가능성",
+      "last_seen_at": "2026-12-29T23:56:21+00:00",
+      "last_direction": "mixed"
+    },
+    "i411": {
+      "first_seen_at": "2026-12-29T23:56:21+00:00",
+      "max_importance": 3,
+      "title_ko": "쿠바 긴장에 에너지 수송로 위협",
+      "last_seen_at": "2026-12-29T23:56:21+00:00",
+      "last_direction": "negative"
+    },
+    "i412": {
+      "first_seen_at": "2026-12-29T23:56:21+00:00",
+      "max_importance": 3,
+      "title_ko": "화이자, 특허 만료로 약한 전망",
+      "last_seen_at": "2026-12-29T23:56:21+00:00",
+      "last_direction": "negative"
+    },
+    "i413": {
+      "first_seen_at": "2026-12-29T23:56:21+00:00",
+      "max_importance": 3,
+      "title_ko": "유나이티드헬스 PBM 분리 개편",
+      "last_seen_at": "2026-12-29T23:56:21+00:00",
+      "last_direction": "mixed"
+    },
+    "i414": {
+      "first_seen_at": "2026-12-29T23:56:21+00:00",
+      "max_importance": 2,
+      "title_ko": "성장에도 서민·소상공인 체감 부진",
+      "last_seen_at": "2026-12-29T23:56:21+00:00",
+      "last_direction": "mixed"
+    },
+    "i415": {
+      "first_seen_at": "2026-12-29T23:56:21+00:00",
+      "max_importance": 2,
+      "title_ko": "AI CEO들, 새 의회 청문회 예정",
+      "last_seen_at": "2026-12-29T23:56:21+00:00",
+      "last_direction": "neutral"
+    },
+    "i416": {
+      "first_seen_at": "2026-12-29T23:56:21+00:00",
+      "max_importance": 2,
+      "title_ko": "에어버스, 미국 동체 생산 확대",
+      "last_seen_at": "2026-12-29T23:56:21+00:00",
+      "last_direction": "positive"
+    },
+    "i417": {
+      "first_seen_at": "2026-12-29T23:56:21+00:00",
+      "max_importance": 2,
+      "title_ko": "2026년 AI 결산과 2027년 전망",
+      "last_seen_at": "2026-12-29T23:56:21+00:00",
+      "last_direction": "neutral"
+    },
+    "i418": {
+      "first_seen_at": "2026-12-29T23:56:21+00:00",
+      "max_importance": 2,
+      "title_ko": "GM, 사장 교체 등 임원 인사",
+      "last_seen_at": "2026-12-29T23:56:21+00:00",
+      "last_direction": "neutral"
+    },
+    "i419": {
+      "first_seen_at": "2026-12-29T23:56:21+00:00",
+      "max_importance": 2,
+      "title_ko": "컴캐스트 CEO, 버선트 지분 매각",
+      "last_seen_at": "2026-12-29T23:56:21+00:00",
+      "last_direction": "neutral"
+    },
+    "i420": {
+      "first_seen_at": "2026-12-29T23:56:21+00:00",
+      "max_importance": 2,
+      "title_ko": "앱티브, S&P500에서 제외",
+      "last_seen_at": "2026-12-29T23:56:21+00:00",
+      "last_direction": "negative"
+    },
+    "i421": {
+      "first_seen_at": "2026-12-29T23:56:21+00:00",
+      "max_importance": 1,
+      "title_ko": "스타벅스, 2027년 새 메뉴 시험",
+      "last_seen_at": "2026-12-29T23:56:21+00:00",
       "last_direction": "neutral"
     }
   }
