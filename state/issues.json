@@ -1,12 +1,12 @@
 {
-  "next_id": 402,
+  "next_id": 406,
   "issues": {
     "i391": {
       "first_seen_at": "2026-12-28T12:31:03+00:00",
       "max_importance": 4,
-      "title_ko": "반도체 규제·쿠바 공습에 증시 불안",
-      "last_seen_at": "2026-12-28T15:54:33+00:00",
-      "last_direction": "negative"
+      "title_ko": "쿠바 공습에도 증시 차분, 침체 위험 점검",
+      "last_seen_at": "2026-12-29T12:50:38+00:00",
+      "last_direction": "mixed"
     },
     "i392": {
       "first_seen_at": "2026-12-28T12:31:03+00:00",
@@ -18,9 +18,9 @@
     "i393": {
       "first_seen_at": "2026-12-28T12:31:03+00:00",
       "max_importance": 2,
-      "title_ko": "AI발 대형 M&A·IPO, 내년 과제",
-      "last_seen_at": "2026-12-28T12:31:03+00:00",
-      "last_direction": "mixed"
+      "title_ko": "OpenAI 등 2027년 IPO 물결 전망",
+      "last_seen_at": "2026-12-29T12:50:38+00:00",
+      "last_direction": "positive"
     },
     "i394": {
       "first_seen_at": "2026-12-28T12:31:03+00:00",
@@ -76,6 +76,34 @@
       "max_importance": 1,
       "title_ko": "젊은 가족, 저렴하고 일자리 좋은 곳 이주",
       "last_seen_at": "2026-12-28T15:54:33+00:00",
+      "last_direction": "neutral"
+    },
+    "i402": {
+      "first_seen_at": "2026-12-29T12:50:38+00:00",
+      "max_importance": 4,
+      "title_ko": "美 국채 입찰 부진, 세계 채권 약세",
+      "last_seen_at": "2026-12-29T12:50:38+00:00",
+      "last_direction": "negative"
+    },
+    "i403": {
+      "first_seen_at": "2026-12-29T12:50:38+00:00",
+      "max_importance": 3,
+      "title_ko": "메가스피드 통한 엔비디아 칩 중국 유입",
+      "last_seen_at": "2026-12-29T12:50:38+00:00",
+      "last_direction": "negative"
+    },
+    "i404": {
+      "first_seen_at": "2026-12-29T12:50:38+00:00",
+      "max_importance": 2,
+      "title_ko": "2027년 증시 향방 전망",
+      "last_seen_at": "2026-12-29T12:50:38+00:00",
+      "last_direction": "mixed"
+    },
+    "i405": {
+      "first_seen_at": "2026-12-29T12:50:38+00:00",
+      "max_importance": 2,
+      "title_ko": "쿠바 공습 베팅에 내부자거래 의혹",
+      "last_seen_at": "2026-12-29T12:50:38+00:00",
       "last_direction": "neutral"
     }
   }

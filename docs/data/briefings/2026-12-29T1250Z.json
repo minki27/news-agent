@@ -1,0 +1,114 @@
+{
+  "id": "2026-12-29T1250Z",
+  "generated_at": "2026-12-29T12:50:38+00:00",
+  "window": {
+    "start": "2026-12-29T10:01:34+00:00",
+    "end": "2026-12-29T12:50:38+00:00",
+    "article_count": 12
+  },
+  "quiet": false,
+  "headline": "미국 국채 입찰 부진으로 세계 채권시장이 약세이고, 10년물 국채 금리는 5%를 넘었어요",
+  "mood": {
+    "label": "다소 비관",
+    "score": -1,
+    "confidence": "medium",
+    "change_vs_last": "same",
+    "reasons": [
+      "미국 국채 입찰(정부가 빚을 내려고 국채를 파는 경매) 부진이 세계 채권 약세로 이어지고 있어, 자금을 빌리는 비용이 커질 수 있어요.",
+      "엔비디아(Nvidia)의 AI 칩이 싱가포르 기업을 거쳐 중국으로 흘러간 문제는 반도체 업계의 불확실성을 키울 수 있어요.",
+      "월가는 쿠바 공습에 차분하게 반응했고 2027년 기업공개(IPO) 기대도 있지만, 분위기를 바꾸기에는 제한적이에요."
+    ]
+  },
+  "top_issues": [
+    {
+      "issue_id": "i402",
+      "title": "미국 국채 입찰 부진, 세계 채권 약세",
+      "status": "new",
+      "what": "미국 국채 입찰 부진이 세계 채권시장을 끌어내리고 있어요. 대형 클라우드 기업(hyperscalers)의 급증한 수요가 사상 최대 수준의 정부 재정적자, 커지는 물가 상승률(인플레이션) 압력과 맞물린 상황이에요.",
+      "why_it_matters": "채권이 약세면 채권 금리가 올라, 정부·기업·가계가 돈을 빌리는 부담이 커질 수 있어요.",
+      "sources": [
+        {
+          "id": "a36bb4941a6c",
+          "outlet": "MarketWatch",
+          "title": "How weak U.S. Treasury auctions are leading global bond markets lower",
+          "url": "https://www.marketwatch.com/story/how-weak-u-s-treasury-auctions-are-leading-global-bond-markets-lower-7288639a?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i391",
+      "title": "쿠바 공습에도 차분한 월가, 침체 위험은 점검",
+      "status": "ongoing",
+      "what": "월가는 쿠바 공습을 차분하게 받아들였어요. 10년물 국채 금리가 5%를 넘은 가운데, 경제학자 마크 잰디(Mark Zandi)는 미국 경제가 어느 정도의 충격을 더 견딜 수 있는지 진단했어요.",
+      "why_it_matters": "금리가 높은 상태에서 큰 시장 충격이 겹치면 경기 침체로 이어질 수 있는지가 관건이에요.",
+      "sources": [
+        {
+          "id": "1d5293dd1bbf",
+          "outlet": "MarketWatch",
+          "title": "Wall Street took the Cuba strikes in stride. What would it take for a market shock to tip the U.S. into recession?",
+          "url": "https://www.marketwatch.com/story/wall-street-took-the-cuba-strikes-in-stride-what-would-it-take-for-a-market-shock-to-tip-the-u-s-into-recession-1e13546a?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i403",
+      "title": "엔비디아 AI 칩의 중국 유입 통로 드러나",
+      "status": "new",
+      "what": "뉴욕타임스(The New York Times)는 내부 문건을 근거로, 싱가포르 기업 메가스피드(Megaspeed)가 미국 AI 칩을 중국으로 보내는 통로가 된 과정을 보도했어요.",
+      "why_it_matters": "미국의 첨단 기술 수출 관리에 대한 문제 제기로 이어지면 반도체 업계에 부담이 될 수 있어요.",
+      "sources": [
+        {
+          "id": "3cfa6b357997",
+          "outlet": "The New York Times",
+          "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+          "url": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i405",
+      "title": "쿠바 공습 베팅에 내부자거래 의혹",
+      "status": "new",
+      "what": "예측시장(사건의 결과에 돈을 거는 시장) 폴리마켓(Polymarket)의 새 계정들이 미사일이 떨어지기 몇 시간 전에 미국의 쿠바 공격에 베팅한 뒤 수익을 빼갔어요. 이 시점 때문에 내부자거래(공개되지 않은 정보를 이용한 거래) 의혹이 나와요.",
+      "why_it_matters": "비공개 정보가 거래에 이용됐다면 시장의 공정성에 대한 신뢰가 흔들릴 수 있어요.",
+      "sources": [
+        {
+          "id": "cee4b7b1aebe",
+          "outlet": "NPR",
+          "title": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading"
+        }
+      ]
+    },
+    {
+      "issue_id": "i393",
+      "title": "2027년 기업공개(IPO) 물결 전망",
+      "status": "ongoing",
+      "what": "오픈AI(OpenAI)가 2027년의 다음 대형 기업공개(IPO, 주식을 증시에 처음 상장해 파는 것) 물결을 이끌 수 있다는 전망이 나왔어요. 데이터브릭스(Databricks), 람다 AI(Lambda AI), 엔스케일(Nscale)도 후보로 꼽혀요.",
+      "why_it_matters": "대형 상장이 이어질지는 투자 자금이 AI 기업으로 얼마나 흘러드는지 보여주는 신호가 될 수 있어요.",
+      "sources": [
+        {
+          "id": "3c1c8b2ed3df",
+          "outlet": "MarketWatch",
+          "title": "OpenAI may lead the next big wave of IPOs after a historic 2026 on Wall Street",
+          "url": "https://www.marketwatch.com/story/openai-may-lead-the-next-big-wave-of-ipos-after-a-historic-2026-on-wall-street-f078a2d0?mod=mw_rss_topstories"
+        }
+      ]
+    }
+  ],
+  "changes_since_last": "직전 브리핑에 비해 국채 입찰 부진과 채권 약세가 새로 핵심 이슈로 떠올랐고, 분위기는 '다소 비관'을 유지했어요.",
+  "alert": {
+    "level": "watch",
+    "reason": "미국 국채 입찰 부진이 세계 채권 약세로 번지고 있어 금리 흐름을 주의해서 볼 필요가 있어요."
+  },
+  "watchlist": [
+    "미국 국채 입찰 부진과 세계 채권 약세가 이어지는지",
+    "10년물 국채 금리가 5%를 웃도는 상황에서 시장 충격이 경기 침체 위험을 키우는지",
+    "오픈AI 등 2027년 기업공개(IPO) 후보들의 상장 움직임"
+  ],
+  "stats": {
+    "picked": 12,
+    "kept": 6,
+    "issues": 6
+  }
+}
