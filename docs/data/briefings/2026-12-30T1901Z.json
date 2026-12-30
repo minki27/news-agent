@@ -1,0 +1,138 @@
+{
+  "id": "2026-12-30T1901Z",
+  "generated_at": "2026-12-30T19:01:05+00:00",
+  "window": {
+    "start": "2026-12-30T07:20:58+00:00",
+    "end": "2026-12-30T19:01:05+00:00",
+    "article_count": 40
+  },
+  "quiet": false,
+  "headline": "11월 물가가 1년 전보다 3.8% 올라, 연준의 긴축과 높은 금리 부담이 커지고 있어요",
+  "mood": {
+    "label": "비관",
+    "score": -2,
+    "confidence": "medium",
+    "change_vs_last": "worse",
+    "reasons": [
+      "11월 개인소비지출 물가지수(PCE)가 1년 전보다 3.8% 올랐고, 식품·에너지를 뺀 근원 물가 상승률은 3년 만의 최고치로 높아졌어요.",
+      "연방준비제도(Federal Reserve, 연준)가 12월에 금리를 어디까지 올릴지를 두고 더 강경해진 데다, 10년물 국채 금리도 연말에 5%를 넘길 흐름이에요.",
+      "2026년 외식업 파산 신청이 최소 790건으로 사상 최대를 기록해, 업계의 어려움이 드러났어요."
+    ]
+  },
+  "top_issues": [
+    {
+      "issue_id": "i422",
+      "title": "11월 PCE 3.8%, 물가 압력 지속",
+      "status": "new",
+      "what": "연준이 가장 중시하는 물가 지표인 개인소비지출 물가지수(PCE)가 11월에 1년 전보다 3.8% 올라, 다우존스(Dow Jones) 설문의 예상치 3.7%를 웃돌았어요. 가격 변동이 큰 식품·에너지를 뺀 근원 물가 상승률은 3년 만의 최고치예요.",
+      "why_it_matters": "물가가 계속 높으면 가계의 구매력이 줄고, 연준이 금리를 올리거나 높게 유지해야 할 압력이 커져요.",
+      "sources": [
+        {
+          "id": "a64bb18deb24",
+          "outlet": "The New York Times",
+          "title": "Price Increases Kept Pressure on U.S. Consumers in November",
+          "url": "https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html"
+        },
+        {
+          "id": "3271ebba9712",
+          "outlet": "CNBC",
+          "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+          "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i406",
+      "title": "연준 12월 의사록, 긴축 기조 주목",
+      "status": "ongoing",
+      "what": "연준은 12월에 물가를 잡기 위해 기준금리를 어디까지 올려야 할지를 두고 더 강경한 태도를 보였어요. 통화정책을 정하는 연방공개시장위원회(FOMC)의 12월 8~9일 회의 의사록(회의 내용 기록)이 그 배경과 다음 결정의 단서로 주목받아요.",
+      "why_it_matters": "돈줄을 조이는 긴축이 강해지면 대출 이자 부담이 늘고 소비와 투자가 위축될 수 있어요.",
+      "sources": [
+        {
+          "id": "8655541140e0",
+          "outlet": "Federal Reserve",
+          "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
+        },
+        {
+          "id": "6b1c1fe0f0f7",
+          "outlet": "MarketWatch",
+          "title": "How far is the Fed willing to go to smother inflation? Meeting minutes may offer more clues about the December vote — and the next one.",
+          "url": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories"
+        },
+        {
+          "id": "7d236629684d",
+          "outlet": "Federal Reserve",
+          "title": "Federal Reserve issues FOMC statement",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+        }
+      ]
+    },
+    {
+      "issue_id": "i424",
+      "title": "10년물 국채 금리, 연말 5% 상회 흐름",
+      "status": "new",
+      "what": "미국 10년물 국채 금리가 2001년 이후 처음으로 5%를 넘긴 채 한 해를 마칠 흐름이에요. 이달에는 10년물과 30년물 금리가 이례적으로 길게 상승세를 이어갔어요.",
+      "why_it_matters": "10년물 국채 금리는 여러 대출 금리의 기준이 되기 때문에, 오르면 가계와 기업의 돈 빌리는 비용이 커질 수 있어요.",
+      "sources": [
+        {
+          "id": "5b76ba2cbadc",
+          "outlet": "MarketWatch",
+          "title": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed.",
+          "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i423",
+      "title": "트럼프의 금리 압박과 워시 의장의 독립성",
+      "status": "new",
+      "what": "도널드 트럼프(Donald Trump) 대통령은 연준의 금리 결정을 앞두고 어느 나라보다 낮은 금리를 요구했어요. 당시 연준은 금리를 0.25%포인트 올려 4~4.25%로 정할 것으로 예상됐고, 케빈 워시(Kevin Warsh) 연준 의장은 이런 압박을 따르지 않을 것으로 관측됐어요.",
+      "why_it_matters": "중앙은행이 정치권 압력에서 얼마나 독립적인지는 물가 대응에 대한 시장의 신뢰에 영향을 줘요.",
+      "sources": [
+        {
+          "id": "40322b6c4e0e",
+          "outlet": "CNBC",
+          "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+          "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html"
+        },
+        {
+          "id": "cc9e63466ad0",
+          "outlet": "CNBC",
+          "title": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again",
+          "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i426",
+      "title": "2026년 외식업 파산 사상 최대",
+      "status": "new",
+      "what": "기업 파산 정보업체 뱅크럽시데이터(BankruptcyData)에 따르면 2026년 외식업 파산 신청은 최소 790건으로 가장 많았어요.",
+      "why_it_matters": "외식업은 소비와 일자리에 가까운 업종이라, 어려움이 이어지면 지역 고용에 부담이 될 수 있어요.",
+      "sources": [
+        {
+          "id": "a1addab6e67b",
+          "outlet": "CNBC",
+          "title": "Restaurant bankruptcies hit record high in 2026",
+          "url": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html"
+        }
+      ]
+    }
+  ],
+  "changes_since_last": "직전 브리핑의 '다소 비관'에서 '비관'으로 분위기가 더 어두워졌고, 11월 PCE 3.8%와 10년물 국채 금리의 5% 상회 흐름, 외식업 파산 최대 기록이 새로 부각됐어요.",
+  "alert": {
+    "level": "alert",
+    "reason": "11월 PCE 상승률 3.8%와 연준의 긴축 기조라는 중요도 5의 부정적 이슈가 있어요."
+  },
+  "watchlist": [
+    "연준 12월 의사록에서 금리를 어디까지 올릴지, 다음 결정은 어떨지에 대한 단서",
+    "10년물 국채 금리가 실제로 5%를 넘긴 채 올해를 마칠지 여부",
+    "2027년에 금리가 어느 수준까지 올라갈지"
+  ],
+  "stats": {
+    "picked": 40,
+    "kept": 27,
+    "issues": 23
+  }
+}
