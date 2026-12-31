@@ -1,5 +1,5 @@
 {
-  "next_id": 465,
+  "next_id": 469,
   "issues": {
     "i391": {
       "first_seen_at": "2026-12-28T12:31:03+00:00",
@@ -311,10 +311,10 @@
     },
     "i444": {
       "first_seen_at": "2026-12-31T03:50:31+00:00",
-      "max_importance": 3,
-      "title_ko": "CPI 발표 앞두고 소폭 하락 전망",
-      "last_seen_at": "2026-12-31T03:50:31+00:00",
-      "last_direction": "neutral"
+      "max_importance": 4,
+      "title_ko": "11월 CPI 둔화, 가격 상승은 여전",
+      "last_seen_at": "2026-12-31T23:54:37+00:00",
+      "last_direction": "mixed"
     },
     "i445": {
       "first_seen_at": "2026-12-31T03:50:31+00:00",
@@ -354,8 +354,8 @@
     "i450": {
       "first_seen_at": "2026-12-31T13:04:08+00:00",
       "max_importance": 2,
-      "title_ko": "S&P500, 연간 7% 상승 마감 앞둬",
-      "last_seen_at": "2026-12-31T13:04:08+00:00",
+      "title_ko": "변동성 컸던 2026년 증시와 새해 전망",
+      "last_seen_at": "2026-12-31T23:54:37+00:00",
       "last_direction": "mixed"
     },
     "i451": {
@@ -417,8 +417,8 @@
     "i459": {
       "first_seen_at": "2026-12-31T21:54:36+00:00",
       "max_importance": 4,
-      "title_ko": "트럼프, 캐나다산 차 관세 인상",
-      "last_seen_at": "2026-12-31T21:54:36+00:00",
+      "title_ko": "캐나다산 차·부품 관세 35%로 인상",
+      "last_seen_at": "2026-12-31T23:54:37+00:00",
       "last_direction": "negative"
     },
     "i460": {
@@ -455,6 +455,34 @@
       "title_ko": "FAA, 항공 AI 기업 지분 확보 추진",
       "last_seen_at": "2026-12-31T21:54:36+00:00",
       "last_direction": "positive"
+    },
+    "i465": {
+      "first_seen_at": "2026-12-31T23:54:37+00:00",
+      "max_importance": 4,
+      "title_ko": "연준 등, 은행 자본규제 완화 확정",
+      "last_seen_at": "2026-12-31T23:54:37+00:00",
+      "last_direction": "mixed"
+    },
+    "i466": {
+      "first_seen_at": "2026-12-31T23:54:37+00:00",
+      "max_importance": 4,
+      "title_ko": "11월 재정적자 급증, 부채비용 부담",
+      "last_seen_at": "2026-12-31T23:54:37+00:00",
+      "last_direction": "negative"
+    },
+    "i467": {
+      "first_seen_at": "2026-12-31T23:54:37+00:00",
+      "max_importance": 3,
+      "title_ko": "주 실업급여 시스템 사이버공격",
+      "last_seen_at": "2026-12-31T23:54:37+00:00",
+      "last_direction": "negative"
+    },
+    "i468": {
+      "first_seen_at": "2026-12-31T23:54:37+00:00",
+      "max_importance": 2,
+      "title_ko": "연준, 은행규제 금액 기준 개정 제안",
+      "last_seen_at": "2026-12-31T23:54:37+00:00",
+      "last_direction": "neutral"
     }
   }
 }
