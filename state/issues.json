@@ -1,5 +1,5 @@
 {
-  "next_id": 448,
+  "next_id": 454,
   "issues": {
     "i391": {
       "first_seen_at": "2026-12-28T12:31:03+00:00",
@@ -21,13 +21,6 @@
       "title_ko": "OpenAI 등 2027년 IPO 물결 전망",
       "last_seen_at": "2026-12-29T12:50:38+00:00",
       "last_direction": "positive"
-    },
-    "i394": {
-      "first_seen_at": "2026-12-28T12:31:03+00:00",
-      "max_importance": 2,
-      "title_ko": "구글 제미나이, AI 경쟁 복귀",
-      "last_seen_at": "2026-12-28T12:31:03+00:00",
-      "last_direction": "neutral"
     },
     "i395": {
       "first_seen_at": "2026-12-28T15:54:33+00:00",
@@ -399,6 +392,48 @@
       "title_ko": "중국 제조업 3개월 연속 위축",
       "last_seen_at": "2026-12-31T03:50:31+00:00",
       "last_direction": "mixed"
+    },
+    "i448": {
+      "first_seen_at": "2026-12-31T13:04:08+00:00",
+      "max_importance": 4,
+      "title_ko": "이란 공습 재개 검토에 유가 급등",
+      "last_seen_at": "2026-12-31T13:04:08+00:00",
+      "last_direction": "negative"
+    },
+    "i449": {
+      "first_seen_at": "2026-12-31T13:04:08+00:00",
+      "max_importance": 3,
+      "title_ko": "연말 소비 사상 최대 전망",
+      "last_seen_at": "2026-12-31T13:04:08+00:00",
+      "last_direction": "mixed"
+    },
+    "i450": {
+      "first_seen_at": "2026-12-31T13:04:08+00:00",
+      "max_importance": 2,
+      "title_ko": "S&P500, 연간 7% 상승 마감 앞둬",
+      "last_seen_at": "2026-12-31T13:04:08+00:00",
+      "last_direction": "mixed"
+    },
+    "i451": {
+      "first_seen_at": "2026-12-31T13:04:08+00:00",
+      "max_importance": 2,
+      "title_ko": "마이크론 주가, 2027년 반등 전망",
+      "last_seen_at": "2026-12-31T13:04:08+00:00",
+      "last_direction": "neutral"
+    },
+    "i452": {
+      "first_seen_at": "2026-12-31T13:04:08+00:00",
+      "max_importance": 2,
+      "title_ko": "스페이스X 2027년 매출 목표 분석",
+      "last_seen_at": "2026-12-31T13:04:08+00:00",
+      "last_direction": "neutral"
+    },
+    "i453": {
+      "first_seen_at": "2026-12-31T13:04:08+00:00",
+      "max_importance": 2,
+      "title_ko": "비트코인, 5만달러 돌파",
+      "last_seen_at": "2026-12-31T13:04:08+00:00",
+      "last_direction": "neutral"
     }
   }
 }
