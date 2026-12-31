@@ -1,0 +1,126 @@
+{
+  "id": "2026-12-31T1604Z",
+  "generated_at": "2026-12-31T16:04:28+00:00",
+  "window": {
+    "start": "2026-12-31T13:04:08+00:00",
+    "end": "2026-12-31T16:04:28+00:00",
+    "article_count": 13
+  },
+  "quiet": false,
+  "headline": "실업수당 청구 기준 해고는 57년 만의 최저 수준이지만, 소비 둔화 신호와 금리 인상 부담이 있어요",
+  "mood": {
+    "label": "중립",
+    "score": 0,
+    "confidence": "low",
+    "change_vs_last": "better",
+    "reasons": [
+      "실업수당 청구(일자리를 잃은 사람의 지원금 신청)로 본 해고가 57년 만의 최저 수준이라는 점은 고용 안정 신호예요.",
+      "소매판매 증가율은 18개월 만에 가장 낮았지만, 연말 쇼핑 소비는 이어지고 있어요.",
+      "유럽의 금리 인상과 엔비디아(Nvidia) 관련 반도체 논란은 부담과 불확실성 요인이에요."
+    ]
+  },
+  "top_issues": [
+    {
+      "issue_id": "i454",
+      "title": "실업수당 청구 기준 해고, 57년 만의 최저",
+      "status": "new",
+      "what": "실업수당 청구라는 한 가지 지표로 보면 2026년 미국의 해고는 57년 만의 최저 수준으로 줄었어요. 청구가 이렇게 적었던 건 인구가 지금보다 훨씬 적던 1969년이 마지막인데, 마켓워치(MarketWatch)는 여기에 좋은 소식과 나쁜 소식이 함께 있다고 전했어요.",
+      "why_it_matters": "해고가 적다는 건 일자리를 지키는 사람이 많다는 신호지만, 이 지표 하나만으로 고용 시장 전체를 판단하기는 어려워요.",
+      "sources": [
+        {
+          "id": "a26bf066bed5",
+          "outlet": "MarketWatch",
+          "title": "U.S. layoffs fell in 2026 to a 57-year low by one measure. There’s good news and bad news.",
+          "url": "https://www.marketwatch.com/story/u-s-layoffs-fell-in-2026-to-a-57-year-low-by-one-measure-theres-good-news-and-bad-news-d9f50c34?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i446",
+      "title": "유럽중앙은행 금리 인상, 영국은 동결",
+      "status": "ongoing",
+      "what": "유럽중앙은행(European Central Bank, ECB)이 미국 연방준비제도(연준, Federal Reserve)에 이어 금리 인상에 나섰고, 영국은 예상 밖으로 금리를 동결했어요. ECB는 물가 상승률(인플레이션)이 2026년과 2027년에 평균 3.1%이고, 2029년에야 목표치 2%로 돌아갈 것으로 내다봤어요.",
+      "why_it_matters": "높은 물가에 대응하는 긴축(돈줄 조이기) 부담이 이어질 수 있어, 해외 경기와 금융시장을 함께 살펴야 해요.",
+      "sources": [
+        {
+          "id": "49687c54f018",
+          "outlet": "CNBC",
+          "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+          "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i425",
+      "title": "엔비디아 논란, 상무장관 책임론",
+      "status": "ongoing",
+      "what": "하워드 러트닉(Howard Lutnick) 상무장관이 목요일 상원에서 엔비디아와 기술 판매를 다룬 방식을 두고 강한 추궁을 받았어요. 뉴욕타임스(The New York Times)는 그가 스캔들 이전에는 반도체 밀수 단속을 지연시킨 것으로 여겨진다고 보도했어요.",
+      "why_it_matters": "반도체 수출 통제와 대중국 정책의 불확실성이 커지면 관련 산업과 기업에 영향을 줄 수 있어요.",
+      "sources": [
+        {
+          "id": "a28f0fe7a7cf",
+          "outlet": "The New York Times",
+          "title": "Senators Skewer Howard Lutnick on Nvidia, Chips and China",
+          "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html"
+        },
+        {
+          "id": "9e3306c6f629",
+          "outlet": "The New York Times",
+          "title": "Lutnick Seen to Have Stalled Chip Smuggling Crackdowns Before Nvidia Scandal",
+          "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html"
+        },
+        {
+          "id": "4717d9cb7ed4",
+          "outlet": "The New York Times",
+          "title": "Chip Makers Have Dodged Accountability for Years. Will Nvidia Be Different?",
+          "url": "https://www.nytimes.com/2026/12/17/business/economy/chips-china-russia-nvidia.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i449",
+      "title": "소매판매 증가 둔화 속 연말 소비",
+      "status": "ongoing",
+      "what": "CNBC와 전미소매협회(NRF)의 소매판매 집계에서 11월 판매는 전월보다 0.2%, 1년 전보다 3.4% 늘었어요. 증가율은 18개월 만에 가장 낮았지만 연말 쇼핑은 시작됐어요.",
+      "why_it_matters": "소비 지출은 미국 경제의 큰 축이라, 증가세가 계속 약해지면 경기에 부담이 될 수 있어요.",
+      "sources": [
+        {
+          "id": "7fdb3f979201",
+          "outlet": "CNBC",
+          "title": "Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
+          "url": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i455",
+      "title": "AI로 신입 일자리 감소 시 손실 추산",
+      "status": "new",
+      "what": "분석업체 임플란(Implan)은 AI의 영향을 받는 분야에서 신입 채용이 줄면 미국 국내총생산(GDP)이 연간 약 110억 달러 감소할 수 있다고 추산했어요.",
+      "why_it_matters": "취업을 준비하는 대학생의 기회와 경제 전체의 생산에 함께 영향을 줄 수 있는 문제예요.",
+      "sources": [
+        {
+          "id": "b3f94ea5d848",
+          "outlet": "CNBC",
+          "title": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
+          "url": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html"
+        }
+      ]
+    }
+  ],
+  "changes_since_last": "이란 공습 재개 검토 보도에 따른 유가 상승을 앞세웠던 직전 브리핑과 달리 이번에는 고용 안정 신호에 주목했고, 분위기 판단은 '다소 비관'에서 '중립'으로 나아졌어요.",
+  "alert": {
+    "level": "watch",
+    "reason": "유럽의 금리 인상, 소매판매 증가 둔화, 엔비디아 관련 반도체 논란은 주의해서 볼 필요가 있어요."
+  },
+  "watchlist": [
+    "연말 쇼핑 소비가 소매판매 증가세를 받쳐주는지 지켜보세요.",
+    "유럽의 물가 상승률이 ECB 전망처럼 2029년까지 목표치를 웃도는 흐름을 보이는지 살펴보세요.",
+    "엔비디아와 반도체 밀수 문제를 둘러싼 의회의 책임 추궁이 어떻게 이어지는지 지켜보세요."
+  ],
+  "stats": {
+    "picked": 13,
+    "kept": 10,
+    "issues": 8
+  }
+}
