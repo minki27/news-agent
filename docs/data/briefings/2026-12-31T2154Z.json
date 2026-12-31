@@ -1,0 +1,99 @@
+{
+  "id": "2026-12-31T2154Z",
+  "generated_at": "2026-12-31T21:54:36+00:00",
+  "window": {
+    "start": "2026-12-31T18:50:51+00:00",
+    "end": "2026-12-31T21:54:36+00:00",
+    "article_count": 11
+  },
+  "quiet": false,
+  "headline": "캐나다산 차 관세 인상으로 무역 갈등이 재점화되고, 7%대 주택대출 금리도 부담이에요",
+  "mood": {
+    "label": "다소 비관",
+    "score": -1,
+    "confidence": "medium",
+    "change_vs_last": "worse",
+    "reasons": [
+      "캐나다산 자동차 관세(수입품에 매기는 세금)가 오르면서 무역 갈등이 다시 불붙어, 자동차 가격과 공급망에 부담이 될 수 있어요.",
+      "모기지(주택담보대출) 금리가 7%를 웃돌아 주택 구매에 부담이 되고 있고, 2027년에도 크게 나아지지 않을 수 있어요.",
+      "폭스바겐(Volkswagen)의 미국 내 아우디(Audi) 신차 생산 계획은 긍정적이지만, 전체 분위기는 '다소 비관'이에요."
+    ]
+  },
+  "top_issues": [
+    {
+      "issue_id": "i459",
+      "title": "캐나다산 차 관세 인상",
+      "status": "new",
+      "what": "트럼프(Trump) 대통령이 캐나다산 자동차 관세를 올려 8월에 했던 경고를 실행했고, 무역 갈등이 다시 불붙었어요. 민주당(Democrats)은 대통령의 관세를 되돌리려는 시도를 준비하고 있어요.",
+      "why_it_matters": "관세는 자동차 가격과 부품·완성차 공급망에 부담을 줄 수 있어요.",
+      "sources": [
+        {
+          "id": "e93a91870ddd",
+          "outlet": "The New York Times",
+          "title": "Trump Raises Tariffs on Canadian Cars, Reigniting Trade War",
+          "url": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i460",
+      "title": "7%대 모기지 금리에 주택시장 부담",
+      "status": "new",
+      "what": "모기지 금리가 7%를 넘는 수준에 머물면서 주택 구매자들이 힘든 한 해를 마무리하고 있어요. 2027년도 크게 나아지지 않을 수 있다는 전망이 나와요.",
+      "why_it_matters": "대출 금리가 높으면 매달 갚는 돈이 늘어, 집을 사기 어려워지고 주택시장에도 부담이 돼요.",
+      "sources": [
+        {
+          "id": "0244569e8379",
+          "outlet": "MarketWatch",
+          "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
+          "url": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "issue_id": "i445",
+      "title": "의회, 중국차 금지법 통과",
+      "status": "ongoing",
+      "what": "미국 의회가 중국 자동차를 금지하는 '커넥티드 차량 보안법(Connected Vehicle Security Act of 2026)'을 여야의 지지로 통과시켜 트럼프 대통령에게 보냈어요.",
+      "why_it_matters": "미국 자동차 산업을 보호하는 장벽이 크게 높아지는 조치라, 업계의 경쟁 환경에 영향을 줄 수 있어요.",
+      "sources": [
+        {
+          "id": "f21be80d1aeb",
+          "outlet": "CNBC",
+          "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+          "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html"
+        }
+      ]
+    },
+    {
+      "issue_id": "i462",
+      "title": "폭스바겐, 미국서 아우디 신차 생산",
+      "status": "new",
+      "what": "폭스바겐이 전기차 신생기업 스카우트 모터스(Scout Motors)의 미국 공장에서 아우디 신차를 생산하기로 했어요. 두 브랜드 모두 폭스바겐 그룹 소속이에요.",
+      "why_it_matters": "해외 자동차 회사가 미국 내 사업을 키우려는 흐름이라, 현지 제조업에 긍정적인 신호예요.",
+      "sources": [
+        {
+          "id": "178e7238c5a4",
+          "outlet": "CNBC",
+          "title": "Volkswagen to build new Audi vehicle at EV startup Scout Motors' U.S. plant",
+          "url": "https://www.cnbc.com/2026/12/17/scout-motors-audi-suv-south-carolina.html"
+        }
+      ]
+    }
+  ],
+  "changes_since_last": "직전 브리핑은 해고·소비·금리 흐름을 다루며 '중립'이었지만, 이번에는 관세 인상과 높은 모기지 금리가 부각되며 '다소 비관'으로 나빠졌어요.",
+  "alert": {
+    "level": "watch",
+    "reason": "캐나다산 자동차 관세 인상으로 무역 갈등이 다시 불붙어, 이후 전개를 주의해서 볼 필요가 있어요."
+  },
+  "watchlist": [
+    "민주당이 트럼프 대통령의 관세를 되돌리려는 시도가 어떻게 진행되는지",
+    "의회를 통과한 중국차 금지법을 트럼프 대통령이 어떻게 처리하는지",
+    "7%를 웃도는 모기지 금리가 2027년에도 이어지는지"
+  ],
+  "stats": {
+    "picked": 11,
+    "kept": 8,
+    "issues": 8
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "next_id": 459,
+  "next_id": 465,
   "issues": {
     "i391": {
       "first_seen_at": "2026-12-28T12:31:03+00:00",
@@ -102,9 +102,9 @@
     "i414": {
       "first_seen_at": "2026-12-29T23:56:21+00:00",
       "max_importance": 2,
-      "title_ko": "성장에도 서민·소상공인 체감 부진",
-      "last_seen_at": "2026-12-29T23:56:21+00:00",
-      "last_direction": "mixed"
+      "title_ko": "고비용에 대응하는 동네 정육점",
+      "last_seen_at": "2026-12-31T21:54:36+00:00",
+      "last_direction": "negative"
     },
     "i415": {
       "first_seen_at": "2026-12-29T23:56:21+00:00",
@@ -319,8 +319,8 @@
     "i445": {
       "first_seen_at": "2026-12-31T03:50:31+00:00",
       "max_importance": 3,
-      "title_ko": "상원, 중국 자동차 금지 법안 가결",
-      "last_seen_at": "2026-12-31T03:50:31+00:00",
+      "title_ko": "의회, 중국차 금지법 통과",
+      "last_seen_at": "2026-12-31T21:54:36+00:00",
       "last_direction": "mixed"
     },
     "i446": {
@@ -413,6 +413,48 @@
       "title_ko": "경제 통계 측정 방식 개선",
       "last_seen_at": "2026-12-31T16:04:28+00:00",
       "last_direction": "neutral"
+    },
+    "i459": {
+      "first_seen_at": "2026-12-31T21:54:36+00:00",
+      "max_importance": 4,
+      "title_ko": "트럼프, 캐나다산 차 관세 인상",
+      "last_seen_at": "2026-12-31T21:54:36+00:00",
+      "last_direction": "negative"
+    },
+    "i460": {
+      "first_seen_at": "2026-12-31T21:54:36+00:00",
+      "max_importance": 3,
+      "title_ko": "7%대 모기지 금리, 주택시장 부담",
+      "last_seen_at": "2026-12-31T21:54:36+00:00",
+      "last_direction": "negative"
+    },
+    "i461": {
+      "first_seen_at": "2026-12-31T21:54:36+00:00",
+      "max_importance": 2,
+      "title_ko": "엔비디아 부진 뒤 2027년 반등 전망",
+      "last_seen_at": "2026-12-31T21:54:36+00:00",
+      "last_direction": "mixed"
+    },
+    "i462": {
+      "first_seen_at": "2026-12-31T21:54:36+00:00",
+      "max_importance": 2,
+      "title_ko": "폭스바겐, 미국서 아우디 신차 생산",
+      "last_seen_at": "2026-12-31T21:54:36+00:00",
+      "last_direction": "positive"
+    },
+    "i463": {
+      "first_seen_at": "2026-12-31T21:54:36+00:00",
+      "max_importance": 2,
+      "title_ko": "스텔란티스, 증자설 부인에 주가 반등",
+      "last_seen_at": "2026-12-31T21:54:36+00:00",
+      "last_direction": "neutral"
+    },
+    "i464": {
+      "first_seen_at": "2026-12-31T21:54:36+00:00",
+      "max_importance": 2,
+      "title_ko": "FAA, 항공 AI 기업 지분 확보 추진",
+      "last_seen_at": "2026-12-31T21:54:36+00:00",
+      "last_direction": "positive"
     }
   }
 }
