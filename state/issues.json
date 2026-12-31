@@ -1,5 +1,5 @@
 {
-  "next_id": 444,
+  "next_id": 448,
   "issues": {
     "i391": {
       "first_seen_at": "2026-12-28T12:31:03+00:00",
@@ -109,9 +109,9 @@
     "i406": {
       "first_seen_at": "2026-12-29T23:56:21+00:00",
       "max_importance": 5,
-      "title_ko": "연준 12월 의사록, 긴축 기조 주목",
-      "last_seen_at": "2026-12-30T19:01:05+00:00",
-      "last_direction": "negative"
+      "title_ko": "연준 12월 금리 인상과 경제전망",
+      "last_seen_at": "2026-12-31T03:50:31+00:00",
+      "last_direction": "mixed"
     },
     "i407": {
       "first_seen_at": "2026-12-29T23:56:21+00:00",
@@ -221,16 +221,16 @@
     "i422": {
       "first_seen_at": "2026-12-30T19:01:05+00:00",
       "max_importance": 5,
-      "title_ko": "11월 PCE 3.8%, 물가 압력 지속",
-      "last_seen_at": "2026-12-30T19:01:05+00:00",
-      "last_direction": "negative"
+      "title_ko": "11월 물가 예상 상회, 성장은 견조",
+      "last_seen_at": "2026-12-31T03:50:31+00:00",
+      "last_direction": "mixed"
     },
     "i423": {
       "first_seen_at": "2026-12-30T19:01:05+00:00",
       "max_importance": 4,
-      "title_ko": "트럼프 금리 압박과 워시의 독립성",
-      "last_seen_at": "2026-12-30T19:01:05+00:00",
-      "last_direction": "mixed"
+      "title_ko": "트럼프 금리 인하 요구와 상승 요인",
+      "last_seen_at": "2026-12-31T03:50:31+00:00",
+      "last_direction": "negative"
     },
     "i424": {
       "first_seen_at": "2026-12-30T19:01:05+00:00",
@@ -371,6 +371,34 @@
       "title_ko": "유나이티드, 마일리지 책임자 영입",
       "last_seen_at": "2026-12-30T19:01:05+00:00",
       "last_direction": "neutral"
+    },
+    "i444": {
+      "first_seen_at": "2026-12-31T03:50:31+00:00",
+      "max_importance": 3,
+      "title_ko": "CPI 발표 앞두고 소폭 하락 전망",
+      "last_seen_at": "2026-12-31T03:50:31+00:00",
+      "last_direction": "neutral"
+    },
+    "i445": {
+      "first_seen_at": "2026-12-31T03:50:31+00:00",
+      "max_importance": 3,
+      "title_ko": "상원, 중국 자동차 금지 법안 가결",
+      "last_seen_at": "2026-12-31T03:50:31+00:00",
+      "last_direction": "mixed"
+    },
+    "i446": {
+      "first_seen_at": "2026-12-31T03:50:31+00:00",
+      "max_importance": 3,
+      "title_ko": "ECB·영란은행도 금리 인상 전망",
+      "last_seen_at": "2026-12-31T03:50:31+00:00",
+      "last_direction": "neutral"
+    },
+    "i447": {
+      "first_seen_at": "2026-12-31T03:50:31+00:00",
+      "max_importance": 3,
+      "title_ko": "중국 제조업 3개월 연속 위축",
+      "last_seen_at": "2026-12-31T03:50:31+00:00",
+      "last_direction": "mixed"
     }
   }
 }
